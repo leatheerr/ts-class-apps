@@ -336,7 +336,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
   <span class="brand">TEACHER'S STATION</span>
 
-  <button id="classSelect" onclick="toggleMenu()">Class 10 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 11 ▾</button>
 
 </div>
 
@@ -357,7 +357,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(7)">Class 7: 🔎 Check — Routine vs. Right Now</div>
   <div class="item" onclick="selectClass(8)">Class 8: 📖 Reading 2 — Why English Opens Doors</div>
   <div class="item" onclick="selectClass(9)">Class 9: a / an / the — Talking About The Job</div>
-  <div class="item active" onclick="selectClass(10)">Class 10: at / on / in — Where And When</div>
+  <div class="item" onclick="selectClass(10)">Class 10: at / on / in — Where And When</div>
+  <div class="item active" onclick="selectClass(11)">Class 11: 🔎 Check — Price, Size, Date</div>
 
 </div>
 
@@ -5408,6 +5409,399 @@ html.dFit .classBlock[data-class="10"] .scr .stack{padding-top:14px;padding-bott
 
 </div>
 
+<div class="classBlock" data-class="11" data-mech="tpr,flash,explain,grammar,expansion,timer,boss,match,flip">
+<style>
+.classBlock[data-class="11"] .scr{justify-content:safe center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.classBlock[data-class="11"] .scr .stack{padding-top:58px;padding-bottom:28px;gap:14px}
+html.dFit .classBlock[data-class="11"] .scr .stack{padding-top:14px;padding-bottom:16px;gap:10px}
+.classBlock[data-class="11"] .slotRow.three,.classBlock[data-class="11"] .slotLbls.three{grid-template-columns:repeat(3,1fr)}
+.classBlock[data-class="11"] .expLine{display:none;width:100%;font-size:18px;line-height:1.45;text-align:left;padding:10px 14px;border-radius:12px;background:rgba(244,238,246,.05);border:1px solid rgba(244,238,246,.12)}
+.classBlock[data-class="11"] .expLine.show{display:block}
+.classBlock[data-class="11"] .expLine.last{color:var(--go);font-family:'Poppins',system-ui,sans-serif;font-weight:600;border-color:rgba(255,190,0,.4)}
+.classBlock[data-class="11"] .pairGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:400px}
+.classBlock[data-class="11"] .pairGrid .opt{width:100%}
+</style>
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c11_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 11 · 🔎 Check</div>
+  <div class="big">🔎 CHECK: give a price, a size, and a date without losing the client</div>
+  <div class="es" style="font-size:16px;line-height:1.5;color:rgba(244,238,246,.85)">By the end of this class, you can give a client a full quote out loud: the <b>price</b>, the <b>size</b> and the <b>date</b>. Clear enough that they never ask “fifteen or fifty?” You can also hear Thursday and Tuesday apart.</div>
+  <button class="btn go" data-next>Begin</button>
+ </div></div>
+
+<div class="scr" data-t="ritual">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Start With A Win · Your Voice Note</div>
+  <div class="think" style="font-size:19px">Last class you recorded your next job: where, when and the deadline.</div>
+  <div class="es">We listen to 15 seconds together. No voice note? Tell me now, in one sentence: <b>where is your next job, and when do you start?</b></div>
+  <div class="es" style="font-size:15px">Today we add the <b>price</b> and the <b>size</b>. Then it’s a real quote.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · 3 Questions</div>
+  <div class="think" style="font-size:19px">1. A client hears “fifty”, but you said “fifteen”. What happens to the job?</div>
+  <div class="think" style="font-size:19px">2. Is it better to give the price on the phone or in writing? Why?</div>
+  <div class="think" style="font-size:19px">3. Finish this: “The number I always say wrong is ___.”</div>
+  <div class="es">Just talk. It doesn’t have to be perfect.</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="tpr" data-idx="0" data-items='[{"w":"Sentence 1","a":"audio/c11_p1.mp3"},{"w":"Sentence 2","a":"audio/c11_p2.mp3"},{"w":"Sentence 3","a":"audio/c11_p3.mp3"},{"w":"Sentence 4","a":"audio/c11_p4.mp3"},{"w":"Sentence 5","a":"audio/c11_p5.mp3"},{"w":"Sentence 6","a":"audio/c11_p6.mp3"}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Hear It First · The Number Pairs</div>
+  <div class="howTo">Tap the sound and listen, with no text. Say which one you heard: <b>13 or 30? 15 or 50? 14 or 40? Thursday or Tuesday?</b> Then say it back.</div>
+  <button class="audio" data-audio="audio/c11_p1.mp3" onclick="playAudio(this)" aria-label="Play the sentence">🔊</button>
+  <div class="word" data-tprword>Sentence 1</div>
+  <div class="dots" data-tprdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" onclick="tprNav(this,-1)" style="flex:0 0 60px" aria-label="Previous sentence">‹</button>
+   <button class="opt mid" onclick="tprNav(this,1)" style="flex:1">Next sentence ›</button>
+  </div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox">1. fifteen · 2. fifty · 3. Thursday · 4. thirteen · 5. forty · 6. Tuesday</div>
+  <div class="es" style="font-size:15px">Bonus, 30 seconds: <button class="opt mid" data-audio="audio/c9_share.mp3" onclick="playAudio(this)">share 🔊</button> <button class="opt mid" data-audio="audio/c9_chair.mp3" onclick="playAudio(this)">chair 🔊</button></div>
+  <button class="btn go" data-next>Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · The Quote Words</div>
+  <div class="howTo">Look at the photo and <b>say the word in a sentence about a real job</b>. Then tap the card to check. Use ‹ › for the next card.</div>
+  <div data-flash data-items='[
+   {"img":"photos/c11_quote.jpg","q":"You tell the client the price before the job. What is it?","w":"a quote","m":"The price you give before the job. (Same idea as an estimate.)","s":"Here’s the quote: seventeen hundred dollars.","a":"audio/c11_quote.mp3"},
+   {"img":"photos/c11_sqft.jpg","q":"10 × 12 = 120. How do you say the size of the floor?","w":"square feet","m":"The size of a floor or a wall.","s":"The kitchen is one hundred eighty square feet.","a":"audio/c11_sqft.mp3"},
+   {"img":"photos/c11_about.jpg","q":"Two weeks? Three weeks? You don’t know exactly. Which word do you add?","w":"about","m":"The number isn’t exact.","s":"It takes about two or three weeks.","a":"audio/c11_about.mp3"},
+   {"img":"photos/c11_15th.jpg","q":"The last day is 15/12. How do you say the date?","w":"the fifteenth","m":"Dates use -th: the first, the second, the third, the fifteenth.","s":"The deadline is December fifteenth.","a":"audio/c11_15th.mp3"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">See It · Exact Or Not?</div>
+  <div class="es">Tap each one. The meter shows how sure you are about the time. Then answer the question out loud.</div>
+  <div class="exMeter" data-title="How sure are you?" data-left="exact" data-right="not sure yet" data-items='[
+   {"w":"three days","v":10,"tag":"you know exactly","sent":"It takes <b>three days</b>.","say":"How long does a small bathroom floor take you?","a":"audio/c11_exact.mp3"},
+   {"w":"about two or three weeks","v":55,"tag":"almost sure: use about … or …","sent":"It takes <b>about</b> two <b>or</b> three weeks.","say":"How long does a kitchen remodel take? Use about … or …","a":"audio/c11_about.mp3"},
+   {"w":"It depends on the job.","v":92,"tag":"you can’t say yet","sent":"How long? <b>It depends on the job.</b>","say":"A client asks how long a big remodel takes. You don’t know yet. Answer.","a":"audio/c11_depends.mp3"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0"
+ data-items='[
+  {"tag":"fix it · cue: fif-TEENTH","q":"The deadline is March fifty.","a":"The deadline is March fifteenth."},
+  {"tag":"fix it · cue: about … or","q":"Two three weeks.","a":"About two or three weeks."},
+  {"tag":"fix it · cue: slow","q":"1,700… 1,200 dollars.","a":"It’s one thousand seven hundred dollars."}
+ ]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · Dates And Numbers</div>
+  <div class="gcTag" data-gctag>fix it</div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say the whole sentence, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>‹</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next ›</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">How do you say 15/12 in English? Try it first.</div>
+   <div class="gSlots">
+    <div class="slotLbls three">
+     <div class="slotLbl">on · a date</div><div class="slotLbl">the month</div><div class="slotLbl">number + th</div>
+    </div>
+    <div class="slotRow three">
+     <div class="slotChip" style="--i:0"><span class="w">on</span></div><div class="slotChip" style="--i:1"><span class="w">December</span></div><div class="slotChip" style="--i:2"><span class="w">fifteenth</span></div>
+    </div>
+    <div class="slotRow three">
+     <div class="slotChip" style="--i:3"><span class="w">on</span></div><div class="slotChip" style="--i:4"><span class="w">March</span></div><div class="slotChip" style="--i:5"><span class="w">first</span></div>
+    </div>
+    <div class="slotRow three">
+     <div class="slotChip" style="--i:6"><span class="w">on</span></div><div class="slotChip" style="--i:7"><span class="w">Tuesday, the</span></div><div class="slotChip" style="--i:8"><span class="w">second</span></div>
+    </div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the dates</button>
+   <div class="slotNote">En fechas se dice “fifteenth”, no “fifteen”. 1, 2, 3 are special: first, second, third.</div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">a date</span><span class="useArrow">→</span>
+    <span class="useVal">-th, with on. <i>“Dec 15” → “on December fifteenth”</i></span></div>
+   <div class="useRow"><span class="useKey">a price</span><span class="useArrow">→</span>
+    <span class="useVal">two ways, both correct. <i>“$1,700” → “seventeen hundred dollars” / “one thousand seven hundred dollars”</i></span></div>
+   <div class="useRow"><span class="useKey">a size</span><span class="useArrow">→</span>
+    <span class="useVal">number + square feet. <i>“120 sq ft” → “a hundred and twenty square feet”</i></span></div>
+   <div class="useRow"><span class="useKey">not exact</span><span class="useArrow">→</span>
+    <span class="useVal">about … or … <i>“2–3 weeks” → “about two or three weeks”</i></span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+   <div class="trapItem">
+    <div class="trapWrong">The deadline is March fifty.</div>
+    <div class="es" style="font-size:14px">A date is not a price.</div>
+    <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+    <div class="keyBox"><b>The deadline is March <span class="hl">fifteenth</span>.</b> It’s a date, so add -th.</div>
+   </div>
+   <div class="trapItem">
+    <div class="trapWrong">Two three weeks.</div>
+    <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+    <div class="keyBox"><b><span class="hl">About</span> two <span class="hl">or</span> three weeks.</b> It isn’t exact, so use about … or …</div>
+   </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>‹</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next ›</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">See It · Dates On The Job</div>
+  <div class="es">Tap each one and watch the job. Then answer the question out loud.</div>
+  <div class="exTimeline" data-title="Kitchen floor" data-left="Start" data-right="Deadline" data-items='[
+   {"chip":"start → deadline","arc":true,"ev":[{"t":"Tue, Dec 2nd","x":12},{"t":"Thu, Dec 4th","x":86,"surprise":true}],"sent":"We start <b>on</b> Tuesday, December <b>second</b>. The deadline is Thursday, December <b>fourth</b>.","say":"When do you start your next job? When is the deadline?","a":"audio/c11_start.mp3"},
+   {"chip":"first · second · third","arc":true,"ev":[{"t":"the 1st","x":12},{"t":"the 2nd","x":50},{"t":"the 3rd","x":86}],"sent":"The <b>first</b>, the <b>second</b>, the <b>third</b>. Then just add -th: the fourth, the fifth.","say":"Say today’s date out loud.","a":"audio/c11_ordinals.mp3"},
+   {"chip":"the trap","ev":[{"t":"start","x":12},{"t":"December fifty","x":86,"bad":true,"fix":"December fifteenth"}],"sent":"Not “December fifty”: December <b>fifteenth</b>.","say":"When is the deadline of your big project? Say it with -th.","a":"audio/c11_15th.mp3"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0"
+ data-items='[
+  {"tag":"a date","q":"3/1 → ___","a":"March first."},
+  {"tag":"a price","q":"$2,500 → ___","a":"Twenty-five hundred dollars. / Two thousand five hundred dollars."},
+  {"tag":"a size","q":"120 sq ft → ___","a":"A hundred and twenty square feet."},
+  {"tag":"not exact","q":"1–2 days → ___","a":"About one or two days."},
+  {"tag":"fix the error","q":"The deadline is December fifty.","a":"The deadline is December fifteenth."}
+ ]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag>a date</div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>‹</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next ›</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="production">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Less Guided · The Quote Ladder</div>
+  <div class="es">Checklist: <b>price · size · date · about</b>. Say each line out loud: the <b>whole</b> quote, every time, not just the new piece. Beat your own time!</div>
+  <div class="expLine show">It’s a bathroom floor.</div>
+  <div class="expLine">It’s a bathroom floor. It’s about 80 square feet.</div>
+  <div class="expLine">It’s a bathroom floor. It’s about 80 square feet, and it’s about eight hundred dollars.</div>
+  <div class="expLine last">It’s a bathroom floor. It’s about 80 square feet, and it’s about eight hundred dollars. I can finish on Thursday, the fifteenth.</div>
+  <button class="btn go" onclick="expandNext(this)">Add one more piece</button>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="checkpoint">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">The Check · Starts Now</div>
+  <div style="display:flex;gap:5px;width:100%"><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:rgba(244,238,246,.2)"></div><div style="flex:1;height:4px;border-radius:2px;background:rgba(244,238,246,.2)"></div></div>
+  <div class="big">Give me a quote.</div>
+  <div class="frameCard" style="align-items:flex-start">
+   <div style="font-size:14px;color:var(--go);font-weight:600">● Part 1 · The Quote (60 seconds)</div>
+   <div style="font-size:14px;opacity:.65">○ Part 2 · The Client Checks</div>
+   <div style="font-size:14px;opacity:.65">○ Part 3 · Your Result</div>
+  </div>
+  <div class="es">A new client calls about a <b>kitchen floor</b>. Use your real next job, or the job card on the next screen.</div>
+  <button class="btn go" data-next>Start Part 1</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="bg" data-img="photos/c11_kitchen.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Check · Part 1 of 3 · The Quote</div>
+  <div class="think" style="font-size:18px">One minute, no stops. Say the size, the price, the start date and the deadline. I’m quiet until you finish.</div>
+  <div class="jobCard">
+   <b>Size</b><span>12 × 15 = 180 square feet</span>
+   <b>Price</b><span>$1,700 (materials included)</span>
+   <b>Start</b><span>Tuesday, December 2nd</span>
+   <b>Deadline</b><span>Thursday, December 4th</span>
+  </div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6"
+      stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60s</button>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["Sorry, did you say fifteen or fifty?","Is that Tuesday or Thursday?","How long does it take?","Does the price include the materials?","Can you start on Monday instead?"]'>
+   <div class="bossTop"><span class="bossName">⚔ Check · Part 2 of 3 · The Client Checks</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="es" style="font-size:14px">Answer fast, in a full sentence. Use: Let me double-check · That works for me · It depends on the job.</div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="verdict">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Check · Part 3 of 3 · Your Result</div>
+  <div style="display:flex;gap:5px;width:100%"><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div></div>
+  <div class="es">Your coach ticks these live.</div>
+  <label class="forceUse"><input type="checkbox" data-vkey="1">Price + size + date in the quote, with 1 error or fewer</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="2">No long silence (no pause over 5 seconds) in Parts 1 and 2</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="3">Number and day pairs by ear: 5 of 6</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="4">At least 2 dates with -th (“the second”, “the fifteenth”)</label>
+  <button class="toggleBtn" onclick="verdict11(this)">Show my result</button>
+  <div class="keyBox" data-vout></div>
+  <button class="btn go" data-next>Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Say It Clearly · The Number Pairs</div>
+  <div class="es">Listen, then say each one: slow, then fast. <b>-teen</b> = strong at the end, long “een”. <b>-ty</b> = strong at the start, short “dee”.</div>
+  <div class="pairGrid">
+   <button class="opt mid" data-audio="audio/c11_13.mp3" onclick="playAudio(this)">thirTEEN 🔊</button><button class="opt mid" data-audio="audio/c11_30.mp3" onclick="playAudio(this)">THIRty 🔊</button>
+   <button class="opt mid" data-audio="audio/c11_15.mp3" onclick="playAudio(this)">fifTEEN 🔊</button><button class="opt mid" data-audio="audio/c11_50.mp3" onclick="playAudio(this)">FIFty 🔊</button>
+   <button class="opt mid" data-audio="audio/c11_14.mp3" onclick="playAudio(this)">fourTEEN 🔊</button><button class="opt mid" data-audio="audio/c11_40.mp3" onclick="playAudio(this)">FORty 🔊</button>
+   <button class="opt mid" data-audio="audio/c11_thu.mp3" onclick="playAudio(this)">Thursday 🔊</button><button class="opt mid" data-audio="audio/c11_tue.mp3" onclick="playAudio(this)">Tuesday 🔊</button>
+  </div>
+  <div class="es" style="font-size:15px"><b>forty</b> has no U. <b>Th</b>ursday: tongue between the teeth. <b>T</b>uesday: tongue behind the teeth.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Say It Clearly · TH And R</div>
+  <div class="sent" style="font-size:16px;text-align:left"><b>TH:</b> put your tongue between your teeth and blow air.</div>
+  <div class="row"><button class="opt mid" data-audio="audio/c11_th.mp3" onclick="playAudio(this)">three · Thursday · fifth 🔊</button></div>
+  <div class="es">Now the tongue twister. Slow, one time:</div>
+  <div class="row"><button class="opt mid" data-audio="audio/c11_twister.mp3" onclick="playAudio(this)">Thirty-three thousand thrifty thinkers. 🔊</button></div>
+  <div class="sent" style="font-size:16px;text-align:left"><b>R:</b> the tongue doesn’t touch the top of your mouth.</div>
+  <div class="row"><button class="opt mid" data-audio="audio/c10_remodel.mp3" onclick="playAudio(this)">remodel 🔊</button><button class="opt mid" data-audio="audio/c11_price.mp3" onclick="playAudio(this)">price 🔊</button></div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match It</div>
+  <div class="es">Tap a phrase, then the situation it fits.</div>
+  <div class="matchWrap" data-items='[
+   {"p":"Let me double-check.","m":"The client asks for a number, and you need a second to be sure.","img":"photos/c11_double.jpg","ex":"“Fifteen or fifty? Let me double-check.”","a":"audio/c11_doublecheck.mp3","tag":"new"},
+   {"p":"That works for me.","m":"The client offers a day, and you agree.","img":"photos/c10_works.jpg","ex":"“Thursday? That works for me.”","a":"audio/c10_thatworks.mp3","tag":"Class 10"},
+   {"p":"It depends on the job.","m":"You can’t give an exact time yet.","img":"photos/c10_depends.jpg","ex":"“How long? It depends on the job.”","a":"audio/c10_depends.mp3","tag":"Classes 8–10"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Use It</div>
+  <div class="es">Tap a card, read the situation, and answer out loud with one of the three phrases.</div>
+  <div class="flipGrid" data-items='[{"k":"?","p":"The client asks: “Is it 13 or 30 feet?” You aren’t sure."},{"k":"?","p":"The client says: “Can you come on Tuesday at 8?” You can."},{"k":"?","p":"The client asks: “How long does the bathroom take?” You don’t know yet."},{"k":"?","p":"The client asks: “Is the price $1,700 or $1,200?” You need to look at your notes."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Karen Wants A Quote</div>
+  <img class="sceneImg" src="photos/c11_kitchen.jpg" alt="A kitchen with a tile floor">
+  <div class="think" style="font-size:18px">Karen (the leak from Class 10) calls back. She wants a quote for a new kitchen floor. Give her the size, the price and the dates.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox" style="text-align:left;font-size:15px;line-height:1.6"><b>Karen:</b> Hi Julian. How much is the new kitchen floor?<br><b>You:</b> Let me double-check. The kitchen is about 180 square feet, so it’s seventeen hundred dollars.<br><b>Karen:</b> Does that include the materials?<br><b>You:</b> Yes, it does.<br><b>Karen:</b> And when can you start?<br><b>You:</b> On Tuesday, December second. I can finish on Thursday, the fourth.<br><b>Karen:</b> Thursday? That works for me.<br><b>You:</b> Great. If there’s a problem with the floor, it can take longer. It depends on the job.<br><b>Karen:</b> No problem. Thanks, Julian!</div>
+  <div class="think" style="font-size:17px">1. How much is the floor?<br>2. What day does Julian finish?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. $1,700, materials included.<br>2. Thursday, December 4th.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework · One Task, 45 Seconds</div>
+  <img class="sceneImg" src="photos/c10_truck.jpg" alt="A pickup truck on the road">
+  <div class="sent" style="text-align:left;font-size:17px">Record a <b>45-second quote</b> for a real job you did this year: <b>the size</b>, <b>the price</b> and <b>the dates</b>. Say the dates with <b>-th</b>. Send it to Juan.</div>
+  <div class="es" style="font-size:15px">Why: Class 12 starts from this recording. Class 12 is a full practice consultation, and your quote is the middle of it.</div>
+  <div class="es" style="font-size:14px">ES: Graba una cotización de 45 segundos de un trabajo real: tamaño, precio y fechas. Di las fechas con -th.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You gave a client a real quote.</div>
+  <div class="es">Send the 45-second quote. See you at Class 12.</div>
+  <div class="credits">Teacher's Station · The Milestone Method</div>
+ </div></div>
+
+<script>
+if(typeof window.expandNext!=='function'){
+ window.expandNext=function(btn){
+  const stack=btn.closest('.stack');
+  const lines=[...stack.querySelectorAll('.expLine')];
+  const next=lines.find(l=>!l.classList.contains('show'));
+  if(next){ next.classList.add('show'); }
+  if(!lines.find(l=>!l.classList.contains('show'))){
+   btn.style.display='none';
+   const nb=stack.querySelector('[data-next]'); if(nb) nb.style.display='block';
+  }
+ };
+}
+window.verdict11=function(btn){
+ var scr=btn.closest('.scr');
+ var on=function(k){ var i=scr.querySelector('[data-vkey="'+k+'"]'); return !!(i && i.checked); };
+ var out=scr.querySelector('[data-vout]');
+ var msg=(on(1) && on(2))
+  ? '<b>Check passed.</b> Price, size and date, clear and without freezing. Class 12 is the full practice consultation.'
+  : '<b>Not yet. That is exactly what a check is for.</b> Class 12 starts with 5 minutes of the quote ladder, then the consultation.';
+ if(!on(3)) msg += '<br>The number pairs go into the Class 12 warm-up.';
+ if(!on(4)) msg += '<br>We practice one date with -th at the start of Class 12.';
+ out.innerHTML=msg;
+ out.classList.add('show');
+};
+</script>
+
+</div>
+
+
 </div>
 
 
@@ -5830,7 +6224,7 @@ function verdictShow(btn){
 
 document.querySelectorAll('.scr[data-t="grammarcheck"]').forEach(gcRender);
 
-loadScreens(10);
+loadScreens(11);
 
 document.querySelector('[data-navback]').disabled = true;
 
@@ -6450,6 +6844,97 @@ html.dFit .picRow.two{max-width:440px}
 })();
 </script>
 <!-- DELIGHT:FLASH:END -->
+<!-- DELIGHT:MATCH:START — Phrase Match-Up v1 (ts-class-app, 5 Nov 2026). Tap a phrase, then its meaning card (photo + plain meaning). A right match locks in gold, plays the example out loud and shows it; a wrong one shakes. When every pair is matched, the student says each example OUT LOUD and [data-next] appears. data-t="match", data-driven, no unique IDs. Items: [{"p","m","img"?,"ex","a"?,"tag"?}] -->
+<style>
+.matchWrap{width:100%;max-width:440px;display:flex;flex-direction:column;gap:12px}
+.mPhrases{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.mPhrase{min-height:46px;padding:8px 16px;border-radius:23px;border:2px solid rgba(255,190,0,.55);background:rgba(255,190,0,.06);
+ color:var(--ink);font-family:'Poppins',system-ui,sans-serif;font-size:16px;font-weight:600;cursor:pointer;transition:all .2s}
+.mPhrase.sel{background:var(--go);color:#2D0130;border-color:var(--go);transform:translateY(-2px);box-shadow:0 6px 18px rgba(255,190,0,.35)}
+.mPhrase.done{opacity:.35;pointer-events:none;border-style:dashed}
+.mCards{display:flex;flex-direction:column;gap:10px}
+.mCard{display:flex;align-items:stretch;gap:12px;width:100%;text-align:left;padding:0;border-radius:16px;overflow:hidden;cursor:pointer;
+ border:2px solid rgba(244,238,246,.14);background:rgba(244,238,246,.05);color:var(--ink);transition:border-color .2s,background .2s}
+.mCard img{width:96px;min-height:84px;object-fit:cover;flex:none}
+.mCard .mTxt{padding:10px 12px 10px 0;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
+.mCard .mMean{font-size:16px;line-height:1.3}
+.mCard .mHit{display:none;font-family:'Poppins',system-ui,sans-serif;font-weight:700;color:var(--go);font-size:16px}
+.mCard .mEx{display:none;font-size:15px;color:rgba(244,238,246,.9);font-style:italic}
+.mCard .mTag{display:none;align-self:flex-start;font-family:'Poppins',system-ui,sans-serif;font-size:12px;font-weight:600;color:#2D0130;background:#D9A6FF;border-radius:8px;padding:2px 8px}
+.mCard.ok{border-color:var(--go);background:rgba(255,190,0,.10);cursor:default}
+.mCard.ok .mHit,.mCard.ok .mEx{display:block}
+.mCard.ok .mTag{display:inline-block}
+.mCard.ok .mMean{font-size:13px;color:rgba(244,238,246,.7)}
+.mCard.armed{border-color:rgba(255,190,0,.45)}
+.mCard.bad{animation:mShake .4s}
+@keyframes mShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.mDone{display:none;text-align:center;font-size:16px;color:var(--go)}
+.matchWrap.complete .mDone{display:block}
+html.dFit .matchWrap{max-width:640px}
+html.dFit .mCards{display:grid;grid-template-columns:repeat(3,1fr)}
+html.dFit .mCard{flex-direction:column}
+html.dFit .mCard img{width:100%;height:120px;min-height:0}
+html.dFit .mCard .mTxt{padding:10px 12px 12px}
+@media (prefers-reduced-motion:reduce){.mCard.bad{animation:none}.mPhrase{transition:none}}
+</style>
+<script>
+(function(){
+  function build(w){
+    let items; try { items = JSON.parse(w.getAttribute('data-items')); } catch(e){ return; }
+    w.innerHTML = '';
+    const ph = document.createElement('div'); ph.className = 'mPhrases';
+    items.forEach((it, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'mPhrase'; b.dataset.i = i; b.textContent = it.p; ph.appendChild(b);
+    });
+    const cards = document.createElement('div'); cards.className = 'mCards';
+    // order the meanings so none sits under its own phrase (rotate by one)
+    const order = items.map((_, i) => (i + 1) % items.length);
+    order.forEach(i => {
+      const it = items[i];
+      const c = document.createElement('button'); c.type = 'button'; c.className = 'mCard'; c.dataset.i = i;
+      c.innerHTML = (it.img ? '<img src="' + it.img + '" alt="">' : '') +
+        '<span class="mTxt"><span class="mHit">' + it.p + '</span><span class="mMean">' + it.m + '</span>' +
+        '<span class="mEx">' + (it.ex || '') + '</span>' + (it.tag ? '<span class="mTag">' + it.tag + '</span>' : '') + '</span>';
+      cards.appendChild(c);
+    });
+    const done = document.createElement('div'); done.className = 'mDone';
+    done.innerHTML = '✓ All matched. Now <b>say each example out loud</b>.';
+    w.append(ph, cards, done);
+    w._items = items; w._sel = null; w._left = items.length;
+  }
+  function pick(w, kind, el){
+    if (kind === 'p'){
+      w.querySelectorAll('.mPhrase').forEach(b => b.classList.toggle('sel', b === el));
+      w.querySelectorAll('.mCard:not(.ok)').forEach(c => c.classList.add('armed'));
+      w._sel = +el.dataset.i; return;
+    }
+    if (w._sel === null){ el.classList.remove('bad'); void el.offsetWidth; el.classList.add('bad'); return; }
+    const i = +el.dataset.i;
+    if (i === w._sel){
+      el.classList.add('ok'); el.classList.remove('armed');
+      const p = w.querySelector('.mPhrase[data-i="' + i + '"]'); p.classList.remove('sel'); p.classList.add('done');
+      w.querySelectorAll('.mCard').forEach(c => c.classList.remove('armed'));
+      if (window.dFeedback) dFeedback(el, true);
+      const a = w._items[i].a; if (a){ try { new Audio(a).play(); } catch(e){} }
+      w._sel = null; w._left--;
+      if (w._left === 0){
+        w.classList.add('complete');
+        const n = w.closest('.stack').querySelector('[data-next]'); if (n) n.style.display = 'block';
+      }
+    } else {
+      if (window.dFeedback) dFeedback(el, false);
+      el.classList.remove('bad'); void el.offsetWidth; el.classList.add('bad');
+    }
+  }
+  document.addEventListener('click', e => {
+    const p = e.target.closest('.matchWrap .mPhrase'); if (p) return pick(p.closest('.matchWrap'), 'p', p);
+    const c = e.target.closest('.matchWrap .mCard'); if (c && !c.classList.contains('ok')) return pick(c.closest('.matchWrap'), 'c', c);
+  });
+  document.querySelectorAll('.matchWrap[data-items]').forEach(build);
+})();
+</script>
+<!-- DELIGHT:MATCH:END -->
+
 <!-- DELIGHT:FIT:START — desktop fit v1 (ts-class-app). Landscape computer windows only: the app fills the window at any browser zoom, and each screen shrinks to fit before it scrolls. Phones and portrait windows are untouched. -->
 <style>
 html.dFit,html.dFit body{background:var(--ob)}
