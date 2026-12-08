@@ -336,7 +336,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
   <span class="brand">TEACHER'S STATION</span>
 
-  <button id="classSelect" onclick="toggleMenu()">Class 11 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 12 ▾</button>
 
 </div>
 
@@ -358,7 +358,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(8)">Class 8: 📖 Reading 2 — Why English Opens Doors</div>
   <div class="item" onclick="selectClass(9)">Class 9: a / an / the — Talking About The Job</div>
   <div class="item" onclick="selectClass(10)">Class 10: at / on / in — Where And When</div>
-  <div class="item active" onclick="selectClass(11)">Class 11: 🔎 Check — Price, Size, Date</div>
+  <div class="item" onclick="selectClass(11)">Class 11: 🔎 Check — Price, Size, Date</div>
+  <div class="item active" onclick="selectClass(12)">Class 12: 🎯 Mid-Point — Client Consultation</div>
 
 </div>
 
@@ -5801,6 +5802,320 @@ window.verdict11=function(btn){
 
 </div>
 
+<div class="classBlock" data-class="12" data-mech="wheel,flash,match,flip,scramble,expansion,boss">
+<style>
+.classBlock[data-class="12"] .scr{justify-content:safe center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.classBlock[data-class="12"] .scr .stack{padding-top:58px;padding-bottom:28px;gap:14px}
+html.dFit .classBlock[data-class="12"] .scr .stack{padding-top:14px;padding-bottom:16px;gap:10px}
+.classBlock[data-class="12"] .expLine{display:none;width:100%;font-size:17px;line-height:1.45;text-align:left;padding:10px 14px;border-radius:12px;background:rgba(244,238,246,.05);border:1px solid rgba(244,238,246,.12)}
+.classBlock[data-class="12"] .expLine.show{display:block}
+.classBlock[data-class="12"] .expLine.last{color:var(--go);font-family:'Poppins',system-ui,sans-serif;font-weight:600;border-color:rgba(255,190,0,.4)}
+.classBlock[data-class="12"] .expLine b{color:var(--go)}
+.classBlock[data-class="12"] .msgCard{width:100%;text-align:left;font-size:16px;line-height:1.55;background:rgba(244,238,246,.06);border:1px solid rgba(244,238,246,.14);border-radius:16px 16px 16px 4px;padding:14px 16px;color:var(--ink)}
+.classBlock[data-class="12"] .msgCard .from{font-family:'Poppins',system-ui,sans-serif;font-size:13px;color:var(--go);font-weight:600;margin-bottom:6px}
+.classBlock[data-class="12"] .pairGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:400px}
+.classBlock[data-class="12"] .pairGrid .opt{width:100%}
+.classBlock[data-class="12"] .stageRow{display:flex;gap:6px;width:100%;flex-wrap:wrap;justify-content:center}
+.classBlock[data-class="12"] .stageRow span{flex:1;min-width:70px;text-align:center;padding:10px 6px;border-radius:12px;border:2px solid rgba(255,190,0,.5);font-family:'Poppins',system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--go)}
+</style>
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c12_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 12 · 🎯 Mid-Point Check</div>
+  <div class="big">🎯 Mid-Point Client Consultation Checkpoint</div>
+  <div class="es" style="font-size:16px;line-height:1.5;color:rgba(244,238,246,.85)">By the end of this class, you can run a full client consultation in English: you greet the client, ask about the problem, give the quote (size, price, dates) and close the call. You can also catch the problem, the price and the date from a client’s call the first time you hear it.</div>
+  <button class="btn go" data-next>Begin</button>
+ </div></div>
+
+<div class="scr" data-t="ritual">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Start With A Win · Your Voice Note</div>
+  <div class="think" style="font-size:19px">You recorded a real job: how big, how much, how long.</div>
+  <div class="es">We listen to 15 seconds together. No voice note? Tell me now: <b>a job you did this year. How big? How much? How long?</b></div>
+  <div class="es" style="font-size:15px">Today you do the <b>whole call</b>, not only the quote.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="wheel">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Spin And Speak</div>
+  <div class="wheelWrap" data-items='[{"k":"📞","p":"A new client calls you. What are the first three questions you ask?"},{"k":"💸","p":"A client says: Your price is too high. What do you say?"},{"k":"🏠","p":"What is harder in the US: finding clients or talking to them? Why?"},{"k":"📅","p":"Say today’s date, with -th."},{"k":"🔢","p":"Say 1,700 dollars in two ways."},{"k":"⏱","p":"How long does a bathroom floor take? Use about … or …"}]'>
+   <div class="wheelPointer"></div>
+   <svg class="wheelSvg" viewBox="-100 -100 200 200"></svg>
+   <div class="wheelHub"></div>
+  </div>
+  <div class="wheelCard"><div class="think" data-wprompt></div><div class="es">Answer out loud, in full sentences.</div></div>
+  <button class="btn go" onclick="wheelSpin(this)">Spin</button>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Reading 3 · A Client’s Text</div>
+  <img class="sceneImg" src="photos/c12_bathtub.jpg" alt="A bathroom with a bathtub and a toilet">
+  <div class="es">Read it in silence once. Then read it out loud.</div>
+  <div class="msgCard"><div class="from">Mike Carter · text message</div>Hi Julian, this is Mike Carter. My neighbor Karen gave me your number. She says you did a great job on her kitchen floor. I have a problem in the bathroom: there’s <b>water damage</b> on the floor, next to the <b>bathtub</b>. The bathroom is about 50 square feet. I need new tiles, and maybe the wall behind the toilet too. My daughter comes home on December 20th, so the deadline is the 19th. Could you come on Thursday at 10 to <b>take a look</b>? Please send me a quote by text. My <b>budget</b> is $1,200. Thanks! Mike</div>
+  <button class="audio" data-audio="audio/c12_reading.mp3" onclick="playAudio(this)" aria-label="Listen to the message">🔊</button>
+  <div class="think" style="font-size:17px">Number scan: say every number and date in the message. There are 5.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">50 square feet · December 20th · the 19th · Thursday at 10 · $1,200</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Words From The Text</div>
+  <div class="howTo">Look at the photo and <b>say the word in a sentence</b>. Then tap the card to check. Use ‹ › for the next card.</div>
+  <div data-flash data-items='[
+   {"img":"photos/c12_damage.jpg","q":"Water broke the floor. What is the problem called?","w":"water damage","m":"Water broke the floor or the wall.","s":"There’s water damage on the floor.","a":"audio/c12_damage.mp3"},
+   {"img":"photos/c12_bathtub.jpg","q":"The big place in the bathroom where you take a bath. What is it?","w":"bathtub","m":"The big place to take a bath.","s":"The damage is next to the bathtub.","a":"audio/c12_bathtub.mp3"},
+   {"img":"photos/c12_look.jpg","q":"You go to the house and see the problem before the quote. What do you do?","w":"take a look","m":"Go and see the problem before you give the quote.","s":"Could you come on Thursday to take a look?","a":"audio/c12_look.mp3"},
+   {"img":"photos/c12_budget.jpg","q":"The most money the client wants to spend. What is it?","w":"budget","m":"The most money the client wants to spend.","s":"My budget is twelve hundred dollars.","a":"audio/c12_budget.mp3"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Reading 3 · Two Questions</div>
+  <div class="think" style="font-size:19px">1. What’s the problem, and where is it?</div>
+  <div class="think" style="font-size:19px">2. What’s the deadline, and what’s Mike’s budget?</div>
+  <div class="es">Answer out loud in full sentences, then check.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. There’s water damage on the bathroom floor, next to the bathtub.<br>2. The deadline is December 19th. His budget is $1,200.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Listen · Sandra’s Voicemail</div>
+  <img class="sceneImg" src="photos/c12_crack.jpg" alt="A crack in a white wall">
+  <div class="think" style="font-size:18px">Play it <b>one time</b>. Real speed, no text. Then say: the problem, the size, the day and the deadline.</div>
+  <button class="audio" data-audio="audio/c12_voicemail.mp3" onclick="playAudio(this)" aria-label="Play the voicemail">🔊</button>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left;line-height:1.6"><b>Problem:</b> a crack in the living room wall, and an old hallway floor<br><b>Size:</b> 13 feet long · 40 square feet<br><b>Day:</b> Tuesday afternoon or Wednesday morning<br><b>Deadline:</b> before the 15th</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Now show the text</button>
+  <div class="keyBox" style="text-align:left;line-height:1.6">Hi, is this Julian? This is Sandra, I live on Oak Street. I have a crack in my living room wall, about <b>thirteen</b> feet long. And the floor in the hallway is old, maybe <b>forty</b> square feet. I’m free on <b>Tuesday</b> afternoon or Wednesday morning. How much does it cost, more or less? Oh, and I need it done before the <b>fifteenth</b>. Call me back, thanks!</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0"
+ data-items='[
+  {"tag":"fix it · cue: for you","q":"It’s a good offer with you.","a":"It’s a good offer for you."},
+  {"tag":"fix it · cue: it … -s","q":"It take two days.","a":"It takes two days."},
+  {"tag":"fix it · cue: at","q":"I buy the materials in Home Depot.","a":"I buy the materials at Home Depot."},
+  {"tag":"fix it · cue: fif-TEENTH","q":"The deadline is December fifty.","a":"The deadline is December fifteenth."}
+ ]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · Classes 9–11</div>
+  <div class="gcTag" data-gctag>fix it</div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say the whole sentence, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>‹</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next ›</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match It</div>
+  <div class="es">Tap a phrase, then the situation it fits.</div>
+  <div class="matchWrap" data-items='[
+   {"p":"I’ll get back to you.","m":"You need time to prepare the quote, so you call or text later.","img":"photos/c12_getback.jpg","ex":"“Let me check the numbers. I’ll get back to you today.”","a":"audio/c12_getback.mp3","tag":"new"},
+   {"p":"Let me double-check.","m":"The client asks for a number, and you want to be sure.","img":"photos/c11_double.jpg","ex":"“Fifteen or fifty? Let me double-check.”","a":"audio/c11_doublecheck.mp3","tag":"Class 11"},
+   {"p":"That works for me.","m":"The client offers a day, and you agree.","img":"photos/c10_works.jpg","ex":"“Thursday? That works for me.”","a":"audio/c10_thatworks.mp3","tag":"Class 10"}
+  ]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Use It</div>
+  <div class="es">Tap a card, read the situation, and answer out loud with one of the three phrases.</div>
+  <div class="flipGrid" data-items='[{"k":"?","p":"Mike asks: “Is the bathroom 50 or 15 square feet?” You aren’t sure."},{"k":"?","p":"Sandra says: “Can you come on Tuesday at 2?” You can."},{"k":"?","p":"A client wants the full price now. You need to check the materials first."},{"k":"?","p":"Rachel asks: “Can you finish before Friday the 18th?” You need to look at your calendar."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="production">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Build The Question · Diagnose</div>
+  <div class="es">A good call starts with your questions. Tap the words in the right order, then say the question out loud.</div>
+  <div class="scramble" data-answer="How big is the bathroom?">
+   <div class="scrambleBank">
+    <button class="chip" onclick="scrambleTap(this)">the</button>
+    <button class="chip" onclick="scrambleTap(this)">big</button>
+    <button class="chip" onclick="scrambleTap(this)">bathroom?</button>
+    <button class="chip" onclick="scrambleTap(this)">How</button>
+    <button class="chip" onclick="scrambleTap(this)">is</button>
+   </div>
+   <div class="scrambleBuilt"></div>
+   <div class="row">
+    <button class="opt mid" onclick="scrambleReset(this)">Reset</button>
+    <button class="opt mid" onclick="scrambleCheck(this)">Check</button>
+   </div>
+   <div class="scrambleFeedback"></div>
+  </div>
+  <div class="es" style="font-size:15px">Now make two more, out loud: <b>Where</b> is the …? · <b>When</b> is the …?</div>
+  <button class="btn go scrambleNext" style="display:none" data-next>Continue</button>
+ </div></div>
+
+<div class="scr" data-t="production">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Less Guided · The Consultation Map</div>
+  <div class="es">Mike’s bathroom. Say each line out loud: the <b>whole</b> call, every time, not just the new stage. Beat your own time!</div>
+  <div class="expLine show"><b>Greet:</b> Hi Mike, this is Julian. Thanks for your message.</div>
+  <div class="expLine"><b>Diagnose:</b> Where is the water damage? How big is the bathroom? When is the deadline?</div>
+  <div class="expLine"><b>Quote:</b> It’s about fifty square feet. The floor is about eleven hundred dollars, materials included.</div>
+  <div class="expLine last"><b>Close:</b> I can start on Monday, the 15th. I’ll get back to you with the quote by text.</div>
+  <button class="btn go" onclick="expandNext(this)">Add the next stage</button>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="checkpoint">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">The Checkpoint · Starts Now</div>
+  <div style="display:flex;gap:5px;width:100%"><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:rgba(244,238,246,.2)"></div><div style="flex:1;height:4px;border-radius:2px;background:rgba(244,238,246,.2)"></div></div>
+  <div class="big">You run the call.</div>
+  <div class="frameCard" style="align-items:flex-start">
+   <div style="font-size:14px;color:var(--go);font-weight:600">● Part 1 · The Consultation</div>
+   <div style="font-size:14px;opacity:.65">○ Part 2 · The Client Pushes</div>
+   <div style="font-size:14px;opacity:.65">○ Part 3 · Your Result</div>
+  </div>
+  <div class="es">A new client, Rachel, calls about her kitchen. She only answers what you ask. You lead all four stages.</div>
+  <button class="btn go" data-next>Start Part 1</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="bg" data-img="photos/c11_kitchen.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Checkpoint · Part 1 of 3 · The Consultation</div>
+  <div class="stageRow"><span>1 · Greet</span><span>2 · Diagnose</span><span>3 · Quote</span><span>4 · Close</span></div>
+  <div class="think" style="font-size:18px">Rachel calls about her kitchen. Ask your questions, give the quote, and close the call. Real speed. No repeats.</div>
+  <div class="es" style="font-size:15px"><b>Use all three:</b> I’ll get back to you · Let me double-check · That works for me</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["Sorry, is that fourteen or forty?","Does that include the materials?","How long does it take?","Your price is a little high.","Can you start on Thursday?"]'>
+   <div class="bossTop"><span class="bossName">⚔ Checkpoint · Part 2 of 3 · Rachel Pushes</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="es" style="font-size:14px">Answer fast, in a full sentence. Stay in English.</div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="verdict">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Checkpoint · Part 3 of 3 · Your Result</div>
+  <div style="display:flex;gap:5px;width:100%"><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div><div style="flex:1;height:4px;border-radius:2px;background:var(--go)"></div></div>
+  <div class="es">Your coach ticks these live.</div>
+  <label class="forceUse"><input type="checkbox" data-vkey="1">All 4 stages (greet, 2+ questions, quote, close), all in English</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="2">Voicemail on one play: 3 of 4 or better</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="3">Quote: price + size + dates, 1 error or fewer</label>
+  <label class="forceUse"><input type="checkbox" data-vkey="4">a/the, at/on/in and numbers: 3 slips or fewer</label>
+  <button class="toggleBtn" onclick="verdict12(this)">Show my result</button>
+  <div class="keyBox" data-vout></div>
+  <button class="btn go" data-next>Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Say It Clearly · The Pairs</div>
+  <div class="es">Listen, then say each one. Fast, then slow.</div>
+  <div class="pairGrid">
+   <button class="opt mid" data-audio="audio/c11_thu.mp3" onclick="playAudio(this)">Thursday 🔊</button><button class="opt mid" data-audio="audio/c11_tue.mp3" onclick="playAudio(this)">Tuesday 🔊</button>
+   <button class="opt mid" data-audio="audio/c11_13.mp3" onclick="playAudio(this)">thirTEEN 🔊</button><button class="opt mid" data-audio="audio/c11_30.mp3" onclick="playAudio(this)">THIRty 🔊</button>
+   <button class="opt mid" data-audio="audio/c10_couldyou.mp3" onclick="playAudio(this)">could you 🔊</button><button class="opt mid" data-audio="audio/c10_callyou.mp3" onclick="playAudio(this)">call you 🔊</button>
+   <button class="opt mid" data-audio="audio/c9_share.mp3" onclick="playAudio(this)">share 🔊</button><button class="opt mid" data-audio="audio/c9_chair.mp3" onclick="playAudio(this)">chair 🔊</button>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Say It Clearly · The Stopped T</div>
+  <div class="sent" style="font-size:16px;text-align:left">In American English, the T in the middle of these words stops the air. You almost don’t hear it: “cur-ins”.</div>
+  <div class="row"><button class="opt mid" data-audio="audio/c12_curtains.mp3" onclick="playAudio(this)">curtains 🔊</button><button class="opt mid" data-audio="audio/c12_button.mp3" onclick="playAudio(this)">button 🔊</button><button class="opt mid" data-audio="audio/c12_mountain.mp3" onclick="playAudio(this)">mountain 🔊</button></div>
+  <div class="es">Say each one three times.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Call Sandra Back</div>
+  <img class="sceneImg" src="photos/c12_crack.jpg" alt="A crack in a white wall">
+  <div class="think" style="font-size:18px">Call Sandra back (the voicemail). Ask about the crack and the floor, give her the quote and close the call.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox" style="text-align:left;font-size:15px;line-height:1.6"><b>You:</b> Hi Sandra, this is Julian. Thanks for your message.<br><b>Sandra:</b> Hi Julian! Can you help me?<br><b>You:</b> Sure. Where is the crack?<br><b>Sandra:</b> In the living room wall. It’s about thirteen feet long.<br><b>You:</b> Let me double-check: thirteen, one-three?<br><b>Sandra:</b> Yes, thirteen. And the hallway floor is about forty square feet.<br><b>You:</b> OK. The wall is about three hundred dollars, and the floor is about eight hundred, materials included. So, about eleven hundred dollars.<br><b>Sandra:</b> That works for me. When can you start?<br><b>You:</b> On Tuesday afternoon, at two. It takes about two days, so I finish on Wednesday, before the fifteenth.<br><b>Sandra:</b> Perfect.<br><b>You:</b> I’ll get back to you today with the quote by text.</div>
+  <div class="think" style="font-size:17px">1. How much is the full job?<br>2. What day does Julian finish?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. About $1,100, materials included.<br>2. On Wednesday, before the 15th.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework · A Real Text</div>
+  <img class="sceneImg" src="photos/c12_getback.jpg" alt="A man typing a message on his phone">
+  <div class="sent" style="text-align:left;font-size:17px">Write the quote for <b>Rachel’s kitchen</b> as a <b>text message</b>, like you send to real clients on WhatsApp: the size, the price, materials included or not, the start day and the deadline. Then <b>record yourself reading it</b> (30 seconds). Send both to Juan.</div>
+  <div class="es" style="font-size:15px">Why: Class 13 starts with your text.</div>
+  <div class="es" style="font-size:14px">ES: Escribe la cotización para la cocina de Rachel como un mensaje de WhatsApp: tamaño, precio, si incluye materiales, día de inicio y fecha límite. Grábate leyéndola, 30 segundos.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You ran a client call from start to finish.</div>
+  <div class="es">Half of Phase 1 is done. Send your text. See you at Class 13.</div>
+  <div class="credits">Teacher's Station · The Milestone Method</div>
+ </div></div>
+
+<script>
+window.verdict12=function(btn){
+ var scr=btn.closest('.scr');
+ var on=function(k){ var i=scr.querySelector('[data-vkey="'+k+'"]'); return !!(i && i.checked); };
+ var out=scr.querySelector('[data-vout]');
+ var msg=(on(1) && on(2) && on(3))
+  ? '<b>Checkpoint passed.</b> You ran the whole call in English. Class 13 opens a new topic: safety on the job.'
+  : '<b>Not yet. That is exactly what a checkpoint is for.</b> Class 13 starts with 10 minutes on the part you missed, then the new topic.';
+ if(!on(4)) msg += '<br>Your small slips (a/the, at/on/in, numbers) go into the Class 13 Meet Fix.';
+ out.innerHTML=msg;
+ out.classList.add('show');
+};
+</script>
+
+</div>
+
+
 
 </div>
 
@@ -6224,7 +6539,7 @@ function verdictShow(btn){
 
 document.querySelectorAll('.scr[data-t="grammarcheck"]').forEach(gcRender);
 
-loadScreens(11);
+loadScreens(12);
 
 document.querySelector('[data-navback]').disabled = true;
 
