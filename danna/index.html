@@ -238,7 +238,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 12 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 13 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(1)">Class 1: Customer calls — open a call without freezing <span>✓</span></div>
@@ -253,6 +253,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(9)">Class 9: Who you work for &mdash; for, at, in, on</div>
   <div class="item" onclick="selectClass(11)">Class 11: Small talk &mdash; Have you ever&hellip;?</div>
   <div class="item active" onclick="selectClass(12)">Class 12: Keep it going &mdash; fillers &amp; no freezing</div>
+  <div class="item" onclick="selectClass(13)">Class 13: How long you’ve been there <span>✓</span></div>
 </div>
 
 <div id="bar"></div>
@@ -4416,6 +4417,255 @@ if(typeof window.expandNext!=='function'){
 
 </div>
 
+<div class="classBlock" data-class="13" data-mech="latency,explain,match,flip,flash,timer,boss">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c13_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 13 · Danna</div>
+  <div class="big">How long you’ve been there</div>
+  <div class="es" style="font-size:16px;line-height:1.55">By the end of this class, you can answer <b>“How long have you…?”</b> with <b>for</b> or <b>since</b>, and start in <b>under 3 seconds</b>.</div>
+  <button class="btn go" data-next>Start</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">3-Second Start · Log Your Time</div>
+  <div class="es" style="font-size:14px">Start every answer today with one of these three. Then finish your sentence.</div>
+  <div class="drill" data-kind="latency" data-key="danna-c13-start" data-openers="Honestly…|So basically…|Now that you ask me…" data-items='[{"q": "How long have you lived in Charleston?"}, {"q": "What music do you play in the van?"}, {"q": "How long have you known your best friend?"}, {"q": "What’s the best part of your route?"}, {"q": "What did you do last weekend?"}, {"q": "Why do you want a job with more English?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Start With An Opener</div>
+  <div class="think">① Did you ask anyone a question in English on your trip? What happened?<br><br>② Does more time in a job always mean someone is better at it?<br><br>③ What job would you like in two years, and how much English does it need?</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · From Last Class</div>
+  <div class="trapItem">
+   <div class="trapWrong">Have you ever went to Querétaro?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>Have you ever <span class=hl>been</span> to Querétaro?</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I use English in a daily basis.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b><span class=hl>On</span> a daily basis.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I have not never been there.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I <span class=hl>have never</span> been there.</b></div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">You already say <i>“I’ve been living here for about four years.”</i> Look at the pieces.</div>
+   <div class="gSlots">
+    <div class="slotLbls"><div class="slotLbl">I’ve + 3rd form</div><div class="slotLbl">for / since</div><div class="slotLbl">time</div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">I’ve worked there</span></div><div class="slotChip" style="--i:1"><span class="w">for</span></div><div class="slotChip" style="--i:2"><span class="w">six years.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">I’ve worked there</span></div><div class="slotChip" style="--i:4"><span class="w">since</span></div><div class="slotChip" style="--i:5"><span class="w">2020.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">He’s lived here</span></div><div class="slotChip" style="--i:7"><span class="w">since</span></div><div class="slotChip" style="--i:8"><span class="w">May.</span></div></div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the sentences</button>
+   <div class="slotNote">The question: <b>How long have you worked there?</b></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">still true</span><span class="useArrow">→</span><span class="useVal">it started before and it <b>continues now</b></span></div>
+   <div class="useRow"><span class="useKey">for</span><span class="useArrow">→</span><span class="useVal">a <b>number</b>: for two days, for six years</span></div>
+   <div class="useRow"><span class="useKey">since</span><span class="useArrow">→</span><span class="useVal">a <b>start point</b>: since Monday, since 2020</span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+  <div class="trapItem">
+   <div class="trapWrong">I work there since 2020.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I<span class=hl>’ve worked</span> there since 2020.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I’ve lived here since four years.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I’ve lived here <span class=hl>for</span> four years.</b></div>
+  </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · For Or Since</div>
+  <div class="es">Tap each one. Then say your own sentence out loud.</div>
+  <div class="exTimeline" data-title="From then to now" data-left="before" data-right="now" data-items='[{"chip": "for", "ev": [{"t": "you started", "x": 15}, {"t": "now", "x": 88}], "span": {"from": 15, "to": 88, "t": "six years"}, "sent": "I’ve worked there <b>for six years</b>.", "say": "How long have you had your car? Answer with for."}, {"chip": "since", "ev": [{"t": "2020", "x": 15, "surprise": true}, {"t": "now", "x": 88}], "arc": true, "sent": "I’ve worked there <b>since 2020</b>.", "say": "Since when have you lived in Charleston?"}, {"chip": "the trap", "ev": [{"t": "2020", "x": 15}, {"t": "now", "x": 88}], "pin": {"x": 52, "t": "for 2020 ✗ → since 2020"}, "sent": "Start date → <b>since</b>. Number of years → <b>for</b>.", "say": "Say two true sentences about you: one with for, one with since."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "for or since", "q": "I’ve driven a van ___ three years.", "a": "for three years"}, {"tag": "for or since", "q": "He’s lived in Mexico ___ January.", "a": "since January"}, {"tag": "the question", "q": "___ have you worked there?", "a": "How long have you worked there?"}, {"tag": "fix the error", "q": "I know her since ten years.", "a": "I’ve known her for ten years."}, {"tag": "say it once, no restarting", "q": "“I’ve been living here for about five, five, four years.”", "a": "I’ve been living here for about four years."}, {"tag": "your turn", "q": "How long have you had your job?", "a": "e.g. Honestly, I’ve had it for about two years."}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag></div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · How Long</div>
+  <div class="howTo">Look at the photo and <b>say the phrase</b>. Tap to check. Then say <b>one true sentence</b>.</div>
+  <div data-flash data-items='[{"img": "photos/c13_for.jpg", "q": "Six years, from then to now. How long have you driven?", "w": "for six years", "m": "For + a period of time.", "s": "I’ve been a driver for six years.", "a": "audio/c13_for.mp3"}, {"img": "photos/c13_since.jpg", "q": "You know the start date. Say it.", "w": "since 2020", "m": "Since + the moment it started.", "s": "I’ve lived in Charleston since 2020.", "a": "audio/c13_since.mp3"}, {"img": "photos/c13_about.jpg", "q": "You are not sure of the exact number.", "w": "about / roughly", "m": "More or less.", "s": "It’s been about four years.", "a": "audio/c13_about.mp3"}, {"img": "photos/c13_while.jpg", "q": "You know the job very well because you have done it a long time.", "w": "been doing this for a while", "m": "A long time, no exact number.", "s": "I’ve been doing this for a while.", "a": "audio/c13_while.mp3"}, {"img": "photos/c13_going.jpg", "q": "Almost three years. The third year is running.", "w": "going on three years", "m": "Almost that number of years.", "s": "It’s going on three years.", "a": "audio/c13_going.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · How Sure Are You?</div>
+  <div class="es">Tap each one and watch the needle. Then answer out loud.</div>
+  <div class="exMeter" data-title="Precision meter" data-left="no idea" data-right="exact" data-items='[{"chip": "exact", "v": 100, "sent": "<b>Exactly</b> six years.", "say": "How long is your normal shift? Answer with exactly."}, {"chip": "about", "v": 65, "sent": "<b>About</b> six years.", "say": "How long have you known your best friend? Use about."}, {"chip": "give or take", "v": 45, "sent": "Six years, <b>give or take</b>.", "say": "How long is the drive to Mexico? Add give or take at the end."}, {"chip": "a while", "v": 20, "sent": "<b>For a while</b> now.", "say": "How long have you liked rock? Say for a while."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es">Three phrases for talking about time. Tap a phrase, then tap what it means.</div>
+  <div class="matchWrap" data-items='[{"p": "Off the top of my head,…", "m": "You answer now, without checking the exact number.", "ex": "“Off the top of my head, about four years.”", "a": "audio/c13_offtop.mp3", "tag": "start an answer"}, {"p": "…, give or take.", "m": "The number can be a little more or a little less.", "ex": "“Six years, give or take.”", "a": "audio/c13_givetake.mp3", "tag": "end an answer"}, {"p": "Time flies!", "m": "You are surprised that so much time has passed.", "ex": "“Six years already? Time flies!”", "a": "audio/c13_flies.mp3", "tag": "react"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Fire Them</div>
+  <div class="es">Flip a card. Start with an opener and use one time phrase.</div>
+  <div class="flipCount"></div>
+  <div class="flipGrid" data-items='[{"k": "❓", "p": "A new coworker asks: “How long have you been a driver?” You don’t know the exact number."}, {"k": "❓", "p": "Your friend says: “You’ve lived in the US for years now!” React."}, {"k": "❓", "p": "A customer asks how long you’ve delivered in this area. Give a number that is not exact."}, {"k": "❓", "p": "Someone asks: “How long have you liked Scorpions?” Start in 3 seconds."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Pronunciation · The Small ’ve And ’s</div>
+  <div class="es">Tap, listen, copy it three times. The helper is tiny but it is there.</div>
+  <button class="opt" data-audio="audio/c13_ive.mp3" onclick="playAudio(this)">I’ve worked there 🔊</button>
+  <button class="opt" data-audio="audio/c13_hes.mp3" onclick="playAudio(this)">He’s lived here 🔊</button>
+  <button class="opt" data-audio="audio/c13_shes.mp3" onclick="playAudio(this)">She’s been there 🔊</button>
+  <button class="opt" data-audio="audio/c13_howlong.mp3" onclick="playAudio(this)">How long have you…? 🔊</button>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c13_while.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 1 · 60 Seconds · The New Coworker</div>
+  <div class="think">“Hey, I’m new here. So, how long have you been doing this?”</div>
+  <div class="es" style="font-size:15px">Start with an opener. Answer with <b>for</b> or <b>since</b>, add one detail, then ask: <i>What about you?</i></div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next round</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c13_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 2 · 90 Seconds · The Interview</div>
+  <div class="think">A manager is interviewing you for a job with more English.</div>
+  <div class="es" style="font-size:15px">“How long have you been a driver? How long have you lived here? How long have you studied English? Why this job?”<br><br>Every answer starts in <b>under 3 seconds</b>. Then ask the manager one “How long…?” question.</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["How long have you worked at your job? Opener first, then for.", "Since when have you lived in Charleston?", "Ask me how long I’ve been a teacher.", "Fix it out loud: “I know him since five years.”", "You don’t know the exact number: how long have you had your phone?", "I say: “I’ve been here ten years.” React, then ask one question."]'>
+   <div class="bossTop"><span class="bossName">⚔ Final Check</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · In The Break Room</div>
+  <img class="sceneImg" src="photos/c13_while.jpg" alt="A worker in a warehouse">
+  <div class="es">Sarah is new at work. Answer in your own words.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox"><b>Sarah:</b> So how long have you been doing this?<br><b>You:</b> Honestly, about two years, give or take.<br><b>Sarah:</b> Oh, wow. And how long have you lived here?<br><b>You:</b> So basically, since 2020.<br><b>Sarah:</b> Time flies, right?<br><b>You:</b> For real. What about you?<br><b>Sarah:</b> I’ve been here since Monday!</div>
+  <div class="think" style="font-size:18px">1. Who is new?<br>2. How long has Sarah been there?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox">1. Sarah.<br>2. Since Monday.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework</div>
+  <div class="sent" style="text-align:left;font-size:17px">1. 🎙️ <b>App voice check, 60 seconds:</b> “How long?” about your job, your city and your music. Start each one with an opener.</div>
+  <div class="sent" style="text-align:left;font-size:17px">2. ⏱ Run the <b>3-Second Start</b> screen in this class twice this week and compare your times.</div>
+  <div class="sent" style="text-align:left;font-size:17px">3. 🌍 Ask your coworker one “How long have you…?” question. Next class starts with their answer.</div>
+  <div class="es" style="font-size:14px">ES: for + cantidad de tiempo · since + momento en que empezó.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You can say how long, and you can start fast.</div>
+  <div class="es">See you at Class 14.</div>
+  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+
+</div>
+
+
+
 
 </div>
 <script>
@@ -4606,7 +4856,7 @@ function tprNav(btn, delta){
   audioBtn._player = null;
   scr.querySelectorAll('[data-tprdots] .dot').forEach((d,n)=>d.classList.toggle('lit', n===i));
 }
-loadScreens(12);
+loadScreens(13);
 </script>
 <!-- DELIGHT:SHELL:START — motion layer v1 (ts-class-app). Additive: wraps show(), touches no class content. Safe to retrofit into any live student file. -->
 <style id="delight-shell">
@@ -5442,6 +5692,129 @@ html.dFit .hfWrap{max-width:560px}
 })();
 </script>
 <!-- DELIGHT:HEAR:END -->
+<!-- DELIGHT:DRILL:START — scored drill + 3-second start log v1 (ts-class-app, 14 Dec 2026). data-t="drill". .drill[data-kind="score"]: the student says each item OUT LOUD, then picks an option or checks the key; score against data-need. .drill[data-kind="latency"]: a timer runs from the question until the first word. Both keep the last 5 results on this device (localStorage). -->
+<style>
+.scr[data-t="drill"]{justify-content:safe center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.scr[data-t="drill"] .stack{padding-top:58px;gap:12px}
+html.dFit .scr[data-t="drill"] .stack{padding-top:14px;padding-bottom:14px;gap:9px}
+.drill{width:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
+.drill .dHead{font-family:'Poppins',system-ui,sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:rgba(244,238,246,.62)}
+.drill .dQ{font-size:22px;line-height:1.45;text-align:center;color:var(--ink);min-height:32px}
+.drill .dRow{display:flex;gap:8px;width:100%;max-width:360px}
+.drill .dRow .opt{flex:1;min-height:56px}
+.drill .btn{min-height:54px;max-width:360px}
+.drill .keyBox{text-align:center}
+.drill .dOk{border-color:#6FCF97 !important;background:rgba(111,207,151,.16) !important}
+.drill .dNo{border-color:#E08A83 !important;background:rgba(224,138,131,.16) !important}
+.drill .dBig{font-family:'Poppins',system-ui,sans-serif;font-size:44px;font-weight:600;color:var(--go);line-height:1.1}
+.drill .dBig.slow{color:#E08A83}
+.drill .dLog{width:100%;max-width:360px;font-size:14px;line-height:1.6;color:rgba(244,238,246,.75);text-align:center}
+.drill .dOpeners{font-family:'Poppins',system-ui,sans-serif;font-size:15px;font-weight:600;color:var(--go);text-align:center;line-height:1.7}
+</style>
+<script>
+(function(){
+  function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+  function btn(cls, label, fn){ var b=el('button',cls,label); b.type='button'; b.addEventListener('click',function(ev){ ev.stopPropagation(); fn(b); }); return b; }
+  function logGet(k){ try{ return JSON.parse(localStorage.getItem(k)||'[]'); }catch(e){ return []; } }
+  function logAdd(k, line){ var l=logGet(k); var d=new Date(); l.unshift(d.toLocaleDateString('en-US',{month:'short',day:'numeric'})+' · '+line); l=l.slice(0,5); try{ localStorage.setItem(k,JSON.stringify(l)); }catch(e){} return l; }
+  function say(src){ if(!src) return; var a=new Audio(src); a.play().catch(function(){}); }
+
+  function score(w){
+    var items=JSON.parse(w.dataset.items), need=+w.dataset.need, key='ts-drill-'+w.dataset.key;
+    var i=0, ok=0;
+    var next=w.closest('.stack').querySelector('[data-next]');
+    function draw(){
+      w.innerHTML=''; var it=items[i];
+      w.appendChild(el('div','dHead','Item '+(i+1)+' of '+items.length+' · score '+ok+' · need '+need));
+      if(it.tag) w.appendChild(el('div','es',it.tag));
+      w.appendChild(el('div','dQ',it.q));
+      if(it.au) w.appendChild(btn('btn','Play the sentence',function(){ say(it.au); }));
+      var keyBox=el('div','keyBox','<b>'+it.a+'</b>');
+      var done=false;
+      function move(){ i++; if(i<items.length) draw(); else finish(); }
+      if(it.o){
+        var row=el('div','dRow');
+        it.o.forEach(function(label,n){
+          row.appendChild(btn('opt',label,function(b){
+            if(done) return; done=true;
+            if(n===it.c){ ok++; b.classList.add('dOk'); } else { b.classList.add('dNo'); row.children[it.c].classList.add('dOk'); }
+            keyBox.classList.add('show');
+            w.appendChild(btn('btn go', i<items.length-1?'Next':'See my score', move));
+          }));
+        });
+        w.appendChild(row); w.appendChild(keyBox);
+      } else {
+        var check=btn('btn','Say it out loud, then check',function(){
+          keyBox.classList.add('show'); check.remove(); if(it.ka) say(it.ka);
+          var row=el('div','dRow');
+          row.appendChild(btn('opt','✗ Missed',move));
+          row.appendChild(btn('opt','✓ Got it',function(){ ok++; move(); }));
+          w.appendChild(row);
+        });
+        w.appendChild(check); w.appendChild(keyBox);
+      }
+    }
+    function finish(){
+      var pass=ok>=need, log=logAdd(key, ok+'/'+items.length+(pass?' ✓':''));
+      w.innerHTML='';
+      w.appendChild(el('div','dBig'+(pass?'':' slow'), ok+' / '+items.length));
+      w.appendChild(el('div','dQ', pass?w.dataset.pass:w.dataset.fail));
+      w.appendChild(el('div','dLog','<b>Log</b><br>'+log.join('<br>')));
+      w.appendChild(btn('btn','Run it again',function(){ i=0; ok=0; draw(); }));
+      if(next) next.style.display='';
+    }
+    draw();
+  }
+
+  function latency(w){
+    var items=JSON.parse(w.dataset.items), key='ts-drill-'+w.dataset.key, openers=w.dataset.openers.split('|');
+    var i=0, times=[], t0=0, tick=null;
+    var next=w.closest('.stack').querySelector('[data-next]');
+    function stop(){ if(tick){ clearInterval(tick); tick=null; } }
+    function head(){
+      w.innerHTML='';
+      w.appendChild(el('div','dOpeners',openers.join('<br>')));
+      w.appendChild(el('div','dHead','Question '+(i+1)+' of '+items.length+' · goal: under 3 seconds'));
+    }
+    function ready(){
+      stop(); head();
+      w.appendChild(el('div','dQ','Ready? Your first words are one of the three openers.'));
+      w.appendChild(btn('btn go','Show the question',run));
+    }
+    function run(){
+      head();
+      w.appendChild(el('div','dQ',items[i].q));
+      var clock=el('div','dBig','0.0'); w.appendChild(clock);
+      t0=performance.now();
+      tick=setInterval(function(){ var s=(performance.now()-t0)/1000; clock.textContent=s.toFixed(1); clock.classList.toggle('slow',s>3); },100);
+      w.appendChild(btn('btn go','Stop: first word said',function(){
+        stop(); var s=Math.round((performance.now()-t0)/100)/10; times.push(s);
+        clock.textContent=s.toFixed(1)+' s'; clock.classList.toggle('slow',s>3);
+        this_.remove();
+        w.appendChild(el('div','es','Now finish your answer.'));
+        w.appendChild(btn('btn', i<items.length-1?'Next question':'See my times', function(){ i++; if(i<items.length) ready(); else finish(); }));
+      }));
+      var this_=w.lastChild;
+    }
+    function finish(){
+      var under=times.filter(function(s){ return s<=3; }).length;
+      var avg=(times.reduce(function(a,b){ return a+b; },0)/times.length).toFixed(1);
+      var log=logAdd(key, under+'/'+times.length+' under 3 s · average '+avg+' s');
+      w.innerHTML='';
+      w.appendChild(el('div','dBig'+(under>=times.length-1?'':' slow'), under+' / '+times.length));
+      w.appendChild(el('div','dQ','started in under 3 seconds · average '+avg+' s'));
+      w.appendChild(el('div','dLog','Times: '+times.map(function(s){ return s.toFixed(1); }).join(' · ')+'<br><br><b>Log</b><br>'+log.join('<br>')));
+      w.appendChild(btn('btn','Run it again',function(){ i=0; times=[]; ready(); }));
+      if(next) next.style.display='';
+    }
+    ready();
+  }
+
+  document.querySelectorAll('.drill[data-items]').forEach(function(w){ (w.dataset.kind==='latency'?latency:score)(w); });
+})();
+</script>
+<!-- DELIGHT:DRILL:END -->
+
 <!-- DELIGHT:FIT:START — desktop fit v1 (ts-class-app). Landscape computer windows only: the app fills the window at any browser zoom, and each screen shrinks to fit before it scrolls. Phones and portrait windows are untouched. -->
 <style>
 html.dFit,html.dFit body{background:var(--ob)}
