@@ -238,7 +238,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 13 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 14 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(1)">Class 1: Customer calls — open a call without freezing <span>✓</span></div>
@@ -254,6 +254,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(11)">Class 11: Small talk &mdash; Have you ever&hellip;?</div>
   <div class="item active" onclick="selectClass(12)">Class 12: Keep it going &mdash; fillers &amp; no freezing</div>
   <div class="item" onclick="selectClass(13)">Class 13: How long you’ve been there <span>✓</span></div>
+  <div class="item" onclick="selectClass(14)">Class 14: Today vs yesterday <span>✓</span></div>
 </div>
 
 <div id="bar"></div>
@@ -4664,6 +4665,264 @@ if(typeof window.expandNext!=='function'){
 
 </div>
 
+<div class="classBlock" data-class="14" data-mech="score,latency,explain,match,flip,flash,timer,boss">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c14_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 14 · Danna</div>
+  <div class="big">Today vs yesterday</div>
+  <div class="es" style="font-size:16px;line-height:1.55">By the end of this class, you can say what you’ve <b>already</b> done today and what you <b>did</b> yesterday, and start your answer in <b>under 3 seconds</b>.</div>
+  <button class="btn go" data-next>Start</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Start With An Opener</div>
+  <div class="think">① Is it better to finish half of everything or all of one thing before lunch? Why?<br><br>② Can a good driver fall behind? What does a good driver do then?<br><br>③ What do you want to say in English by March that you can’t say today?</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">3-Second Start · Log Your Time</div>
+  <div class="es" style="font-size:14px">Start every answer with one of these three. Then finish your sentence. <b>Write your times in your notebook.</b></div>
+  <div class="drill" data-kind="latency" data-key="danna-c14-start" data-openers="Honestly…|So basically…|Now that you ask me…" data-items='[{"q": "What have you already done today?"}, {"q": "What did you do last night?"}, {"q": "How long have you had your phone?"}, {"q": "What song have you listened to the most this week?"}, {"q": "Have you eaten yet today?"}, {"q": "Why is the first hour of your route the hardest?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Cold Check · For Or Since?</div>
+  <div class="es" style="font-size:14px">Say the whole sentence out loud first. Then tap your choice. Goal: 3 of 4.</div>
+  <div class="drill" data-kind="score" data-key="danna-c14-forsince" data-need="3" data-pass="Good. for and since are staying." data-fail="Not yet. We run these four again at the start of the next class." data-items='[{"tag": "for or since", "q": "She’s been a driver ___ two months.", "o": ["for", "since"], "c": 0, "a": "She’s been a driver for two months."}, {"tag": "for or since", "q": "We’ve had this van ___ Monday.", "o": ["for", "since"], "c": 1, "a": "We’ve had this van since Monday."}, {"tag": "the question", "q": "___ have you listened to the Scorpions?", "o": ["How long", "Since when did"], "c": 0, "a": "How long have you listened to the Scorpions?"}, {"tag": "fix the error", "q": "I’m living here since 2020.", "o": ["I’ve lived here since 2020.", "I live here for 2020."], "c": 0, "a": "I’ve lived here since 2020."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · From Last Class</div>
+  <div class="trapItem">
+   <div class="trapWrong">I’ve had used the scanner.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I’ve <span class=hl>used</span> the scanner.</b> Or: <b>I’ve <span class=hl>been using</span> it.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I’ve been having this job for a year.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I’ve <span class=hl>had</span> this job for a year.</b> have = no “been -ing”.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I have not never been late.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I <span class=hl>have never</span> been late.</b> One negative only.</div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">Is the time still going? Or is it over? That decides the verb.</div>
+   <div class="gSlots">
+    <div class="slotLbls"><div class="slotLbl">the time</div><div class="slotLbl">the verb</div><div class="slotLbl">the sentence</div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">today isn’t over</span></div><div class="slotChip" style="--i:1"><span class="w">I’ve delivered</span></div><div class="slotChip" style="--i:2"><span class="w">forty stops so far.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">yesterday is over</span></div><div class="slotChip" style="--i:4"><span class="w">I delivered</span></div><div class="slotChip" style="--i:5"><span class="w">sixty stops yesterday.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">a minute ago</span></div><div class="slotChip" style="--i:7"><span class="w">I’ve just finished</span></div><div class="slotChip" style="--i:8"><span class="w">my lunch.</span></div></div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the sentences</button>
+   <div class="slotNote"><b>already</b> goes in the middle: I’ve <b>already</b> finished. <b>yet</b> goes at the end: I haven’t finished <b>yet</b>.</div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">so far · already · just · yet</span><span class="useArrow">→</span><span class="useVal">the time is <b>still going</b>: <b>I’ve</b> delivered…</span></div>
+   <div class="useRow"><span class="useKey">yesterday · last night · at 3 PM</span><span class="useArrow">→</span><span class="useVal">the time is <b>over</b>: I <b>delivered</b>…</span></div>
+   <div class="useRow"><span class="useKey">a question with yet</span><span class="useArrow">→</span><span class="useVal"><b>Have</b> you finished <b>yet</b>?</span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+  <div class="trapItem">
+   <div class="trapWrong">I have delivered sixty stops yesterday.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I <span class=hl>delivered</span> sixty stops yesterday.</b> A finished time word means past simple.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">Did you finish yet?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b><span class=hl>Have</span> you finished yet?</b></div>
+  </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · Is The Time Over?</div>
+  <div class="es">Tap each one. Then say your own sentence out loud.</div>
+  <div class="exTimeline" data-title="Today and yesterday" data-left="before" data-right="now" data-items='[{"chip": "so far today", "ev": [{"t": "6 AM", "x": 12}, {"t": "now", "x": 88}], "span": {"from": 12, "to": 88, "t": "today isn’t over"}, "sent": "<b>So far today</b>, I’ve delivered forty stops.", "say": "What have you done so far today? Start with an opener."}, {"chip": "yesterday", "ev": [{"t": "yesterday", "x": 20, "surprise": true}], "pin": {"x": 85, "t": "now"}, "sent": "I delivered sixty stops <b>yesterday</b>.", "say": "How many stops did you deliver yesterday, give or take?"}, {"chip": "just", "ev": [{"t": "a minute ago", "x": 74, "surprise": true}, {"t": "now", "x": 90}], "sent": "I’ve <b>just</b> finished my lunch.", "say": "What have you just finished?"}, {"chip": "yet", "ev": [{"t": "wave 2", "x": 18}, {"t": "still waiting", "x": 86}], "arc": true, "sent": "I haven’t finished <b>yet</b>.", "say": "What haven’t you finished yet today?"}, {"chip": "the trap", "ev": [{"t": "yesterday", "x": 25, "bad": "I have seen him", "fix": "I saw him"}], "sent": "<b>yesterday</b> → past simple.", "say": "Fix it out loud: “I have called the customer yesterday.”"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "today isn’t over", "q": "I ___ (deliver) forty stops so far today.", "a": "I’ve delivered forty stops so far today."}, {"tag": "yesterday is over", "q": "I ___ (deliver) sixty stops yesterday.", "a": "I delivered sixty stops yesterday."}, {"tag": "already", "q": "Put already in: “I’ve finished the first wave.”", "a": "I’ve already finished the first wave."}, {"tag": "fix the error", "q": "Did you finish yet?", "a": "Have you finished yet?"}, {"tag": "fix the error", "q": "I have seen the dispatcher yesterday.", "a": "I saw the dispatcher yesterday."}, {"tag": "your turn", "q": "Tell me one thing you’ve already done today.", "a": "e.g. Honestly, I’ve already had two coffees."}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag></div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Progress Talk</div>
+  <div class="howTo">Look at the photo and <b>say the phrase</b>. Tap to check. Then say <b>one true sentence</b> about your route.</div>
+  <div data-flash data-items='[{"img": "photos/c14_sofar.jpg", "q": "Some boxes are ticked, some are not. How is your day?", "w": "so far", "m": "Until now. The day isn’t over.", "s": "So far today, I’ve delivered forty stops.", "a": "audio/c14_sofar.mp3"}, {"img": "photos/c14_finished.jpg", "q": "He is tired because he finished a minute ago.", "w": "just finished", "m": "A very short time ago.", "s": "I’ve just finished my route.", "a": "audio/c14_finished.mp3"}, {"img": "photos/c14_left.jpg", "q": "Look at all those boxes. They are not delivered.", "w": "still got … left", "m": "There is more to do.", "s": "I’ve still got twenty stops left.", "a": "audio/c14_left.mp3"}, {"img": "photos/c14_behind.jpg", "q": "Everyone is ahead of him.", "w": "fall behind", "m": "Go slower than the plan.", "s": "I fell behind on the second wave.", "a": "audio/c14_behind.mp3"}, {"img": "photos/c14_catch.jpg", "q": "She is almost next to him now.", "w": "catch up", "m": "Reach the same point as the others.", "s": "I’ll catch up after lunch.", "a": "audio/c14_catch.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · How Done Are You?</div>
+  <div class="es">Tap each one and watch the needle. Then answer out loud.</div>
+  <div class="exMeter" data-title="Progress meter" data-left="not started" data-right="done" data-items='[{"chip": "already", "v": 100, "sent": "I’ve <b>already</b> finished the first wave.", "say": "What have you already done this morning?"}, {"chip": "just finished", "v": 88, "sent": "I’ve <b>just finished</b> lunch.", "say": "What did you just finish? Start with an opener."}, {"chip": "so far", "v": 60, "sent": "<b>So far</b> today, so good.", "say": "How is your week so far?"}, {"chip": "still got … left", "v": 30, "sent": "I’ve <b>still got</b> twenty stops <b>left</b>.", "say": "How many stops do you usually have left at noon?"}, {"chip": "not … yet", "v": 8, "sent": "I haven’t started the second wave <b>yet</b>.", "say": "What haven’t you done yet today?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es">Three phrases you can use anywhere. Tap a phrase, then tap what it means.</div>
+  <div class="matchWrap" data-items='[{"p": "I’m on it.", "m": "You tell someone you are already working on it right now.", "ex": "“Can you check the gate code?” “I’m on it.”", "a": "audio/c14_onit.mp3", "tag": "react to a request"}, {"p": "I’m getting there.", "m": "You are not finished, but you are moving forward.", "ex": "“How’s the route?” “I’m getting there.”", "a": "audio/c14_getting.mp3", "tag": "+ I’m"}, {"p": "Better late than never.", "m": "It happened late, but it is still good that it happened.", "ex": "“I called the customer at five.” “Better late than never.”", "a": "audio/c14_better.mp3", "tag": "react"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Fire Them</div>
+  <div class="es">Flip a card. Start with an opener, then use one phrase.</div>
+  <div class="flipCount"></div>
+  <div class="flipGrid" data-items='[{"k": "❓", "p": "Dispatch asks: “Can you check the gate code for stop 14?” Say yes, fast."}, {"k": "❓", "p": "A coworker asks: “How’s your route?” You are not done, but it is going OK."}, {"k": "❓", "p": "You send the delivery photo three hours late. Your coworker smiles. React."}, {"k": "❓", "p": "Dispatch says: “Call the customer back.” Start in 3 seconds."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Pronunciation · Weak “Have” And Twenty</div>
+  <div class="es">Tap, listen, copy it three times. In questions, <b>have</b> almost disappears: “əv-yu”.</div>
+  <button class="opt" data-audio="audio/c14_haveyou.mp3" onclick="playAudio(this)">Have you finished yet? 🔊</button>
+  <button class="opt" data-audio="audio/c14_ivejust.mp3" onclick="playAudio(this)">I’ve just finished 🔊</button>
+  <button class="opt" data-audio="audio/c14_twenty.mp3" onclick="playAudio(this)">twenty stops (twenny) 🔊</button>
+  <button class="opt" data-audio="audio/c14_center.mp3" onclick="playAudio(this)">the distribution center (sener) 🔊</button>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c10_dispatch.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 1 · 60 Seconds · The Status Call</div>
+  <div class="think">It’s 2 PM. Dispatch calls: “Give me your status.”</div>
+  <div class="es" style="font-size:15px">Start with an opener. Say <b>three things you’ve already done</b>, <b>one thing you haven’t done yet</b>, and <b>compare with yesterday</b>. Use: <b>I’m on it · I’m getting there · Better late than never.</b></div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next round</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c9_station.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 2 · 90 Seconds · You’re Behind</div>
+  <div class="think">38 stops. 3 hours left. Dispatch: “What’s the problem, and how will you catch up?”</div>
+  <div class="es" style="font-size:15px">Say what has <b>already</b> happened, what is <b>still</b> left, and your plan. Be ready for: “Can you take 5 more?” Use <b>It slipped my mind</b> or <b>Come to think of it</b> once.</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["How many stops have you done so far today? Opener first.", "Say what you’ve already done and what you haven’t done yet.", "Fix it out loud: “I have delivered sixty stops yesterday.”", "Ask me if I’ve finished yet. Say “have” softly.", "You forgot to scan one package. Say it with “It slipped my mind”.", "Dispatch asks: “Can you catch up?” Use “I’m on it” and one plan."]'>
+   <div class="bossTop"><span class="bossName">⚔ Final Check</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Lunch Break</div>
+  <img class="sceneImg" src="photos/c9_warehouse.jpg" alt="A worker in a warehouse">
+  <div class="es">Jordan is on break. Answer in your own words.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox"><b>Jordan:</b> Have you finished yet?<br><b>You:</b> Honestly, not yet. I’ve still got twenty stops left.<br><b>Jordan:</b> Same here. I started at six, and I’ve only done thirty.<br><b>You:</b> So basically, I’m getting there. What about yesterday?<br><b>Jordan:</b> Yesterday I finished by four.<br><b>You:</b> Better late than never!</div>
+  <div class="think" style="font-size:18px">1. Has Jordan finished yet?<br>2. When did Jordan start his route?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox">1. No, not yet.<br>2. At six.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework</div>
+  <div class="sent" style="text-align:left;font-size:17px">1. 🎙️ <b>App voice check, 60 seconds:</b> “Today so far” and “Yesterday”. Start each one with an opener.</div>
+  <div class="sent" style="text-align:left;font-size:17px">2. ⏱ Run the <b>3-Second Start</b> screen twice and write both times in your notebook. Next class starts with your comparison.</div>
+  <div class="sent" style="text-align:left;font-size:17px">3. 🎧 Listen for <b>already / yet / just</b> in one podcast or song this week. Bring one example.</div>
+  <div class="es" style="font-size:14px">ES: already = ya · yet = todavía (preguntas y negativas) · just = acabo de · so far = hasta ahora.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You can say today, you can say yesterday.</div>
+  <div class="es">See you at Class 15.</div>
+  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+
+</div>
+
+
+
 
 
 
@@ -4856,7 +5115,7 @@ function tprNav(btn, delta){
   audioBtn._player = null;
   scr.querySelectorAll('[data-tprdots] .dot').forEach((d,n)=>d.classList.toggle('lit', n===i));
 }
-loadScreens(13);
+loadScreens(14);
 </script>
 <!-- DELIGHT:SHELL:START — motion layer v1 (ts-class-app). Additive: wraps show(), touches no class content. Safe to retrofit into any live student file. -->
 <style id="delight-shell">
