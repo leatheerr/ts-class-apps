@@ -336,7 +336,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
   <span class="brand">TEACHER'S STATION</span>
 
-  <button id="classSelect" onclick="toggleMenu()">Class 12 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 13 ▾</button>
 
 </div>
 
@@ -359,7 +359,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(9)">Class 9: a / an / the — Talking About The Job</div>
   <div class="item" onclick="selectClass(10)">Class 10: at / on / in — Where And When</div>
   <div class="item" onclick="selectClass(11)">Class 11: 🔎 Check — Price, Size, Date</div>
-  <div class="item active" onclick="selectClass(12)">Class 12: 🎯 Mid-Point — Client Consultation</div>
+  <div class="item" onclick="selectClass(12)">Class 12: 🎯 Mid-Point — Client Consultation</div>
+  <div class="item active" onclick="selectClass(13)">Class 13: On The Job Site — Safety Instructions</div>
 
 </div>
 
@@ -6150,6 +6151,310 @@ window.verdict12=function(btn){
 
 </div>
 
+<div class="classBlock" data-class="13" data-mech="latency,explain,grammar,flash,match,flip,tpr,timer,boss">
+<style>
+.classBlock[data-class="13"] .scr{justify-content:safe center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.classBlock[data-class="13"] .scr .stack{padding-top:58px;padding-bottom:28px;gap:14px}
+html.dFit .classBlock[data-class="13"] .scr .stack{padding-top:14px;padding-bottom:16px;gap:10px}
+.classBlock[data-class="13"] .stageRow{display:flex;gap:6px;width:100%;flex-wrap:wrap;justify-content:center}
+.classBlock[data-class="13"] .stageRow span{flex:1;min-width:70px;text-align:center;padding:10px 6px;border-radius:12px;border:2px solid rgba(255,190,0,.5);font-family:'Poppins',system-ui,sans-serif;font-size:14px;font-weight:600;color:var(--go)}
+</style>
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c13_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 13 · Julian</div>
+  <div class="big">On the job site: give and understand safety instructions</div>
+  <div class="es" style="font-size:16px;line-height:1.5;color:rgba(244,238,246,.85)">By the end of this class, you can give clear safety orders on a job site (<b>Turn off the power. Don’t touch it.</b>) and understand a safety instruction the first time you hear it, even with noise.</div>
+  <button class="btn go" data-next>Begin</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Say It Out Loud</div>
+  <div class="think">① What is the most dangerous part of your job? What do you do to stay safe?<br><br>② Your helper has no gloves on. What do you say to him?<br><br>③ Why does a client trust a contractor who talks about safety?</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Quick Call First · Tom’s Voicemail</div>
+  <div class="think" style="font-size:18px">Play it <b>one time</b>. Real speed, no text. Then say: the problem, the size, the days and the deadline.</div>
+  <button class="audio" data-audio="audio/c13_vm.mp3" onclick="playAudio(this)" aria-label="Play the voicemail">🔊</button>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left"><b>Problem:</b> a cracked garage floor<br><b>Size:</b> 18 feet by 12<br><b>Days:</b> Wednesday morning or Friday afternoon<br><b>Deadline:</b> before the 22nd</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Now show the text</button>
+  <div class="keyBox" style="text-align:left">Hi Julian, this is Tom Reed. My garage floor is cracked. It’s about <b>eighteen</b> feet by <b>twelve</b>. I need it fixed before the <b>twenty-second</b>. I’m free <b>Wednesday</b> morning or <b>Friday</b> afternoon. My budget is about <b>twenty-four hundred</b> dollars. Call me back, thanks!</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Quick Call First · You Call Tom Back</div>
+  <div class="stageRow"><span>1 · Greet</span><span>2 · Diagnose</span><span>3 · Quote</span><span>4 · Close</span></div>
+  <div class="think" style="font-size:18px">You lead the call. Ask your questions, give the quote (price, size, days) and close the call. Real speed. No repeats.</div>
+  <div class="es" style="font-size:15px"><b>Use all three:</b> I’ll get back to you · Let me double-check · That works for me</div>
+  <div class="timerRing" data-seconds="360">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">360</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start the call (6 minutes)</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">An order starts with the verb. The thing comes next.</div>
+   <div class="gSlots">
+    <div class="slotLbls"><div class="slotLbl">start with the verb</div><div class="slotLbl">the thing</div><div class="slotLbl">where or when</div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">Turn off</span></div><div class="slotChip" style="--i:1"><span class="w">the power</span></div><div class="slotChip" style="--i:2"><span class="w">before you start.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">Hold</span></div><div class="slotChip" style="--i:4"><span class="w">the ladder</span></div><div class="slotChip" style="--i:5"><span class="w">for me, please.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">Don’t touch</span></div><div class="slotChip" style="--i:7"><span class="w">the wire</span></div><div class="slotChip" style="--i:8"><span class="w">with wet hands.</span></div></div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the orders</button>
+   <div class="slotNote">No “you”, no “-ing”. Just the verb. (Apaga la luz = <b>Turn off</b> the power.)</div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">do it</span><span class="useArrow">→</span><span class="useVal">start with the verb: <b>Wear</b> your gloves.</span></div>
+   <div class="useRow"><span class="useKey">don’t do it</span><span class="useArrow">→</span><span class="useVal"><b>Don’t</b> + verb: <b>Don’t touch</b> it.</span></div>
+   <div class="useRow"><span class="useKey">be kind</span><span class="useArrow">→</span><span class="useVal">add <b>please</b>: <b>Please</b> keep the dog outside.</span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+  <div class="trapItem">
+   <div class="trapWrong">The ladder you hold, please.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b><span class=hl>Hold</span> the ladder, please.</b> The verb goes first, not last.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">No touch the wire!</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b><span class=hl>Don’t touch</span> the wire!</b> Use Don’t, not No.</div>
+  </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · The Safe Order</div>
+  <div class="es">Tap each one. Then say your own order out loud.</div>
+  <div class="exTimeline" data-title="Safe order" data-left="start" data-right="finish" data-items='[{"chip": "first · then", "ev": [{"t": "Turn off the power", "x": 10}, {"t": "Check the wire", "x": 38}, {"t": "Fix it", "x": 64}, {"t": "Turn it on", "x": 90}], "arc": true, "sent": "<b>First</b>, turn off the power. <b>Then</b> check the wire.", "say": "Tell me the steps to change a light. Use first, then, last."}, {"chip": "before you start", "ev": [{"t": "Gloves on", "x": 14}, {"t": "Start work", "x": 82}], "span": {"from": 14, "to": 82, "t": "before you start"}, "sent": "<b>Before you start</b>, put on your gloves.", "say": "What do you do before you start a job?"}, {"chip": "don’t…", "ev": [{"t": "Don’t touch it", "x": 30}, {"t": "Wet hands", "x": 74, "surprise": true}], "sent": "<b>Don’t touch</b> the wire with wet hands.", "say": "Tell your helper one thing not to do on a ladder."}, {"chip": "the trap", "ev": [{"t": "The order", "x": 40, "bad": "The ladder you hold", "fix": "Hold the ladder"}], "sent": "Verb <b>first</b>.", "say": "Fix it out loud: “The power you turn off, please.”"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "the order", "q": "___ off the power. (turn)", "a": "Turn off the power."}, {"tag": "don’t", "q": "___ touch the wire.", "a": "Don’t touch the wire."}, {"tag": "be kind", "q": "Hold the ladder, ___.", "a": "Hold the ladder, please."}, {"tag": "fix the error", "q": "The gloves you wear, please.", "a": "Wear your gloves, please."}, {"tag": "fix the error", "q": "No touch the saw!", "a": "Don’t touch the saw!"}, {"tag": "your turn", "q": "Tell your helper to write down the measurements.", "a": "Write down the measurements."}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag></div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Job-Site Words</div>
+  <div class="howTo">Look at the photo and <b>say the word</b>. Tap to check. Then say <b>one true sentence</b> about your job.</div>
+  <div data-flash data-items='[{"img": "photos/c13_hazard.jpg", "q": "A loose wire on the floor. It can hurt someone. What is it?", "w": "hazard", "m": "Something that can hurt you.", "s": "A loose wire is a hazard.", "a": "audio/c13_hazard.mp3"}, {"img": "photos/c13_danger.jpg", "q": "The red sign says: Keep out. What is on the sign?", "w": "danger", "m": "A place or thing where you can get hurt.", "s": "Danger! Keep out.", "a": "audio/c13_danger.mp3"}, {"img": "photos/c13_safety.jpg", "q": "Gloves, a helmet and glasses protect you. What is all this?", "w": "safety", "m": "Being protected from getting hurt.", "s": "Safety first: wear your gloves.", "a": "audio/c13_safety.mp3"}, {"img": "photos/c13_point.jpg", "q": "He shows the problem on the wall with his finger. What does he do?", "w": "point (to)", "m": "Show something with your finger.", "s": "Point to the problem, please.", "a": "audio/c13_point.mp3"}, {"img": "photos/c13_turnoff.jpg", "q": "Before you fix the wire, you stop the electricity at the box. What do you do?", "w": "turn off · turn on", "m": "Stop the power or start it with a switch.", "s": "Turn off the power. Then turn it on.", "a": "audio/c13_turnoff.mp3"}, {"img": "photos/c13_writedown.jpg", "q": "She puts the numbers on paper. What does she do?", "w": "write down", "m": "Put information on paper so you don’t forget.", "s": "Write down the number on the box.", "a": "audio/c13_writedown.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · How Strong Is The Order?</div>
+  <div class="es">Tap each one and watch the needle. Then say it with the right voice.</div>
+  <div class="exMeter" data-title="Order strength" data-left="calm" data-right="emergency" data-items='[{"chip": "Please be careful.", "v": 15, "sent": "<b>Please</b> be careful with the wire.", "say": "Say it kindly to a client’s child near your tools."}, {"chip": "Watch your step.", "v": 38, "sent": "<b>Watch your step.</b> The floor is wet.", "say": "Say it to your helper on a wet floor."}, {"chip": "Be careful!", "v": 60, "sent": "<b>Be careful!</b> That cable is hot.", "say": "Say it with a stronger voice."}, {"chip": "Watch out!", "v": 82, "sent": "<b>Watch out!</b> The ladder is moving!", "say": "Shout it. Someone is under the ladder."}, {"chip": "Stop! Don’t touch it!", "v": 100, "sent": "<b>Stop!</b> <b>Don’t touch it!</b>", "say": "Your helper is about to touch a live wire. Say it now."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · Verb First</div>
+  <div class="trapItem">
+   <div class="trapWrong">I go to material buy in Home Depot and Lowe’s.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I go to Home Depot and Lowe’s <span class=hl>to buy</span> materials.</b> Say the action first.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">The power you turn off first.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b><span class=hl>Turn off</span> the power first.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I buy at Home Depot the material.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I buy <span class=hl>the materials</span> at Home Depot.</b> The thing comes before the place.</div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">3-Second Start · Log Your Time</div>
+  <div class="es" style="font-size:14px">Start every answer with one of these three. Then say the <b>verb first</b>. <b>Write your times in your notebook.</b></div>
+  <div class="drill" data-kind="latency" data-key="julian-c13-start" data-openers="Let me see…|OK, so…|Well…" data-items='[{"q": "Where do you buy your materials?"}, {"q": "What do you do before you start a job?"}, {"q": "What do you tell a new helper first?"}, {"q": "What do you write down at a client’s house?"}, {"q": "Where do you put your tools at the end of the day?"}, {"q": "What do you do when your helper has no gloves?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match It</div>
+  <div class="es">Tap a phrase, then the situation it fits.</div>
+  <div class="matchWrap" data-items='[{"p": "Watch out!", "m": "You shout this when something dangerous is about to happen.", "ex": "“Watch out! The ladder is moving!”", "a": "audio/c13_watchout.mp3", "tag": "new"}, {"p": "Just in case.", "m": "You do something now because a problem might happen later.", "img": "photos/c10_incase.jpg", "ex": "“Wear your gloves, just in case.”", "a": "audio/c10_justincase.mp3", "tag": "14 Oct"}, {"p": "I’ll get back to you.", "m": "You don’t have the answer now. You will call or text later.", "img": "photos/c12_getback.jpg", "ex": "“Let me check the price. I’ll get back to you.”", "a": "audio/c12_getback.mp3", "tag": "Class 12"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Fire Them</div>
+  <div class="es">Flip a card. Answer out loud with one phrase.</div>
+  <div class="flipCount"></div>
+  <div class="flipGrid" data-items='[{"k": "❓", "p": "Your helper is standing under a ladder, and someone moves it. React, fast."}, {"k": "❓", "p": "The client asks: “Is it safe for my dog in the garage?” You aren’t sure. Answer kindly."}, {"k": "❓", "p": "The client asks for a price, but you need to check the materials first. Close the call."}, {"k": "❓", "p": "Your helper says: “I don’t need gloves for a small job.” Tell him to wear them, and say why."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="tpr" data-idx="0" data-items='[{"w": "Instruction 1", "a": "audio/c13_n1.mp3"}, {"w": "Instruction 2", "a": "audio/c13_n2.mp3"}, {"w": "Instruction 3", "a": "audio/c13_n3.mp3"}, {"w": "Instruction 4", "a": "audio/c13_n4.mp3"}, {"w": "Instruction 5", "a": "audio/c13_n5.mp3"}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Hear It First · Noisy Job Site</div>
+  <div class="howTo">Tap the sound once. There is machine noise behind it. Say <b>what to do</b>: the action and the thing. Then go to the next one.</div>
+  <button class="audio" data-audio="audio/c13_n1.mp3" onclick="playAudio(this)" aria-label="Play the instruction">🔊</button>
+  <div class="word" data-tprword>Instruction 1</div>
+  <div class="dots" data-tprdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" onclick="tprNav(this,-1)" style="flex:0 0 60px" aria-label="Previous instruction">&#8249;</button>
+   <button class="opt mid" onclick="tprNav(this,1)" style="flex:1">Next instruction &#8250;</button>
+  </div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left;line-height:1.6">1. turn off the power · check the wire<br>2. don’t touch the cable · hold the ladder<br>3. put on gloves · point to the problem<br>4. write down the number · call him<br>5. stop · don’t walk there (the floor is wet)</div>
+  <button class="btn go" data-next>Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Say It Clearly · Order Stress</div>
+  <div class="es">Orders are short and loud on the two important words: <b>TURN off the POW-er</b> · <b>DON’T TOUCH it</b> · <b>HOLD the LAD-der</b>. Copy each one three times, then once with “please”, softer.</div>
+  <button class="opt" data-audio="audio/c13_p1.mp3" onclick="playAudio(this)">Turn off the power. 🔊</button>
+  <button class="opt" data-audio="audio/c13_p2.mp3" onclick="playAudio(this)">Don’t touch it! 🔊</button>
+  <button class="opt" data-audio="audio/c13_p3.mp3" onclick="playAudio(this)">Hold the ladder. 🔊</button>
+  <button class="opt" data-audio="audio/c13_p4.mp3" onclick="playAudio(this)">Watch out! 🔊</button>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c13_site.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 1 · 60 Seconds · Walk The Site</div>
+  <div class="think">A messy room: tools, cables, a ladder. Your helper arrives in one minute.</div>
+  <div class="es" style="font-size:15px">Point at the problems and give <b>five safety orders</b>. Use <b>hazard</b>, <b>danger</b> and one <b>Watch out!</b></div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next round</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c13_ladder.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 2 · 90 Seconds · Near Miss</div>
+  <div class="think">Carlos, your helper, calls: “Julian, the ladder moved and I almost fell.”</div>
+  <div class="es" style="font-size:15px">Ask what happened. Check that he’s OK. Give <b>three orders</b> and write it down. Close with <b>I’ll get back to you</b> or <b>Just in case</b>. Be ready for: “Should I turn off the power?”</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["Tell your helper to turn off the power. Start in 3 seconds.", "Fix it out loud: “The ladder you hold, please.”", "Say: I go to Home Depot to buy materials. Verb first!", "Your helper is next to the saw. Shout a warning.", "Give two orders before the job starts, and end with “just in case”.", "The client asks: “Is it safe?” Answer kindly. If you aren’t sure, say “I’ll get back to you”."]'>
+   <div class="bossTop"><span class="bossName">⚔ Final Check</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Mrs. Lee’s Son</div>
+  <img class="sceneImg" src="photos/c13_client.jpg" alt="A family talking with a contractor in an empty room">
+  <div class="es">Mrs. Lee’s son wants to watch you cut the tile. Answer in your own words.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox" style="text-align:left"><b>Mrs. Lee:</b> Julian, can my son watch you cut the tile?<br><b>You:</b> Sorry, Mrs. Lee, it’s not safe. Please keep him outside today.<br><b>Mrs. Lee:</b> Oh, OK. Where can he wait?<br><b>You:</b> In the living room. Watch out for the cables, just in case!<br><b>Mrs. Lee:</b> Thanks. When do you finish?<br><b>You:</b> Tomorrow at four. I’ll get back to you with the final price tonight.</div>
+  <div class="think" style="font-size:18px">1. Why can’t the boy watch?<br>2. Where does Julian say he can wait?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. It’s not safe (Julian cuts tile).<br>2. In the living room.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework · A Short Briefing</div>
+  <div class="sent" style="text-align:left;font-size:17px">1. 🎙️ <b>Record a 45-second safety briefing</b> for a new helper: five orders, two with <b>Don’t</b>, and one <b>Just in case</b>. Send it to Juan.</div>
+  <div class="sent" style="text-align:left;font-size:17px">2. ⏱ Run the <b>3-Second Start</b> screen once. Write your best time and your worst time.</div>
+  <div class="es" style="font-size:15px">Why: Class 14 starts with your briefing.</div>
+  <div class="es" style="font-size:14px">ES: Graba una charla de seguridad de 45 segundos para un ayudante nuevo: cinco órdenes, dos con “Don’t” y una con “Just in case”. Mándasela a Juan. Luego haz el ejercicio de 3 segundos una vez y anota tu mejor y tu peor tiempo.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You can give an order, and you can understand one.</div>
+  <div class="es">Send your briefing. See you at Class 14.</div>
+  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+
+</div>
+
+
+
 
 
 </div>
@@ -6574,7 +6879,7 @@ function verdictShow(btn){
 
 document.querySelectorAll('.scr[data-t="grammarcheck"]').forEach(gcRender);
 
-loadScreens(12);
+loadScreens(13);
 
 document.querySelector('[data-navback]').disabled = true;
 
