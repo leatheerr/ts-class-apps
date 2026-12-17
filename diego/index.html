@@ -206,7 +206,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 31 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 32 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(24)">Class 24: Phase 1 Final Assessment <span>✓</span></div>
@@ -216,7 +216,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(28)">Class 28: Resume Builder 1 <span></span></div>
   <div class="item" onclick="selectClass(29)">Class 29: Resume Builder 2 <span></span></div>
   <div class="item" onclick="selectClass(30)">Class 30: Have You Ever…? <span></span></div>
-  <div class="item active" onclick="selectClass(31)">Class 31: The Full Story <span></span></div>
+  <div class="item" onclick="selectClass(31)">Class 31: The Full Story <span></span></div>
+  <div class="item active" onclick="selectClass(32)">Class 32: Just &amp; Already <span></span></div>
 </div>
 
 <div id="bar"></div>
@@ -2491,6 +2492,311 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 </div>
 
+<div class="classBlock" data-class="32" data-mech="latency,scramble,explain,flash,match,flip,timer,boss">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c32_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 32 · Project Timelines 1</div>
+  <div class="big">Just &amp; Already: report your status</div>
+  <div class="es" style="font-size:16px;line-height:1.5;color:rgba(244,238,246,.85)">By the end of this class, you can report what you’ve <b>just</b> finished and what you’ve <b>already</b> done on a job, with the word in the right place, and start your answer in <b>under 3 seconds</b>.</div>
+  <button class="btn go" data-next>Begin</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Say It Out Loud</div>
+  <div class="think">① What’s the difference between a worker who finishes early and one who finishes on time? Which one do bosses trust more?<br><br>② Your foreman calls and asks: “What’s the status?” What are the first three things you want him to hear?<br><br>③ Is it better to say “I’ve already done it” or to show it? When does saying it matter?</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Fast-Speech Lab · Hear It First</div>
+  <div class="es">Four sentences at natural speed, no text. After each one, say <b>who</b> did <b>what</b>, and whether it was <b>just</b> or <b>already</b>.</div>
+  <button class="opt" data-audio="audio/c32_l1.mp3" onclick="playAudio(this)">Sentence 1 🔊</button>
+  <button class="opt" data-audio="audio/c32_l2.mp3" onclick="playAudio(this)">Sentence 2 🔊</button>
+  <button class="opt" data-audio="audio/c32_l3.mp3" onclick="playAudio(this)">Sentence 3 🔊</button>
+  <button class="opt" data-audio="audio/c32_l4.mp3" onclick="playAudio(this)">Sentence 4 🔊</button>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. I · finished · just<br>2. she · left · already<br>3. we · sent it · already<br>4. he · called · just</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Quick Story First · Zoom Out, Zoom In</div>
+  <div class="think" style="font-size:18px">Pick one story: Thanksgiving, GTA, your first week in the US, or a day at work.</div>
+  <div class="es" style="font-size:15px">Zoom out first (<b>I’ve…</b>, no time). Then zoom in on one moment, with a time (<b>I played… in 2013</b>). Try one of: <b>You won’t believe what happened · Out of nowhere · Long story short.</b></div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">3-Second Start · Log Your Time</div>
+  <div class="es" style="font-size:14px">Start every answer with one of these three. Then say your sentence. <b>Write your times in your notebook.</b></div>
+  <div class="drill" data-kind="latency" data-key="diego-c32-start" data-openers="Let me see…|OK, so…|To be completely honest…" data-items='[{"q": "What have you already done at work today?"}, {"q": "What have you just finished?"}, {"q": "Has your foreman already called you today?"}, {"q": "What did you finish yesterday?"}, {"q": "Has your boss already seen your work this week?"}, {"q": "What have you already learned in English this month?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">just and already go in the middle: between <b>have</b> and the past participle.</div>
+   <div class="gSlots">
+    <div class="slotLbls"><div class="slotLbl">who + have / has</div><div class="slotLbl">just or already</div><div class="slotLbl">participle + the rest</div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">I’ve</span></div><div class="slotChip" style="--i:1"><span class="w">just</span></div><div class="slotChip" style="--i:2"><span class="w">finished the east section.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">We’ve</span></div><div class="slotChip" style="--i:4"><span class="w">already</span></div><div class="slotChip" style="--i:5"><span class="w">sent the report.</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">She’s</span></div><div class="slotChip" style="--i:7"><span class="w">already</span></div><div class="slotChip" style="--i:8"><span class="w">left for the site.</span></div></div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the sentences</button>
+   <div class="slotNote">he / she / it → <b>’s</b> or <b>has</b>, never “have”. (ya = <b>already</b> · acabo de = <b>just</b>)</div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">just</span><span class="useArrow">→</span><span class="useVal">a very short time ago (minutes): <b>I’ve just</b> finished.</span></div>
+   <div class="useRow"><span class="useKey">already</span><span class="useArrow">→</span><span class="useVal">done, and sooner than expected: <b>We’ve already</b> sent it.</span></div>
+   <div class="useRow"><span class="useKey">already, at the end</span><span class="useArrow">→</span><span class="useVal">also OK, for emphasis: We’ve sent it <b>already</b>.</span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+  <div class="trapItem">
+   <div class="trapWrong">I do it already.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already done</span> it.</b> Have + participle, not the present.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I’ve already sent it yesterday.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I <span class=hl>sent</span> it yesterday.</b> A time you can point to (yesterday, at 8) is a zoom in: past simple.</div>
+  </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · Just, Already, And The Trap</div>
+  <div class="es">Tap each one. Then say your own sentence out loud.</div>
+  <div class="exTimeline" data-title="Just and already" data-left="before" data-right="now" data-items='[{"chip": "just", "ev": [{"t": "a minute ago", "x": 74, "surprise": true}, {"t": "now", "x": 92}], "sent": "I’ve <b>just</b> finished the east section.", "say": "What have you just finished? Start in 3 seconds."}, {"chip": "already", "ev": [{"t": "done", "x": 28, "surprise": true}], "pin": {"x": 82, "t": "expected: 5 PM"}, "sent": "We’ve <b>already</b> sent it.", "say": "Tell me one thing you’ve already done today, before anyone asked."}, {"chip": "he / she", "ev": [{"t": "he", "x": 40, "bad": "He have already left", "fix": "He’s already left"}], "sent": "<b>He’s</b> already left.", "say": "Say it about your boss: he / she / it → ’s."}, {"chip": "the zoom-in trap", "ev": [{"t": "yesterday", "x": 28, "bad": "I’ve already sent it", "fix": "I sent it"}], "sent": "A time you can point to → <b>past simple</b>.", "say": "Say it: I submitted the permit yesterday at 8."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "just", "q": "I ___ (finish) ___ the report.", "a": "I’ve just finished the report."}, {"tag": "already", "q": "We ___ (send) ___ it to Marcus.", "a": "We’ve already sent it to Marcus."}, {"tag": "he / she", "q": "He ___ (leave) ___ for the site.", "a": "He’s already left for the site."}, {"tag": "fix the error", "q": "I do it already.", "a": "I’ve already done it."}, {"tag": "fix the error", "q": "He have just called.", "a": "He’s just called."}, {"tag": "fix the error", "q": "I’ve already sent it yesterday.", "a": "I sent it yesterday."}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag></div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Project Status</div>
+  <div class="howTo">Look at the photo and <b>say the phrase</b>. Tap to check. Then say <b>one true sentence</b> about your job.</div>
+  <div data-flash data-items='[{"img": "photos/c32_ahead.jpg", "q": "The plan says Friday, but you finish on Wednesday. How is the job?", "w": "ahead of schedule", "m": "Finishing before the plan says.", "s": "We’re ahead of schedule on the second floor.", "a": "audio/c32_ahead.mp3"}, {"img": "photos/c32_track.jpg", "q": "The train is exactly where the plan says. No delays. How is the job?", "w": "on track", "m": "On the plan, with no delays.", "s": "The third floor is on track.", "a": "audio/c32_track.mp3"}, {"img": "photos/c32_wrap.jpg", "q": "She is finishing the last part of the work. What does she do?", "w": "wrap up", "m": "Finish the last part.", "s": "I’ve just wrapped up the east section.", "a": "audio/c32_wrap.mp3"}, {"img": "photos/c32_signoff.jpg", "q": "The boss approves the work with his signature. What does he do?", "w": "sign off on", "m": "Approve something in writing.", "s": "Marcus has already signed off on it.", "a": "audio/c32_signoff.mp3"}, {"img": "photos/c32_submit.jpg", "q": "You send the form or the report to the office. What do you do?", "w": "submit", "m": "Send a form or report to someone.", "s": "I’ve already submitted the permit.", "a": "audio/c32_submit.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · How Is The Project?</div>
+  <div class="es">Tap each one and watch the needle. Then answer out loud.</div>
+  <div class="exMeter" data-title="Project status" data-left="behind" data-right="done" data-items='[{"chip": "running late", "v": 8, "sent": "We’re <b>running late</b> on the second floor.", "say": "Say it to your foreman, calmly. Start in 3 seconds."}, {"chip": "behind schedule", "v": 28, "sent": "We’re <b>behind schedule</b>, but I’ve already called the supplier.", "say": "What have you already done to catch up?"}, {"chip": "on track", "v": 55, "sent": "The third floor is <b>on track</b>.", "say": "Which job of yours is on track today?"}, {"chip": "ahead of schedule", "v": 82, "sent": "We’re <b>ahead of schedule</b>. We’ve already finished the ducts.", "say": "Tell your boss the good news."}, {"chip": "wrapped up", "v": 100, "sent": "I’ve <b>just wrapped up</b> the east section.", "say": "What have you just wrapped up?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · Have + Participle</div>
+  <div class="trapItem">
+   <div class="trapWrong">I do it already.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already done</span> it.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">He have just finished.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>He<span class=hl>’s</span> just finished.</b> he / she / it → ’s or has.</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">Already I sent the report.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already</span> sent the report.</b> already goes after I’ve.</div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="production">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Build It · Where Does Already Go?</div>
+  <div class="es">Tap the words in the right order, then say the sentence out loud.</div>
+  <div class="scramble" data-answer="We’ve already finished the east section.">
+   <div class="scrambleBank">
+    <button class="chip" onclick="scrambleTap(this)">east</button>
+    <button class="chip" onclick="scrambleTap(this)">We’ve</button>
+    <button class="chip" onclick="scrambleTap(this)">section.</button>
+    <button class="chip" onclick="scrambleTap(this)">the</button>
+    <button class="chip" onclick="scrambleTap(this)">already</button>
+    <button class="chip" onclick="scrambleTap(this)">finished</button>
+   </div>
+   <div class="scrambleRow scrambleBuilt"></div>
+   <div class="row">
+    <button class="btn" onclick="scrambleReset(this)">Reset</button>
+    <button class="btn go" onclick="scrambleCheck(this)">Check</button>
+   </div>
+   <div class="correct scrambleFeedback" style="display:none"></div>
+   <button class="btn go scrambleNext" style="display:none" data-next>Continue</button>
+  </div>
+  <div class="es" style="font-size:15px">Now say it two more ways, out loud: with <b>just</b> · and with <b>already</b> at the end.</div>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es">Three phrases. Tap a phrase, then tap what it means.</div>
+  <div class="matchWrap" data-items='[{"p": "Already on it.", "m": "Your boss asks for something, and you have already started.", "ex": "“Can you check the permit?” “Already on it.”", "a": "audio/c32_onit.mp3", "tag": "new"}, {"p": "Long story short,…", "m": "Skipping to the end of the story.", "img": "photos/c31_short.jpg", "ex": "“Long story short, we finished early.”", "a": "audio/c31_pb3.mp3", "tag": "Class 31"}, {"p": "You don’t say!", "m": "You are surprised by what someone told you (no me digas).", "ex": "“We’re two days ahead.” “You don’t say!”", "a": "audio/c32_youdont.mp3", "tag": "3 Dec"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Fire Them</div>
+  <div class="es">Flip a card. Start in 3 seconds, then use one phrase.</div>
+  <div class="flipCount"></div>
+  <div class="flipGrid" data-items='[{"k": "❓", "p": "Marcus asks: “Can you send the report?” You started it ten minutes ago. React."}, {"k": "❓", "p": "A coworker says: “We finished two days early.” You are surprised. React."}, {"k": "❓", "p": "Someone asks about your weekend. The full story is long. Skip to the end."}, {"k": "❓", "p": "Your foreman asks: “Is the permit submitted?” You sent it yesterday at 8. Answer, then add the time."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Pronunciation · The J In Just</div>
+  <div class="es"><b>just</b> starts with /dʒ/, like <i>jump</i> and <i>job</i>. Not “yust”, not “chust”. Copy each one three times.</div>
+  <div class="chunkRow"><button class="audio" data-audio="audio/c32_just.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">just</div><div class="chunkEx">djust: tongue up, then release, with voice</div></div></div>
+  <div class="chunkRow"><button class="audio" data-audio="audio/c32_job.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">job</div><div class="chunkEx">same first sound</div></div></div>
+  <div class="chunkRow"><button class="audio" data-audio="audio/c32_jump.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">jump</div><div class="chunkEx">same first sound</div></div></div>
+  <div class="chunkRow"><button class="audio" data-audio="audio/c32_ivejust.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">I’ve just finished.</div><div class="chunkEx">the /v/ from Class 31, then /dʒ/</div></div></div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c32_call.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 1 · 60 Seconds · The Status Call</div>
+  <div class="think">Marcus, your foreman, calls: “The inspector is here in 30 minutes. What’s the status?”</div>
+  <div class="es" style="font-size:15px">Start in 3 seconds. Say <b>two things you’ve just done</b>, <b>two things you’ve already done</b>, and <b>“Already on it”</b> about one thing in progress. No video: only your voice.</div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next round</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c32_inspect.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 2 · 90 Seconds · The Missing Permit</div>
+  <div class="think">Marcus: “The inspector says the permit isn’t in the system.” You submitted it yesterday.</div>
+  <div class="es" style="font-size:15px">Say what you’ve <b>already</b> done. Then zoom in with a time: <b>I sent it yesterday at 8.</b> Offer a fix. Be ready for: “Did you do the morning safety briefing?”</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["Give me a status with just. Start in 3 seconds.", "Give me a status with already, in the right place.", "Say it about your boss: he / she has already left.", "Fix it out loud: “I’ve already sent it yesterday.”", "I ask: “When did you send it?” Answer with did / the past.", "Marcus: “Can you check the gate?” Answer in one phrase."]'>
+   <div class="bossTop"><span class="bossName">⚔ Final Check</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · The Last Friday Before Christmas</div>
+  <img class="sceneImg" src="photos/c32_crew.jpg" alt="Two coworkers talking at a job site">
+  <div class="es">Tomas, a coworker, asks how the day is going. Answer in your own words.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
+  <div class="keyBox" style="text-align:left"><b>Tomas:</b> Hey, have you finished the Henderson job yet?<br><b>You:</b> Almost. To be completely honest, I’ve already done the hard part. I’ve just wrapped up the ducts.<br><b>Tomas:</b> Nice. Did you send the report to Marcus?<br><b>You:</b> Already on it. I wrote it yesterday, and I’ve just sent the photos.<br><b>Tomas:</b> You don’t say! We’re ahead of schedule, then.<br><b>You:</b> Long story short, yes. We’re going home early.</div>
+  <div class="think" style="font-size:18px">1. What has Diego just finished?<br>2. Is the job on track, behind or ahead? How do you know?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox" style="text-align:left">1. The ducts (and he has just sent the photos).<br>2. Ahead of schedule: Tomas says it and Diego agrees.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework · The Pre-Inspection Report</div>
+  <div class="homeItem">1. 🎙️ <b>90-second voice note in the app:</b> an inspector arrives in one hour. Say <b>3 things you’ve just done</b>, <b>3 things you’ve already done</b>, and end with “Already on it”. No Spanish. Juan corrects it there.</div>
+  <div class="homeItem">2. ⏱ Run the <b>3-Second Start</b> once. Write your best time and your worst time.</div>
+  <div class="es" style="font-size:15px">Why: Class 33 starts with your voice note.</div>
+  <div class="es" style="font-size:14px">ES: just = acabo de · already = ya · los dos van entre have y el participio: I’ve just finished, I’ve already sent. Con he/she: he’s, she’s. Con yesterday o una hora exacta, pasado simple.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You can say what you’ve just done, and what you’ve already done.</div>
+  <div class="es">Send your voice note. See you at Class 33.</div>
+  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+
+</div>
+
+
+
 </div><!-- /appRoot -->
 
 <script>
@@ -2656,7 +2962,7 @@ document.querySelectorAll('.bg[data-img]').forEach(el=>{
   const src = el.getAttribute('data-img');
   el.style.backgroundImage = "url('" + src + "')";
 });
-loadScreens(31);
+loadScreens(32);
 
 // Keyboard page-turning: arrow keys press the same nav buttons as a tap (so class boundaries still hold)
 document.addEventListener('keydown', e=>{
