@@ -238,7 +238,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 14.5 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 15 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(1)">Class 1: Customer calls — open a call without freezing <span>✓</span></div>
@@ -255,7 +255,9 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(12)">Class 12: Keep it going &mdash; fillers &amp; no freezing</div>
   <div class="item" onclick="selectClass(13)">Class 13: How long you’ve been there <span>✓</span></div>
   <div class="item" onclick="selectClass(14)">Class 14: Today vs yesterday <span>✓</span></div>
-  <div class="item active" onclick="selectClass(14.5)">Class 14.5: Game day &mdash; describe it, guess it, find it</div>
+  <div class="item" onclick="selectClass(14.5)">Class 14.5: Game day &mdash; describe it, guess it, find it <span>✓</span></div>
+  <div class="item active" onclick="selectClass(15)">Class 15: Phrasal verbs for real life</div>
+  <div class="item" onclick="selectClass(16)">Class 16: Checkpoint &mdash; the code nobody had</div>
 </div>
 
 <div id="bar"></div>
@@ -5172,6 +5174,436 @@ document.querySelectorAll('[data-film]').forEach(v=>new MutationObserver(()=>{ i
 </script>
 </div>
 
+<div class="classBlock" data-class="15" data-mech="latency,flash,explain,match,expansion,timer">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c15_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 15 · Danna</div>
+  <div class="big">Phrasal verbs for real life</div>
+  <div class="es" style="font-size:16px;line-height:1.55;color:#fff;opacity:1">By the end of this class, you can <b>tell a true story</b> with a beginning, a twist and an ending, using <b>phrasal verbs</b>, without freezing.</div>
+  <div class="howTo">Skill of the day: <b>Storytelling</b><br>① Set the scene → ② The twist → ③ How it ended</div>
+  <button class="btn go" data-next>Start</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-Up · Fillers First</div>
+  <div class="think">① Is it better to face a problem right away or to wait until you’re calm? Why?<br><br>② Why do people remember bad days better than good ones?<br><br>③ Who do you look after, and who looks after you?</div>
+  <div class="es">Start every answer with a filler.</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">3-Second Start · Today Or Finished?</div>
+  <div class="es" style="font-size:14px">Start with one of these three. Then listen to the question: is it <b>today so far</b>, or is it <b>finished</b>?</div>
+  <div class="drill" data-kind="latency" data-key="danna-c15-start" data-openers="To be honest…|So basically…|Let me think…" data-items='[{"q": "What have you done so far today?"}, {"q": "What did you do on Christmas?"}, {"q": "Have you eaten yet today?"}, {"q": "What did you do yesterday?"}, {"q": "How long have you lived in your city?"}, {"q": "Have you ever frozen in front of a customer? What happened?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Meet Fix · Say It Better</div>
+  <div class="trapItem">
+   <div class="trapWrong">I work a day yes and the other no.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I work <span class=hl>every other day</span>.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I got freeze.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I <span class=hl>froze</span>.</b> freeze → froze → frozen</div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I wasted time to the person.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I wasted <span class=hl>her</span> time.</b></div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Real-Life Phrasal Verbs</div>
+  <div class="howTo">Look at the photo and <b>say the phrase</b>, or take a wild guess. Tap to check. Then say <b>one true sentence</b>.</div>
+  <div data-flash data-items='[{"img": "photos/c145_getout.jpg", "q": "This is an expression for leaving a car or a small, closed place.", "w": "get out (of)", "m": "Leave a car or a small place.", "s": "I got out of the van at stop 41.", "a": "audio/c15_getout.mp3"}, {"img": "photos/c15_getin.jpg", "q": "This is an expression for entering a car or a van.", "w": "get in", "m": "Enter a car or a van.", "s": "I got in and locked the door.", "a": "audio/c15_getin.mp3"}, {"img": "photos/c145_lookafter.jpg", "q": "This is an expression for taking care of a person, an animal or a thing.", "w": "look after", "m": "Take care of someone or something.", "s": "I look after my neighbor’s dog.", "a": "audio/c15_after.mp3"}, {"img": "photos/c145_runinto.jpg", "q": "This is an expression for meeting someone by chance, without a plan.", "w": "run into", "m": "Meet someone by chance.", "s": "I ran into an old friend yesterday.", "a": "audio/c15_into.mp3"}, {"img": "photos/c15_pickup.jpg", "q": "This is an expression for noticing something that nobody said out loud.", "w": "pick up on", "m": "Notice something nobody said.", "s": "My sister picked up on my mood.", "a": "audio/c15_pickup.mp3"}, {"img": "photos/c15_away.jpg", "q": "This is an expression for doing something wrong and having no punishment.", "w": "get away with", "m": "Do something wrong with no punishment.", "s": "He was late every day and got away with it.", "a": "audio/c15_away.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="grammar" data-gstep="0">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge" data-gbadge>Guided · The Shape</div>
+  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
+   <div class="es" style="font-size:15px">Where do you put <b>it</b>, <b>him</b> or <b>her</b>?</div>
+   <div class="gSlots">
+    <div class="slotLbls"><div class="slotLbl">the verb</div><div class="slotLbl">it / him / her</div><div class="slotLbl">the end</div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">pick</span></div><div class="slotChip" style="--i:1"><span class="w">it</span></div><div class="slotChip" style="--i:2"><span class="w">up</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">drop</span></div><div class="slotChip" style="--i:4"><span class="w">it</span></div><div class="slotChip" style="--i:5"><span class="w">off</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">look after</span></div><div class="slotChip" style="--i:7"><span class="w">him</span></div><div class="slotChip" style="--i:8"><span class="w">—</span></div></div>
+    <div class="slotRow"><div class="slotChip" style="--i:9"><span class="w">run into</span></div><div class="slotChip" style="--i:10"><span class="w">her</span></div><div class="slotChip" style="--i:11"><span class="w">—</span></div></div>
+   </div>
+   <button class="toggleBtn" onclick="slotBuild(this)">Build the phrases</button>
+   <div class="slotNote">Some phrasal verbs <b>split</b>. Some <b>stay together</b>.</div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
+   <div class="useRow"><span class="useKey">pick up · drop off</span><span class="useArrow">→</span><span class="useVal"><b>it</b> goes in the middle: I dropped <b>it</b> off.</span></div>
+   <div class="useRow"><span class="useKey">with the full word</span><span class="useArrow">→</span><span class="useVal">both are fine: pick up <b>the box</b> / pick <b>the box</b> up</span></div>
+   <div class="useRow"><span class="useKey">look after · run into · pick up on · get away with</span><span class="useArrow">→</span><span class="useVal">never split: I ran into <b>her</b>.</span></div>
+  </div>
+  <div class="gPart" data-gpart data-badge="Guided · The Trap">
+  <div class="trapItem">
+   <div class="trapWrong">I picked up it.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I picked <span class=hl>it</span> up.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">I looked my sister after.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>I <span class=hl>looked after</span> my sister.</b></div>
+  </div>
+  </div>
+  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="explain">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Explainer · Does It Split?</div>
+  <div class="es">Tap each one and watch the needle. Then answer out loud with <b>it</b>, <b>him</b> or <b>her</b>.</div>
+  <div class="exMeter" data-title="Does it split?" data-left="stays together" data-right="splits" data-items='[{"chip": "look after", "v": 6, "sent": "I <b>look after</b> him.", "say": "Your neighbor has a dog. Who looks after it?"}, {"chip": "pick up", "v": 94, "sent": "I <b>picked</b> it <b>up</b>.", "say": "Where’s the package? Say that you picked it up."}, {"chip": "run into", "v": 6, "sent": "I <b>ran into</b> her yesterday.", "say": "When did you last see your old coworker? Say you ran into her."}, {"chip": "drop off", "v": 94, "sent": "I <b>dropped</b> it <b>off</b> at noon.", "say": "What did you do with the box?"}, {"chip": "get away with", "v": 6, "sent": "He <b>got away with</b> it.", "say": "Your coworker broke a rule and nobody said anything. What happened?"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "drop off + it", "q": "The box is for stop 12. I’ll ___.", "a": "I’ll drop it off."}, {"tag": "run into + her", "q": "My old manager? I ___ yesterday.", "a": "I ran into her yesterday."}, {"tag": "fix the error", "q": "I picked up it at the station.", "a": "I picked it up at the station."}, {"tag": "fix the error", "q": "I look my neighbor’s dog after.", "a": "I look after my neighbor’s dog."}, {"tag": "say it with “every”", "q": "You work Monday, Wednesday and Friday.", "a": "I work every other day."}, {"tag": "your turn", "q": "Tell me about one person or animal you look after.", "a": "e.g. Honestly, I look after my little cousin on weekends."}]'>
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Guided · Check It</div>
+  <div class="gcTag" data-gctag></div>
+  <div class="gcQ" data-gcq>&nbsp;</div>
+  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
+  <div class="keyBox" data-gckey></div>
+  <div class="dots" data-gcdots></div>
+  <div class="row" style="max-width:300px">
+   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
+   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es">Three phrases for any story. Tap a phrase, then tap what it means.</div>
+  <div class="matchWrap" data-items='[{"p": "All of a sudden…", "m": "Something happens fast, and nobody expected it.", "ex": "“All of a sudden, the lights went out.”", "a": "audio/c15_sudden.mp3", "tag": "the twist"}, {"p": "I didn’t mean to…", "m": "It was an accident. You didn’t want it to happen.", "ex": "“I didn’t mean to wake you up.”", "a": "audio/c15_mean.mp3", "tag": "+ verb"}, {"p": "In the end…", "m": "You say how the story finished.", "ex": "“In the end, everything was fine.”", "a": "audio/c15_end.mp3", "tag": "the ending"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="expansion">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Grow The Story</div>
+  <div class="es">Say the <b>whole story</b> again each time it grows.</div>
+  <div class="expLine show">I ran into my old dispatcher.</div>
+  <div class="expLine">Last Friday, I ran into my old dispatcher.</div>
+  <div class="expLine">Last Friday, I got out of the van, and all of a sudden, I ran into my old dispatcher.</div>
+  <div class="expLine">… I didn’t mean to scare her, but she dropped her coffee.</div>
+  <div class="expLine last">… In the end, we had lunch together. What about you? Who have you run into lately?</div>
+  <button class="btn go" onclick="expandNext(this)">Add one more piece</button>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Pronunciation · The Strong Little Word</div>
+  <div class="es">The little word is strong. Tap, listen, and copy it twice.</div>
+  <button class="opt" data-audio="audio/c15_p1.mp3" onclick="playAudio(this)">get <b>OUT</b> · get <b>IN</b> 🔊</button>
+  <button class="opt" data-audio="audio/c15_p2.mp3" onclick="playAudio(this)">I picked it <b>UP</b> (pi-ki-dup) 🔊</button>
+  <button class="opt" data-audio="audio/c15_p3.mp3" onclick="playAudio(this)">I look <b>AF</b>ter him 🔊</button>
+  <button class="opt" data-audio="audio/c15_p4.mp3" onclick="playAudio(this)">I ran <b>IN</b>to her 🔊</button>
+  <button class="opt" data-audio="audio/c15_p5.mp3" onclick="playAudio(this)">I work every other day 🔊</button>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c16_r1.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 1 · 60 Seconds · The Code</div>
+  <div class="think">Tell me about a package that needed a code.</div>
+  <div class="es" style="font-size:15px;line-height:1.55;color:#fff;opacity:1">① <b>Set the scene:</b> where were you? Who opened the door?<br>② <b>The twist:</b> all of a sudden… · it turns out…<br>③ <b>How it ended:</b> in the end…</div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next round</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c15_story.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Round 2 · 90 Seconds · Your Story</div>
+  <div class="think">Pick one and tell the whole story.</div>
+  <div class="es" style="font-size:17px;line-height:1.55;color:#fff;opacity:1">🚶 Someone you <b>ran into</b><br>😏 Something you <b>got away with</b><br>❤️ Someone you <b>look after</b></div>
+  <div class="es" style="font-size:14px;line-height:1.55;color:#fff;opacity:1">Be ready for two questions. Finish with “What about you?”</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Jordan’s Friday</div>
+  <img class="sceneImg" src="photos/c15_dogcar.jpg" alt="Two dogs sitting in the front seats of a car">
+  <div class="es">Listen <b>once</b>. Count the phrasal verbs. Then react, and ask Jordan one question.</div>
+  <button class="opt" data-audio="audio/c15_jordan.mp3" onclick="playAudio(this)">Play Jordan’s story 🔊</button>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Show the story</button>
+  <div class="keyBox">You won’t believe my Friday. I <b>look after</b> my sister’s dog every other day, right? So I <b>got out of</b> the car for one minute, and all of a sudden, the dog <b>got in</b> the driver’s seat and locked the doors. I didn’t mean to laugh, but it was so funny. In the end, I told my sister everything was fine, but she <b>picked up on</b> it right away. I didn’t <b>get away with</b> it.</div>
+  <div class="think" style="font-size:18px">1. How often does Jordan look after the dog?<br>2. Did Jordan get away with it? How do you know?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox">1. Every other day.<br>2. No. The sister picked up on it.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework</div>
+  <div class="sent" style="text-align:left;font-size:17px">1. 🎙️ <b>45-second voice note:</b> tell the story of the code package again, in 3 steps, with 2 phrasal verbs.</div>
+  <div class="sent" style="text-align:left;font-size:17px">2. 🎧 Listen for <b>one of the six verbs</b> in a song or a podcast this week. Bring it to class.</div>
+  <div class="es" style="font-size:14px">ES: get out = salir · get in = subirse · look after = cuidar · run into = encontrarse por casualidad · pick up on = darse cuenta · get away with = salirse con la suya · every other day = un día sí, un día no.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">You told the story, and you didn’t freeze.</div>
+  <div class="es">See you at Class 16.</div>
+  <div class="credits">Teacher’s Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+<style>
+html:not(.dFit) .classBlock:is([data-class="15"],[data-class="16"]) .scr{justify-content:safe center;overflow-y:auto;padding-top:60px}
+html:not(.dFit) .classBlock:is([data-class="15"],[data-class="16"]) .scr:has(>.bg){overflow:hidden;padding-top:0}
+</style>
+</div>
+
+<div class="classBlock" data-class="16" data-mech="reading,flash,match,score,boss,timer">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c16_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 16 · Reading 4 And Checkpoint</div>
+  <div class="big">The code nobody had</div>
+  <div class="es" style="font-size:16px;line-height:1.55;color:#fff;opacity:1">By the end of this class, you can <b>handle a customer call</b>, say what happened and what you’ve done about it, and <b>explain a problem</b> clearly.</div>
+  <div class="howTo">Skill of the day: <b>Explaining</b><br>① Big picture → ② The steps → ③ Check they followed</div>
+  <button class="btn go" data-next>Start</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-Up · Fillers First</div>
+  <div class="think">① When a customer is angry, which matters more: what you say or how you say it? Why?<br><br>② Is a rule still a good rule if it makes a nice person upset?<br><br>③ What can you do in English today that you couldn’t do in September?</div>
+  <div class="es">Start every answer with a filler.</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="reading">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Reading · Part 1 of 2</div>
+  <img class="sceneImg" src="photos/c16_r1.jpg" alt="A driver at a front door with a package">
+  <button class="audio" data-audio="audio/c16_r1.mp3" onclick="playAudio(this)" style="width:84px;height:84px;font-size:34px">🔊</button>
+  <div class="think" style="font-size:19px">Listen first, with the text closed. In one sentence: what went wrong?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Now show the text and read it out loud</button>
+  <div class="keyBox" style="font-family:Lora,serif;font-size:16px;line-height:1.75;text-align:left">Nina has been a driver for eight months, and she has never lost a package. Last Tuesday, she <b>got out of</b> the van at stop 41 with a small box. An older woman opened the door. “Is this for my son?” she asked. “Yes,” said Nina, “but I need a code.” The woman looked worried. “I don’t have one. I’ve called him twice, but he hasn’t answered yet.” Nina called driver support, but they didn’t help at all. Then, <b>all of a sudden</b>, her mind went blank. She knew the words, but nothing came out.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="reading">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Reading · Part 2 of 2</div>
+  <img class="sceneImg" src="photos/c16_r2.jpg" alt="An older woman at her door">
+  <button class="audio" data-audio="audio/c16_r2.mp3" onclick="playAudio(this)" style="width:84px;height:84px;font-size:34px">🔊</button>
+  <div class="think" style="font-size:19px">Listen once. What did Nina say to explain the problem?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Now show the text and read it out loud</button>
+  <div class="keyBox" style="font-family:Lora,serif;font-size:16px;line-height:1.75;text-align:left">Nina took a breath. “Let me think,” she said. “<b>Here’s the thing</b>: I can’t leave the box without the code. <b>The reason is</b> that the code protects your son. If he finds it today, we can bring the box back tomorrow. <b>Does that make sense?</b>” The woman smiled. “Of course. Thank you for explaining.” It turns out her son was at work, and his phone was off. He called the next morning. “I’ve just found the code,” he said. <b>In the end</b>, Nina dropped the box off before noon. She has dealt with a lot of problems since then, but she hasn’t frozen again.</div>
+  <div class="think" style="font-size:17px">1. Has Nina ever lost a package?<br>2. Why couldn’t she leave the box?<br>3. What did Nina do well? What would you do differently?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check 1 and 2</button>
+  <div class="keyBox">1. No, she has never lost one.<br>2. She didn’t have the code.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Flashcards · Solving Problems</div>
+  <div class="howTo">Look at the photo and <b>say the phrase</b>, or take a wild guess. Tap to check. Then say <b>one true sentence</b> about your job.</div>
+  <div data-flash data-items='[{"img": "photos/c16_track.jpg", "q": "This is an expression for always knowing how many things you have, or where they are.", "w": "keep track of", "m": "Know where things are, or how many.", "s": "I keep track of my stops on my phone.", "a": "audio/c16_track.mp3"}, {"img": "photos/c16_deal.jpg", "q": "This is an expression for doing something about a problem or a difficult person.", "w": "deal with", "m": "Do something about a problem.", "s": "I deal with upset customers every week.", "a": "audio/c16_deal.mp3"}, {"img": "photos/c16_figure.jpg", "q": "This is an expression for finding an answer by thinking about it.", "w": "figure out", "m": "Find the answer by thinking.", "s": "Give me a minute. I’ll figure it out.", "a": "audio/c16_figure.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es">Three phrases to explain any problem. Tap a phrase, then tap what it means.</div>
+  <div class="matchWrap" data-items='[{"p": "Here’s the thing…", "m": "You are going to explain something important.", "ex": "“Here’s the thing: I need a code.”", "a": "audio/c16_thing.mp3", "tag": "big picture"}, {"p": "The reason is…", "m": "You say why.", "ex": "“The reason is that the code protects your order.”", "a": "audio/c16_reason.mp3", "tag": "the steps"}, {"p": "Does that make sense?", "m": "You check that the other person understood you.", "ex": "“We can come back tomorrow. Does that make sense?”", "a": "audio/c16_sense.mp3", "tag": "the check"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Part 1 Of 5 · Mixed Check</div>
+  <div class="es" style="font-size:14px">Say the whole sentence out loud first. Then tap your choice. Goal: 6 of 8.</div>
+  <div class="drill" data-kind="score" data-key="danna-c16-mixed" data-need="6" data-pass="Good. That’s three classes in one, and they’re staying." data-fail="Not yet. Run it again, and say each sentence out loud first." data-items='[{"tag": "for or since", "q": "Nina has been a driver ___ eight months.", "o": ["since", "for"], "c": 1, "a": "Nina has been a driver for eight months."}, {"tag": "the right order", "q": "The box? I ___ an hour ago.", "o": ["dropped it off", "dropped off it"], "c": 0, "a": "I dropped it off an hour ago."}, {"tag": "yesterday", "q": "I ___ him yesterday.", "o": ["have called", "called"], "c": 1, "a": "I called him yesterday."}, {"tag": "yet or already", "q": "Have you finished ___?", "o": ["yet", "already"], "c": 0, "a": "Have you finished yet?"}, {"tag": "so far", "q": "I ___ three stops so far.", "o": ["did", "’ve done"], "c": 1, "a": "I’ve done three stops so far."}, {"tag": "for or since", "q": "I’ve had this route ___ September.", "o": ["since", "for"], "c": 0, "a": "I’ve had this route since September."}, {"tag": "the right order", "q": "The code problem? I’ll ___.", "o": ["figure out it", "figure it out"], "c": 1, "a": "I’ll figure it out."}, {"tag": "yet or already", "q": "I’ve ___ scanned that box. It’s done.", "o": ["already", "yet"], "c": 0, "a": "I’ve already scanned that box."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="pronunciation">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Pronunciation · Short And Fast</div>
+  <div class="es">In a story, <b>have</b> and <b>has</b> almost disappear. Tap, listen, and copy it twice.</div>
+  <button class="opt" data-audio="audio/c16_p1.mp3" onclick="playAudio(this)">I’<b>ve</b> called him twice 🔊</button>
+  <button class="opt" data-audio="audio/c16_p2.mp3" onclick="playAudio(this)">He <b>hasn’t</b> answered yet 🔊</button>
+  <button class="opt" data-audio="audio/c16_p3.mp3" onclick="playAudio(this)">She’<b>s</b> never lost one 🔊</button>
+  <button class="opt" data-audio="audio/c16_p4.mp3" onclick="playAudio(this)">I’<b>ll</b> figure it out 🔊</button>
+  <button class="opt" data-audio="audio/c16_p5.mp3" onclick="playAudio(this)">It’<b>s</b> been a long day 🔊</button>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="boss">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="bossWrap" data-lives="3" data-items='["Dispatch asks: “Have you delivered stop 12 yet?” You did it yesterday at noon. Answer.", "Say one thing you’ve done today and one thing you did yesterday.", "How long have you been a driver? Full sentence.", "Fix it out loud: “I have returned the package yesterday.”", "Ask me if I’ve called the customer yet.", "A customer asks about a box you can’t find. Say “I’ll figure it out” and give one plan."]'>
+   <div class="bossTop"><span class="bossName">⚔ Part 2 Of 5 · Tense Round</span><span class="bossLives"></span></div>
+   <div class="bossBar"><i></i></div>
+   <div class="bossCard"><div class="think" data-bprompt></div></div>
+   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
+   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
+   <div class="bossMsg"></div>
+  </div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Part 3 Of 5 · Write It Down</div>
+  <div class="think">You hear each one <b>once</b>. Write it, then read it back.</div>
+  <div class="row" style="width:100%;gap:8px"><label style="flex:1;min-width:0;font-size:13px;color:#fff;text-align:center">Gate code<input type="text" maxlength="6" autocomplete="off" placeholder="? ? ? ?" style="display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:48px;font:700 18px Poppins,system-ui,sans-serif;letter-spacing:1px;text-align:center;color:#FFBE00;background:rgba(13,0,20,.55);border:1.5px solid rgba(255,190,0,.55);border-radius:10px"></label><label style="flex:1;min-width:0;font-size:13px;color:#fff;text-align:center">Callback number<input type="text" maxlength="14" autocomplete="off" placeholder="? ? ?" style="display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:48px;font:700 18px Poppins,system-ui,sans-serif;letter-spacing:1px;text-align:center;color:#FFBE00;background:rgba(13,0,20,.55);border:1.5px solid rgba(255,190,0,.55);border-radius:10px"></label></div>
+  <div class="row" style="width:100%;gap:8px"><label style="flex:1;min-width:0;font-size:13px;color:#fff;text-align:center">Address<input type="text" maxlength="40" autocomplete="off" placeholder="number, street, apartment" style="display:block;width:100%;box-sizing:border-box;margin-top:4px;min-height:48px;font:700 18px Poppins,system-ui,sans-serif;letter-spacing:1px;text-align:center;color:#FFBE00;background:rgba(13,0,20,.55);border:1.5px solid rgba(255,190,0,.55);border-radius:10px"></label></div>
+  <div class="es" style="font-size:14px;line-height:1.55;color:#fff;opacity:1">Say the numbers in small groups. Finish with “Is that right?”</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c16_call.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Part 4 Of 5 · The Call · 2 Minutes</div>
+  <div class="think">Mr. Reed calls. He’s upset. These are your notes.</div>
+  <div class="es" style="font-size:17px;line-height:1.55;color:#fff;opacity:1">📦 <b>Stop 23</b> · one small box<br>🕒 <b>Yesterday, 3:40 PM</b> · front door · photo ✓<br>☎️ <b>Today</b> · driver support ✓ · neighbor ✗ not yet</div>
+  <div class="timerRing" data-seconds="120">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">120</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Answer the call</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c16_door.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Part 5 Of 5 · At The Door</div>
+  <div class="think">You’re at the door. The package needs a code. The mother doesn’t have it, and her son isn’t answering.</div>
+  <div class="es" style="font-size:16px;line-height:1.55;color:#fff;opacity:1">Explain the problem to her. She’s worried, and you’re calm.</div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Real Life · One More Time</div>
+  <img class="sceneImg" src="photos/c16_talk.jpg" alt="A driver smiling at a customer at the door">
+  <div class="es">Compare your explanation with this one. Then say yours again, even better.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Show the example</button>
+  <div class="keyBox"><b>Woman:</b> Hi! Is that for my son?<br><b>Driver:</b> Yes, it is. Here’s the thing: this package needs a code, and I can’t leave it without one.<br><b>Woman:</b> Oh no. I’ve called him twice, but he hasn’t answered yet.<br><b>Driver:</b> I’m so sorry about that. The reason is that the code protects his order. So first, he needs to check his email. Then, he gives you the code. After that, we can bring it back tomorrow. Does that make sense?<br><b>Woman:</b> But you’re already here. Just leave it!<br><b>Driver:</b> I understand, and I wish I could. I’ve already called driver support, and they need the code too.<br><b>Woman:</b> Okay. Thank you for explaining.</div>
+  <div class="think" style="font-size:18px">1. Why can’t the driver leave the package?<br>2. Who has the driver already called?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
+  <div class="keyBox">1. There’s no code.<br>2. Driver support.</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Your Result</div>
+  <div class="think">How many right tenses in the call?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">5 or 6 of 6</button>
+  <div class="keyBox"><b>Passed.</b> Today and yesterday are yours. Next class: how to say no nicely.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">4 or fewer</button>
+  <div class="keyBox"><b>One more round.</b> Next class starts with today and yesterday, and then we move on.</div>
+  <div class="es" style="font-size:16px;line-height:1.55;color:#fff;opacity:1">What was easier than you expected? What do you want to say better next time?</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework</div>
+  <div class="sent" style="text-align:left;font-size:17px">1. 🎙️ <b>60-second voice note:</b> explain one problem from your route in 3 steps. Finish with “Does that make sense?”</div>
+  <div class="sent" style="text-align:left;font-size:17px">2. 🪞 <b>In front of the mirror:</b> pretend you’re calling driver support <b>in English</b>. Say it twice.</div>
+  <div class="es" style="font-size:14px">ES: keep track of = llevar la cuenta · deal with = encargarse de · figure out = averiguar, resolver · the reason is = la razón es.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">Halfway there. Look how far you’ve come.</div>
+  <div class="es">See you at Class 17.</div>
+  <div class="credits">Teacher’s Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+</div>
+
+
 
 
 
@@ -5367,7 +5799,7 @@ function tprNav(btn, delta){
   audioBtn._player = null;
   scr.querySelectorAll('[data-tprdots] .dot').forEach((d,n)=>d.classList.toggle('lit', n===i));
 }
-loadScreens(14.5);
+loadScreens(15);
 </script>
 <!-- DELIGHT:SHELL:START — motion layer v1 (ts-class-app). Additive: wraps show(), touches no class content. Safe to retrofit into any live student file. -->
 <style id="delight-shell">
