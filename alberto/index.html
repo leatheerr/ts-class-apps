@@ -207,7 +207,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 35.5 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 36 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(25)">Class 25: Giving Advice <span>✓</span></div>
@@ -221,7 +221,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(33)">Class 33: 🔎 Check: tell the recall story <span>✓</span></div>
   <div class="item" onclick="selectClass(34)">Class 34: 📖 Reading 6: Why your favorite lipstick had to be recalled <span>✓</span></div>
   <div class="item" onclick="selectClass(35)">Class 35: 📖 Reading 7: The biggest pharma scandals that changed regulation <span></span></div>
-  <div class="item active" onclick="selectClass(35.5)">Class 35.5: 🔧 Story workshop: the day everything went wrong <span></span></div>
+  <div class="item" onclick="selectClass(35.5)">Class 35.5: 🔧 Story workshop: the day everything went wrong <span></span></div>
+  <div class="item active" onclick="selectClass(36)">Class 36: 📖 Reading 8: how one lab technician’s discovery changed skincare standards <span></span></div>
 </div>
 
 <div id="bar"></div>
@@ -3912,6 +3913,210 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 </div>
 
+<div class="classBlock" data-class="36" data-mech="score,timer,flash,match,flip">
+
+<div class="scr" data-t="open">
+ <div class="bg" data-img="photos/c36_open.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="cue">Class 36 · 📖 Reading 8</div>
+  <div class="big">How One Lab Technician’s Discovery Changed Skincare Standards</div>
+  <div class="es" style="font-size:16px;line-height:1.55">By the end of this class, you can answer fast with the right <b>not</b>, and tell a new director in <b>90 seconds</b> what has changed at your work.</div>
+  <button class="btn go" data-next>Begin</button>
+ </div></div>
+
+<div class="scr" data-t="drill">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Fast Start · Pick The Right Not</div>
+  <div class="es" style="font-size:15px">A verb after it? → <b>don’t / didn’t</b><br>No verb, or a verb with -ing? → <b>’m not / wasn’t</b></div>
+  <div class="drill" data-kind="score" data-key="alberto-c36-not" data-need="7" data-pass="Fast and right. Now without options." data-fail="Look for the verb, then run it one more time." data-items='[{"tag": "Say the whole sentence, then tap.", "q": "——— sure today. Ask me tomorrow.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 0, "a": "I’m not sure today."}, {"tag": "Say the whole sentence, then tap.", "q": "——— go to the office yesterday.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 3, "a": "I didn’t go to the office yesterday."}, {"tag": "Say the whole sentence, then tap.", "q": "——— okay yesterday. I was sick.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 2, "a": "I wasn’t okay yesterday."}, {"tag": "Say the whole sentence, then tap.", "q": "——— need help right now.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 1, "a": "I don’t need help right now."}, {"tag": "Say the whole sentence, then tap.", "q": "——— ready yet. Give me a minute.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 0, "a": "I’m not ready yet."}, {"tag": "Say the whole sentence, then tap.", "q": "——— working when you called.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 2, "a": "I wasn’t working when you called."}, {"tag": "Say the whole sentence, then tap.", "q": "——— see your email last night.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 3, "a": "I didn’t see your email last night."}, {"tag": "Say the whole sentence, then tap.", "q": "——— eat meat these days.", "o": ["I’m not", "I don’t", "I wasn’t", "I didn’t"], "c": 1, "a": "I don’t eat meat these days."}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Fast Start · The Answer Is Always No</div>
+  <div class="es" style="font-size:15px">Answer with a <b>full sentence</b>: “No, I’m not tired.” Finish the list, then start again, faster.</div>
+  <div class="qList"><div><b>1</b> Are you tired today?</div><div><b>2</b> Do you work on Sundays?</div><div><b>3</b> Did you go to the warehouse yesterday?</div><div><b>4</b> Were you late for class today?</div><div><b>5</b> Are you sure about the weather tomorrow?</div><div><b>6</b> Did you eat turkey on Christmas Eve?</div><div><b>7</b> Do you live in Italy?</div><div><b>8</b> Were you working at midnight last night?</div></div>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">One Minute · No Script</div>
+  <div class="think" style="font-size:19px">Tell me about a visit that changed your day at work. What happened?</div>
+  <div class="es" style="font-size:15px"><b>60 seconds. Nobody interrupts you.</b> Record it.</div>
+  <div class="timerRing" data-seconds="60">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">60</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="meetfix">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Check Yourself · 3 Things</div>
+  <div class="es" style="font-size:15px">Play your recording. Tick what you hear.</div>
+  <label class="forceUse"><input type="checkbox"> <b>A verb in every sentence:</b> the system <b>was</b> bad</label>
+  <label class="forceUse"><input type="checkbox"> <b>didn’t + go:</b> we <b>didn’t go</b></label>
+  <label class="forceUse"><input type="checkbox"> <b>when + past:</b> when he <b>visited</b></label>
+  <div class="trapItem">
+   <div class="trapWrong">The system bad.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>The system <span class=hl>was</span> bad.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">We don’t went to the warehouse.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>We <span class=hl>didn’t go</span> to the warehouse.</b></div>
+  </div>
+  <div class="trapItem">
+   <div class="trapWrong">When they visiting, production failed.</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
+  <div class="keyBox"><b>When they <span class=hl>visited</span>, production failed.</b></div>
+  </div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Warm-up · Small Job, Big Idea</div>
+  <div class="think" style="font-size:19px">① Can a person with a small job change a whole industry? How?<br><br>② Why do companies sometimes ignore a good idea?<br><br>③ You want a promotion. What have you done at work that nobody has noticed?</div>
+  <button class="btn go" data-next>Answer out loud, then continue</button>
+ </div></div>
+
+<div class="scr" data-t="flash">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Vocabulary · Four Words</div>
+  <div class="es" style="font-size:15px">Look at the photo and say the word. Flip it, then say one sentence about your work.</div>
+  <div data-flash data-items='[{"img": "photos/c36_break.jpg", "q": "An important discovery after a lot of work", "w": "breakthrough", "m": "a big step forward", "s": "It was a breakthrough for the whole team.", "a": "audio/fc36_break.mp3"}, {"img": "photos/c36_pioneer.jpg", "q": "The first of its kind: new and brave", "w": "pioneering", "m": "doing something before anyone else", "s": "Her pioneering method was new to everyone.", "a": "audio/fc36_pioneer.mp3"}, {"img": "photos/c36_patent.jpg", "q": "A legal paper that says an invention is yours", "w": "patent", "m": "legal protection for an invention", "s": "The company got a patent in 2022.", "a": "audio/fc36_patent.mp3"}, {"img": "photos/c36_evid.jpg", "q": "Proof from tests on people", "w": "clinical evidence", "m": "medical proof", "s": "We need clinical evidence before we sell it.", "a": "audio/fc36_evid.mp3"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="match">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Phrase Bank · Match-Up</div>
+  <div class="es" style="font-size:15px">Tap a phrase, then its meaning. Then say each example out loud.</div>
+  <div class="matchWrap" data-items='[{"p": "so far", "m": "from the start until now", "img": "photos/c36_sofar.jpg", "ex": "So far, four brands have used it.", "a": "audio/mx36_sofar.mp3", "tag": "+ have done"}, {"p": "it paid off", "m": "the hard work gave a good result", "img": "photos/c36_paid.jpg", "ex": "She worked for two years, and it paid off.", "a": "audio/mx36_paid.mp3", "tag": "a full sentence"}, {"p": "to make a long story short", "m": "you skip the details and say the important part", "img": "photos/c36_long.jpg", "ex": "To make a long story short, we solved it.", "a": "audio/mx36_long.mp3", "tag": "+ the ending"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c36_jar.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Read It Out Loud · Part 1</div>
+  <div class="es" style="font-size:14px">Say the important words louder: numbers, years and results.</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55">Rosa Medina is a lab technician at a small skincare company. She has worked there for eleven years. Nobody knew her name until one Monday in 2019.</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55">That morning, she was checking old samples while her team was preparing for an audit. When she opened one jar, she noticed something strange. The cream was two years old, but it wasn’t bad. It smelled fresh, and the tests didn’t find any bacteria.</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55">“I wasn’t looking for a <b>breakthrough</b>,” she says. “I was only cleaning the shelf.”</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c36_tests.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Read It Out Loud · Part 2</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55">Her manager didn’t believe her, so she tested the cream again and again. She worked on it for two years, and <b>it paid off</b>. In 2021, she had clear <b>clinical evidence</b>: the new formula was safe with half the usual preservative. The next year, the company got a <b>patent</b>.</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55"><b>So far</b>, four brands have used her <b>pioneering</b> method, and the industry has changed its testing standards. <b>To make a long story short</b>, one old jar has changed the way people make skincare.</div>
+  <div class="sent" style="text-align:left;font-size:16px;line-height:1.55">Rosa hasn’t changed her job. “I’m not famous,” she says. “I’m just curious.”</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="critical">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Two Questions And Your Opinion</div>
+  <div class="think" style="font-size:19px">1. What was Rosa doing when she noticed the strange cream?<br><br>2. What has changed because of her discovery?</div>
+  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Answer out loud, then check</button>
+  <div class="keyBox">1. She was checking old samples while her team was preparing for an audit.<br>2. Four brands have used her method, and the industry has changed its testing standards.</div>
+  <div class="think" style="font-size:19px">3. The company got the patent, not Rosa. Is that fair?</div>
+  <div class="es" style="font-size:15px">Opinion → reason → example. Start with <b>To be honest…</b></div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="flip">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Have Or Did? · 4 Cards</div>
+  <div class="es" style="font-size:15px">Finished time (yesterday, in 2021) → <b>did</b><br>Up to now (so far, ever, yet) → <b>have</b><br>Flip a card and say <b>one true sentence</b>.</div>
+  <div class="flipCount"></div>
+  <div class="flipGrid" data-items='[{"k": "🔁", "p": "Something you <b>have done</b> many times at work"}, {"k": "📅", "p": "Something you <b>did</b> last week"}, {"k": "⏳", "p": "Something you <b>haven’t done</b> yet this year"}, {"k": "🚫", "p": "Something you <b>didn’t do</b> yesterday"}]'></div>
+  <button class="btn go" data-next style="display:none">Continue</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Your 90 Seconds · The New Director</div>
+  <div class="think" style="font-size:19px">What has changed at your work since you started? What did you do?</div>
+  <label class="forceUse"><input type="checkbox"> A <b>verb</b> in every sentence</label>
+  <label class="forceUse"><input type="checkbox"> One <b>has / have changed…</b> and one <b>did</b> with a year</label>
+  <label class="forceUse"><input type="checkbox"> One <b>didn’t</b> or <b>wasn’t</b></label>
+  <label class="forceUse"><input type="checkbox"> One new word and one phrase</label>
+  <div class="timerRing" data-seconds="90">
+   <svg width="96" height="96" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
+    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
+   </svg>
+   <span class="timerNum">90</span>
+  </div>
+  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
+  <button class="btn go" data-next style="display:none">Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="core">
+ <div class="bg" data-img="photos/c36_conf.jpg"></div><div class="veil"></div>
+ <div class="stack">
+  <div class="badge">Real Life · Coffee At A Conference</div>
+  <div class="think" style="font-size:18px"><i>“I heard about your project! Are you the boss there? Did you do it alone? Were you nervous?”</i></div>
+  <div class="es" style="font-size:15px">Say <b>no</b> to all three. Add one detail each time, then ask a question back.</div>
+  <label class="forceUse"><input type="checkbox"> I used <b>I’m not…</b></label>
+  <label class="forceUse"><input type="checkbox"> I used <b>I didn’t…</b></label>
+  <label class="forceUse"><input type="checkbox"> I used <b>I wasn’t…</b></label>
+  <label class="forceUse"><input type="checkbox"> I used <b>to make a long story short</b></label>
+  <div class="think" style="font-size:16px">After: 1. Who did you work with? 2. What did you ask the other person, and what did they say?</div>
+  <button class="btn go" data-next>Next</button>
+ </div></div>
+
+<div class="scr tall" data-t="homework">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="badge">Homework</div>
+  <div class="sent" style="text-align:left;font-size:17px;line-height:1.55">1. 🎙️ Record a <b>one-minute story</b> with no script. Check it yourself: a verb in every sentence, <b>didn’t go</b>, <b>when he visited</b>. We start your next class with it.</div>
+  <div class="sent" style="text-align:left;font-size:17px;line-height:1.55">2. 🏃 Do “The Answer Is Always No” once a day, faster each day.</div>
+  <div class="sent" style="text-align:left;font-size:17px;line-height:1.55">3. 📝 Log the 4 words and 3 phrases, each with your own sentence.</div>
+  <div class="es" style="font-size:14px">ES: breakthrough = gran avance · pioneering = pionero · patent = patente · clinical evidence = evidencia clínica · so far = hasta ahora · it paid off = valió la pena · to make a long story short = para resumir.</div>
+  <button class="btn go" data-next>Done for today</button>
+ </div></div>
+
+<div class="scr" data-t="close">
+ <div class="plain"></div>
+ <div class="stack">
+  <div class="big">Fast answers, real verbs. That is how you sound ready.</div>
+  <div class="es">See you in your next class.</div>
+  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
+ </div></div>
+
+</div>
+
 </div>
 
 <script>
@@ -4142,7 +4347,7 @@ function hwNext(btn){
   hwRender(scr);
 }
 document.querySelectorAll('.scr[data-t="hearwhich"]').forEach(hwRender);
-loadScreens(35.5);
+loadScreens(36);
 document.querySelector('[data-navback]').disabled = true;
 </script>
 <!-- DELIGHT:SHELL:START — motion layer v1 (ts-class-app). Additive: wraps show(), touches no class content. Safe to retrofit into any live student file. -->
@@ -4973,6 +5178,12 @@ html.dFit .whStage,html.dFit .whTabs,html.dFit .whQuiz{max-width:520px}
 <style>
 .scr[data-t="expand"]{justify-content:safe center;overflow-y:auto}
 .classBlock[data-class="35.5"] .scr.tall{justify-content:safe center}
+.classBlock[data-class="36"] .scr.tall,.classBlock[data-class="36"] .scr[data-t="flash"]{justify-content:safe center}
+.classBlock[data-class="36"] .drill .dRow{flex-wrap:wrap}
+.classBlock[data-class="36"] .drill .dRow .opt{flex:1 1 40%}
+.classBlock[data-class="36"] .qList{display:grid;grid-template-columns:1fr;gap:7px;width:100%;font-size:17px;line-height:1.35;text-align:left;color:var(--ink)}
+.classBlock[data-class="36"] .qList b{color:var(--go);margin-right:6px}
+html.dFit .classBlock[data-class="36"] .qList{grid-template-columns:1fr 1fr;gap:8px 24px}
 .expLine{width:100%;text-align:center;font-size:19px;line-height:1.5;color:var(--ink);
  padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04);display:none}
 .expLine.show{display:block}
