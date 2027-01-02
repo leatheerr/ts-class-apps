@@ -206,7 +206,7 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 
 <div id="classHeader">
   <span class="brand">TEACHER'S STATION</span>
-  <button id="classSelect" onclick="toggleMenu()">Class 31.5 ▾</button>
+  <button id="classSelect" onclick="toggleMenu()">Class 32 ▾</button>
 </div>
 <div id="classMenu">
   <div class="item" onclick="selectClass(24)">Class 24: Phase 1 Final Assessment <span>✓</span></div>
@@ -217,8 +217,8 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
   <div class="item" onclick="selectClass(29)">Class 29: Resume Builder 2 <span></span></div>
   <div class="item" onclick="selectClass(30)">Class 30: Have You Ever…? <span></span></div>
   <div class="item" onclick="selectClass(31)">Class 31: The Full Story <span></span></div>
-  <div class="item active" onclick="selectClass(31.5)">Class 31.5: Zoom Out, Zoom In <span></span></div>
-  <div class="item" onclick="selectClass(32)">Class 32: Just &amp; Already <span></span></div>
+  <div class="item" onclick="selectClass(31.5)">Class 31.5: Zoom Out, Zoom In <span></span></div>
+  <div class="item active" onclick="selectClass(32)">Class 32: Just &amp; Already <span></span></div>
 </div>
 
 <div id="bar"></div>
@@ -2498,310 +2498,11 @@ h1,h2,.hd{font-family:'Poppins','Segoe UI',system-ui,sans-serif;font-weight:600}
 {"title": "Zoom out, zoom in", "can": "By the end, you can tell a true story in <b>one minute<\/b>: your life in general first, then one moment with a time.", "open": {"img": "photos/c315_open.jpg", "p": "70% 40%", "w": "7em"}, "stops": [{"name": "Ear sprint", "img": "photos/c315_ear.jpg", "p": "50% 30%", "steps": [{"t": "drill", "id": "ear", "img": "photos/c315_ear.jpg", "p": "50% 40%", "h": "Listen for the tiny ’ve or ’s", "need": 6, "pass": "Passed. You can hear it.", "fail": "Not yet. Run it once a day until you get 6 of 8.", "items": [{"o": ["I’ve played it a lot.", "I played it a lot."], "c": 0, "a": "I’ve played it a lot.", "au": "audio/c315m_ear1.mp3"}, {"o": ["I’ve lived there.", "I lived there."], "c": 1, "a": "I lived there.", "au": "audio/c315m_ear2.mp3"}, {"o": ["She’s called me twice.", "She called me twice."], "c": 0, "a": "She’s called me twice.", "au": "audio/c315m_ear3.mp3"}, {"o": ["We’ve watched it together.", "We watched it together."], "c": 1, "a": "We watched it together.", "au": "audio/c315m_ear4.mp3"}, {"o": ["I’ve lived there.", "I lived there."], "c": 0, "a": "I’ve lived there.", "au": "audio/c315m_ear5.mp3"}, {"o": ["He’s helped me a lot.", "He helped me a lot."], "c": 0, "a": "He’s helped me a lot.", "au": "audio/c315m_ear6.mp3"}, {"o": ["I’ve played it a lot.", "I played it a lot."], "c": 1, "a": "I played it a lot.", "au": "audio/c315m_ear7.mp3"}, {"o": ["We’ve worked late a lot.", "We worked late a lot."], "c": 0, "a": "We’ve worked late a lot.", "au": "audio/c315m_ear8.mp3"}]}]}, {"name": "Warm-up", "img": "photos/c315_friends.jpg", "p": "30% 40%", "steps": [{"t": "q", "items": [{"img": "photos/c315_friends.jpg", "p": "35% 40%", "h": "What have you done in a video game that you’ve never done in real life?", "frame": "I’ve … in a game, but I’ve never …"}, {"img": "photos/c315_fire.jpg", "p": "70% 45%", "h": "What makes a story boring?", "sub": "Pick one, then explain why.", "choices": ["Too long", "No surprise"], "then": "Think of a person who tells great stories. What do they do?"}, {"img": "photos/c315_dinner.jpg", "p": "55% 40%", "h": "Which American holiday tradition do you still not understand?", "frame": "If you ask me…"}]}]}, {"name": "The zoom", "img": "photos/c315_city.jpg", "p": "50% 60%", "steps": [{"t": "grammar", "h": "Zoom out, then zoom in", "slots": ["Who", "Verb", "The rest", "When"], "key": 1, "rows": [["I", "’ve played", "GTA", "many times"], ["I", "played", "GTA V", "in 2013"], ["She", "’s never played", "a video game", "in her life"]], "when": [["Zoom out: your life so far, no date", "I<b>’ve lived<\/b> here since 2021."], ["Zoom in: one moment, with a time", "I <b>moved<\/b> here in November 2021."], ["A question with When", "When <b>did<\/b> you <b>move<\/b>?"]], "trap": {"bad": "I’ve played it last night.", "good": "I played it last night.", "why": "Last night is a time you can point to, so zoom in."}}, {"t": "drill", "id": "sort", "img": "photos/c315_pad.jpg", "p": "50% 50%", "h": "Zoom out or zoom in?", "need": 7, "pass": "Fast and clean. Now use it in a story.", "fail": "Look for a time you can point to. Run it one more time.", "items": [{"q": "“… last Christmas”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 1, "a": "I called my family last Christmas."}, {"q": "“… so far”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 0, "a": "I’ve worked three days so far."}, {"q": "“… in 2021”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 1, "a": "I moved in 2021."}, {"q": "“… never”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 0, "a": "I’ve never seen that movie."}, {"q": "“… two years ago”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 1, "a": "I started two years ago."}, {"q": "“… since I moved here”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 0, "a": "I’ve learned a lot since I moved here."}, {"q": "“… when I was a kid”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 1, "a": "I played outside when I was a kid."}, {"q": "“… many times”", "o": ["Zoom out: I’ve…", "Zoom in: the past"], "c": 0, "a": "I’ve been there many times."}]}, {"t": "fix", "img": "photos/c315_pad.jpg", "p": ["50% 50%", "20% 50%"], "items": [{"w": "I’ve played it last night.", "s": ["I", "played", "it", "last night"], "x": ["’ve played", "have"], "k": "played", "tip": "Last night is a time, so zoom in."}, {"w": "When have you moved here?", "s": ["When", "did", "you", "move", "here"], "x": ["have", "moved"], "k": "did", "tip": "When always takes did for a finished moment."}, {"w": "Did you ever went there?", "s": ["Have", "you", "ever", "been", "there"], "x": ["Did", "went"], "k": "been", "tip": "ever has no date, so zoom out: have + been."}, {"w": "I went to a Chinese restaurant.", "s": ["I", "’ve been", "to", "a Chinese restaurant"], "x": ["went", "was"], "k": "’ve been", "tip": "You gave no time. It’s your experience, so zoom out."}]}]}, {"name": "Phrases", "img": "photos/c315_nowhere.jpg", "p": "60% 50%", "steps": [{"t": "match", "h": "Three phrases for telling stories", "items": [{"p": "You won’t believe what happened.", "m": "The start: people want to hear more", "img": "photos/c315_believe.jpg", "pos": "50% 30%", "ex": "You won’t believe what happened at the store today.", "a": "audio/c315m_pb1.mp3"}, {"p": "Out of nowhere,…", "m": "The turn: suddenly, with no warning", "img": "photos/c315_nowhere.jpg", "pos": "60% 50%", "ex": "We were driving home, and out of nowhere, it started pouring.", "a": "audio/c315m_pb2.mp3"}, {"p": "Long story short,…", "m": "The end: you skip the details", "img": "photos/c31_short.jpg", "pos": "60% 40%", "ex": "Long story short, we missed the flight.", "a": "audio/c315m_pb3.mp3"}]}]}, {"name": "Your story", "img": "photos/c315_fire.jpg", "p": "70% 45%", "steps": [{"t": "timer", "img": "photos/c315_arrive.jpg", "p": "50% 45%", "sec": 120, "h": "Tell one true story. Zoom out first, then zoom in.", "sub": "<b>Pick one:<\/b> your first time playing GTA, your first week in the US, a holiday that went wrong, or the craziest thing at work.", "help": "<b>Zoom out:<\/b> I’ve… (2 sentences, no date)<br><b>Zoom in:<\/b> a time + the past<br><b>You won’t believe what happened.<\/b><br><b>Out of nowhere,…<\/b><br><b>Long story short,…<\/b>"}, {"t": "timer", "img": "photos/c315_boss.jpg", "p": "50% 40%", "sec": 90, "h": "Same story, shorter. Tell it to your boss.", "sub": "He just got back from a trip. He has 90 seconds."}, {"t": "timer", "img": "photos/c315_party.jpg", "p": "60% 40%", "sec": 60, "h": "Same story, one minute. This is the one that counts.", "sub": "<b>Nobody interrupts you.<\/b> Start your phone’s recorder first."}, {"t": "ticks", "img": "photos/c315_listen.jpg", "p": "50% 40%", "h": "Play your recording. You find your errors first.", "items": ["I opened with 2 sentences with <b>I’ve<\/b>", "I said <b>a time<\/b>, then I stayed in the past", "I never said <b>I’ve<\/b> with a finished time", "I used 2 of the 3 story phrases"], "foot": "Say each error again, fixed."}]}, {"name": "Final round", "img": "photos/c315_bench.jpg", "p": "60% 40%", "steps": [{"t": "boss", "img": "photos/c315_toast.jpg", "p": "70% 50%", "lives": 3, "items": [{"h": "Ask your teacher when he started teaching."}, {"h": "Ask when your best friend learned to drive."}, {"h": "Has your girlfriend ever played GTA? Ask it, then ask <b>when<\/b>."}, {"h": "Your first week in the US: one sentence zoomed out, two zoomed in."}, {"h": "What’s the best game you’ve ever played? Start with <b>If you ask me…<\/b>"}], "win": "Five clean answers."}, {"t": "talk", "img": "photos/c315_bench.jpg", "p": "60% 45%", "lines": [{"say": "“Hey man, how were your holidays? Did you do anything fun?”", "do": "Zoom in on <b>one moment<\/b>, then ask him a question back.", "btn": "I told it. He answers"}, {"say": "“Not much. I’ve watched every Fast and Furious this week. Have you seen them?”", "do": "Zoom out first. Then say <b>when<\/b> you saw one.", "btn": "I answered. One more"}, {"say": "“So, what have you learned this year?”", "do": "Give a true answer. Tick what you use.", "ticks": ["To be completely honest with you…", "Out of nowhere,…", "Long story short,…"]}], "ask": ["He said <b>I’ve watched<\/b>, not <b>I watched<\/b>. Why?", "Which words in your answers told him the exact moment?"]}, {"t": "result", "h": "Your one-minute story", "items": ["2 or more sentences with <b>I’ve<\/b>, then the past when a time appears", "Zero <b>I’ve<\/b> + finished time", "<b>When did…?<\/b> correct 3 of 3 in the final round", "2 of the 3 story phrases, without help"], "need": "<b>Pass:<\/b> all four. <b>Not yet:<\/b> we fix the one you missed at the start of your next class."}]}], "end": [{"t": "hw", "items": [{"i": "mic", "t": "Record your <b>one-minute story<\/b> as a voice note in the Milestone app. Zoom out, then zoom in."}, {"i": "pen", "t": "Write 5 sentences about your holidays: <b>3 zoomed out<\/b> (I’ve never…, I’ve always…) and <b>2 zoomed in<\/b> (On Friday we…)."}, {"i": "ear", "t": "The Ear sprint once a day, until 6 of 8."}], "es": "zoom out = sin fecha (I’ve played) · zoom in = con fecha (I played in 2013) · When… siempre con did"}, {"t": "close", "img": "photos/c315_toast.jpg", "p": "70% 50%", "h": "You told the full story.", "sub": "Next class: just and already.", "credit": "Photos: Pexels"}]}
 </script>
 </div>
-<div class="classBlock" data-class="32" data-mech="latency,scramble,explain,flash,match,flip,timer,boss">
-
-<div class="scr" data-t="open">
- <div class="bg" data-img="photos/c32_open.jpg"></div><div class="veil"></div>
- <div class="stack">
-  <div class="cue">Class 32 · Project Timelines 1</div>
-  <div class="big">Just &amp; Already: report your status</div>
-  <div class="es" style="font-size:16px;line-height:1.5;color:rgba(244,238,246,.85)">By the end of this class, you can report what you’ve <b>just</b> finished and what you’ve <b>already</b> done on a job, with the word in the right place, and start your answer in <b>under 3 seconds</b>.</div>
-  <button class="btn go" data-next>Begin</button>
- </div></div>
-
-<div class="scr" data-t="critical">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Warm-up · Say It Out Loud</div>
-  <div class="think">① What’s the difference between a worker who finishes early and one who finishes on time? Which one do bosses trust more?<br><br>② Your foreman calls and asks: “What’s the status?” What are the first three things you want him to hear?<br><br>③ Is it better to say “I’ve already done it” or to show it? When does saying it matter?</div>
-  <button class="btn go" data-next>Answer out loud, then continue</button>
- </div></div>
-
-<div class="scr" data-t="pronunciation">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Fast-Speech Lab · Hear It First</div>
-  <div class="es">Four sentences at natural speed, no text. After each one, say <b>who</b> did <b>what</b>, and whether it was <b>just</b> or <b>already</b>.</div>
-  <button class="opt" data-audio="audio/c32_l1.mp3" onclick="playAudio(this)">Sentence 1 🔊</button>
-  <button class="opt" data-audio="audio/c32_l2.mp3" onclick="playAudio(this)">Sentence 2 🔊</button>
-  <button class="opt" data-audio="audio/c32_l3.mp3" onclick="playAudio(this)">Sentence 3 🔊</button>
-  <button class="opt" data-audio="audio/c32_l4.mp3" onclick="playAudio(this)">Sentence 4 🔊</button>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
-  <div class="keyBox" style="text-align:left">1. I · finished · just<br>2. she · left · already<br>3. we · sent it · already<br>4. he · called · just</div>
-  <button class="btn go" data-next>Next</button>
- </div></div>
-
-<div class="scr tall" data-t="core">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Quick Story First · Zoom Out, Zoom In</div>
-  <div class="think" style="font-size:18px">Pick one story: Thanksgiving, GTA, your first week in the US, or a day at work.</div>
-  <div class="es" style="font-size:15px">Zoom out first (<b>I’ve…</b>, no time). Then zoom in on one moment, with a time (<b>I played… in 2013</b>). Try one of: <b>You won’t believe what happened · Out of nowhere · Long story short.</b></div>
-  <div class="timerRing" data-seconds="90">
-   <svg width="96" height="96" viewBox="0 0 96 96">
-    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
-    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
-   </svg>
-   <span class="timerNum">90</span>
-  </div>
-  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
-  <button class="btn go" data-next style="display:none">Next</button>
- </div></div>
-
-<div class="scr" data-t="drill">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">3-Second Start · Log Your Time</div>
-  <div class="es" style="font-size:14px">Start every answer with one of these three. Then say your sentence. <b>Write your times in your notebook.</b></div>
-  <div class="drill" data-kind="latency" data-key="diego-c32-start" data-openers="Let me see…|OK, so…|To be completely honest…" data-items='[{"q": "What have you already done at work today?"}, {"q": "What have you just finished?"}, {"q": "Has your foreman already called you today?"}, {"q": "What did you finish yesterday?"}, {"q": "Has your boss already seen your work this week?"}, {"q": "What have you already learned in English this month?"}]'></div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr tall" data-t="grammar" data-gstep="0">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge" data-gbadge>Guided · The Shape</div>
-  <div class="gPart on" data-gpart data-badge="Guided · The Shape">
-   <div class="es" style="font-size:15px">just and already go in the middle: between <b>have</b> and the past participle.</div>
-   <div class="gSlots">
-    <div class="slotLbls"><div class="slotLbl">who + have / has</div><div class="slotLbl">just or already</div><div class="slotLbl">participle + the rest</div></div>
-    <div class="slotRow"><div class="slotChip" style="--i:0"><span class="w">I’ve</span></div><div class="slotChip" style="--i:1"><span class="w">just</span></div><div class="slotChip" style="--i:2"><span class="w">finished the east section.</span></div></div>
-    <div class="slotRow"><div class="slotChip" style="--i:3"><span class="w">We’ve</span></div><div class="slotChip" style="--i:4"><span class="w">already</span></div><div class="slotChip" style="--i:5"><span class="w">sent the report.</span></div></div>
-    <div class="slotRow"><div class="slotChip" style="--i:6"><span class="w">She’s</span></div><div class="slotChip" style="--i:7"><span class="w">already</span></div><div class="slotChip" style="--i:8"><span class="w">left for the site.</span></div></div>
-   </div>
-   <button class="toggleBtn" onclick="slotBuild(this)">Build the sentences</button>
-   <div class="slotNote">he / she / it → <b>’s</b> or <b>has</b>, never “have”. (ya = <b>already</b> · acabo de = <b>just</b>)</div>
-  </div>
-  <div class="gPart" data-gpart data-badge="Guided · When You Use It">
-   <div class="useRow"><span class="useKey">just</span><span class="useArrow">→</span><span class="useVal">a very short time ago (minutes): <b>I’ve just</b> finished.</span></div>
-   <div class="useRow"><span class="useKey">already</span><span class="useArrow">→</span><span class="useVal">done, and sooner than expected: <b>We’ve already</b> sent it.</span></div>
-   <div class="useRow"><span class="useKey">already, at the end</span><span class="useArrow">→</span><span class="useVal">also OK, for emphasis: We’ve sent it <b>already</b>.</span></div>
-  </div>
-  <div class="gPart" data-gpart data-badge="Guided · The Trap">
-  <div class="trapItem">
-   <div class="trapWrong">I do it already.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
-  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already done</span> it.</b> Have + participle, not the present.</div>
-  </div>
-  <div class="trapItem">
-   <div class="trapWrong">I’ve already sent it yesterday.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
-  <div class="keyBox" style="text-align:left"><b>I <span class=hl>sent</span> it yesterday.</b> A time you can point to (yesterday, at 8) is a zoom in: past simple.</div>
-  </div>
-  </div>
-  <div class="dots" data-gdots><div class="dot lit"></div><div class="dot"></div><div class="dot"></div></div>
-  <div class="row" style="max-width:300px">
-   <button class="opt mid" data-gprev onclick="gramNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
-   <button class="opt mid" data-gnext onclick="gramNav(this,1)" style="flex:1">Next &#8250;</button>
-  </div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr" data-t="explain">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Explainer · Just, Already, And The Trap</div>
-  <div class="es">Tap each one. Then say your own sentence out loud.</div>
-  <div class="exTimeline" data-title="Just and already" data-left="before" data-right="now" data-items='[{"chip": "just", "ev": [{"t": "a minute ago", "x": 74, "surprise": true}, {"t": "now", "x": 92}], "sent": "I’ve <b>just</b> finished the east section.", "say": "What have you just finished? Start in 3 seconds."}, {"chip": "already", "ev": [{"t": "done", "x": 28, "surprise": true}], "pin": {"x": 82, "t": "expected: 5 PM"}, "sent": "We’ve <b>already</b> sent it.", "say": "Tell me one thing you’ve already done today, before anyone asked."}, {"chip": "he / she", "ev": [{"t": "he", "x": 40, "bad": "He have already left", "fix": "He’s already left"}], "sent": "<b>He’s</b> already left.", "say": "Say it about your boss: he / she / it → ’s."}, {"chip": "the zoom-in trap", "ev": [{"t": "yesterday", "x": 28, "bad": "I’ve already sent it", "fix": "I sent it"}], "sent": "A time you can point to → <b>past simple</b>.", "say": "Say it: I submitted the permit yesterday at 8."}]'></div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr" data-t="grammarcheck" data-idx="0" data-items='[{"tag": "just", "q": "I ___ (finish) ___ the report.", "a": "I’ve just finished the report."}, {"tag": "already", "q": "We ___ (send) ___ it to Marcus.", "a": "We’ve already sent it to Marcus."}, {"tag": "he / she", "q": "He ___ (leave) ___ for the site.", "a": "He’s already left for the site."}, {"tag": "fix the error", "q": "I do it already.", "a": "I’ve already done it."}, {"tag": "fix the error", "q": "He have just called.", "a": "He’s just called."}, {"tag": "fix the error", "q": "I’ve already sent it yesterday.", "a": "I sent it yesterday."}]'>
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Guided · Check It</div>
-  <div class="gcTag" data-gctag></div>
-  <div class="gcQ" data-gcq>&nbsp;</div>
-  <button class="toggleBtn" onclick="gcReveal(this)">Say it out loud, then check</button>
-  <div class="keyBox" data-gckey></div>
-  <div class="dots" data-gcdots></div>
-  <div class="row" style="max-width:300px">
-   <button class="opt mid" data-gcprev onclick="gcNav(this,-1)" style="flex:0 0 60px" disabled>&#8249;</button>
-   <button class="opt mid" data-gcnext onclick="gcNav(this,1)" style="flex:1">Next &#8250;</button>
-  </div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr tall" data-t="flash">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Flashcards · Project Status</div>
-  <div class="howTo">Look at the photo and <b>say the phrase</b>. Tap to check. Then say <b>one true sentence</b> about your job.</div>
-  <div data-flash data-items='[{"img": "photos/c32_ahead.jpg", "q": "The plan says Friday, but you finish on Wednesday. How is the job?", "w": "ahead of schedule", "m": "Finishing before the plan says.", "s": "We’re ahead of schedule on the second floor.", "a": "audio/c32_ahead.mp3"}, {"img": "photos/c32_track.jpg", "q": "The train is exactly where the plan says. No delays. How is the job?", "w": "on track", "m": "On the plan, with no delays.", "s": "The third floor is on track.", "a": "audio/c32_track.mp3"}, {"img": "photos/c32_wrap.jpg", "q": "She is finishing the last part of the work. What does she do?", "w": "wrap up", "m": "Finish the last part.", "s": "I’ve just wrapped up the east section.", "a": "audio/c32_wrap.mp3"}, {"img": "photos/c32_signoff.jpg", "q": "The boss approves the work with his signature. What does he do?", "w": "sign off on", "m": "Approve something in writing.", "s": "Marcus has already signed off on it.", "a": "audio/c32_signoff.mp3"}, {"img": "photos/c32_submit.jpg", "q": "You send the form or the report to the office. What do you do?", "w": "submit", "m": "Send a form or report to someone.", "s": "I’ve already submitted the permit.", "a": "audio/c32_submit.mp3"}]'></div>
-  <button class="btn go" data-next style="display:none">Next</button>
- </div></div>
-
-<div class="scr" data-t="explain">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Explainer · How Is The Project?</div>
-  <div class="es">Tap each one and watch the needle. Then answer out loud.</div>
-  <div class="exMeter" data-title="Project status" data-left="behind" data-right="done" data-items='[{"chip": "running late", "v": 8, "sent": "We’re <b>running late</b> on the second floor.", "say": "Say it to your foreman, calmly. Start in 3 seconds."}, {"chip": "behind schedule", "v": 28, "sent": "We’re <b>behind schedule</b>, but I’ve already called the supplier.", "say": "What have you already done to catch up?"}, {"chip": "on track", "v": 55, "sent": "The third floor is <b>on track</b>.", "say": "Which job of yours is on track today?"}, {"chip": "ahead of schedule", "v": 82, "sent": "We’re <b>ahead of schedule</b>. We’ve already finished the ducts.", "say": "Tell your boss the good news."}, {"chip": "wrapped up", "v": 100, "sent": "I’ve <b>just wrapped up</b> the east section.", "say": "What have you just wrapped up?"}]'></div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr tall" data-t="meetfix">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Meet Fix · Have + Participle</div>
-  <div class="trapItem">
-   <div class="trapWrong">I do it already.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
-  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already done</span> it.</b></div>
-  </div>
-  <div class="trapItem">
-   <div class="trapWrong">He have just finished.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
-  <div class="keyBox" style="text-align:left"><b>He<span class=hl>’s</span> just finished.</b> he / she / it → ’s or has.</div>
-  </div>
-  <div class="trapItem">
-   <div class="trapWrong">Already I sent the report.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Say the fixed version, then tap</button>
-  <div class="keyBox" style="text-align:left"><b>I’ve <span class=hl>already</span> sent the report.</b> already goes after I’ve.</div>
-  </div>
-  <button class="btn go" data-next>Next</button>
- </div></div>
-
-<div class="scr" data-t="production">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Build It · Where Does Already Go?</div>
-  <div class="es">Tap the words in the right order, then say the sentence out loud.</div>
-  <div class="scramble" data-answer="We’ve already finished the east section.">
-   <div class="scrambleBank">
-    <button class="chip" onclick="scrambleTap(this)">east</button>
-    <button class="chip" onclick="scrambleTap(this)">We’ve</button>
-    <button class="chip" onclick="scrambleTap(this)">section.</button>
-    <button class="chip" onclick="scrambleTap(this)">the</button>
-    <button class="chip" onclick="scrambleTap(this)">already</button>
-    <button class="chip" onclick="scrambleTap(this)">finished</button>
-   </div>
-   <div class="scrambleRow scrambleBuilt"></div>
-   <div class="row">
-    <button class="btn" onclick="scrambleReset(this)">Reset</button>
-    <button class="btn go" onclick="scrambleCheck(this)">Check</button>
-   </div>
-   <div class="correct scrambleFeedback" style="display:none"></div>
-   <button class="btn go scrambleNext" style="display:none" data-next>Continue</button>
-  </div>
-  <div class="es" style="font-size:15px">Now say it two more ways, out loud: with <b>just</b> · and with <b>already</b> at the end.</div>
- </div></div>
-
-<div class="scr tall" data-t="match">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Phrase Bank · Match-Up</div>
-  <div class="es">Three phrases. Tap a phrase, then tap what it means.</div>
-  <div class="matchWrap" data-items='[{"p": "Already on it.", "m": "Your boss asks for something, and you have already started.", "ex": "“Can you check the permit?” “Already on it.”", "a": "audio/c32_onit.mp3", "tag": "new"}, {"p": "Long story short,…", "m": "Skipping to the end of the story.", "img": "photos/c31_short.jpg", "ex": "“Long story short, we finished early.”", "a": "audio/c31_pb3.mp3", "tag": "Class 31"}, {"p": "You don’t say!", "m": "You are surprised by what someone told you (no me digas).", "ex": "“We’re two days ahead.” “You don’t say!”", "a": "audio/c32_youdont.mp3", "tag": "3 Dec"}]'></div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr" data-t="flip">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Phrase Bank · Fire Them</div>
-  <div class="es">Flip a card. Start in 3 seconds, then use one phrase.</div>
-  <div class="flipCount"></div>
-  <div class="flipGrid" data-items='[{"k": "❓", "p": "Marcus asks: “Can you send the report?” You started it ten minutes ago. React."}, {"k": "❓", "p": "A coworker says: “We finished two days early.” You are surprised. React."}, {"k": "❓", "p": "Someone asks about your weekend. The full story is long. Skip to the end."}, {"k": "❓", "p": "Your foreman asks: “Is the permit submitted?” You sent it yesterday at 8. Answer, then add the time."}]'></div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr tall" data-t="pronunciation">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Pronunciation · The J In Just</div>
-  <div class="es"><b>just</b> starts with /dʒ/, like <i>jump</i> and <i>job</i>. Not “yust”, not “chust”. Copy each one three times.</div>
-  <div class="chunkRow"><button class="audio" data-audio="audio/c32_just.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">just</div><div class="chunkEx">djust: tongue up, then release, with voice</div></div></div>
-  <div class="chunkRow"><button class="audio" data-audio="audio/c32_job.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">job</div><div class="chunkEx">same first sound</div></div></div>
-  <div class="chunkRow"><button class="audio" data-audio="audio/c32_jump.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">jump</div><div class="chunkEx">same first sound</div></div></div>
-  <div class="chunkRow"><button class="audio" data-audio="audio/c32_ivejust.mp3" onclick="playAudio(this)">🔊</button><div><div class="chunkKey">I’ve just finished.</div><div class="chunkEx">the /v/ from Class 31, then /dʒ/</div></div></div>
-  <button class="btn go" data-next>Next</button>
- </div></div>
-
-<div class="scr tall" data-t="core">
- <div class="bg" data-img="photos/c32_call.jpg"></div><div class="veil"></div>
- <div class="stack">
-  <div class="badge">Round 1 · 60 Seconds · The Status Call</div>
-  <div class="think">Marcus, your foreman, calls: “The inspector is here in 30 minutes. What’s the status?”</div>
-  <div class="es" style="font-size:15px">Start in 3 seconds. Say <b>two things you’ve just done</b>, <b>two things you’ve already done</b>, and <b>“Already on it”</b> about one thing in progress. No video: only your voice.</div>
-  <div class="timerRing" data-seconds="60">
-   <svg width="96" height="96" viewBox="0 0 96 96">
-    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
-    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
-   </svg>
-   <span class="timerNum">60</span>
-  </div>
-  <button class="btn go" onclick="timerStart(this)">Start 60 seconds</button>
-  <button class="btn go" data-next style="display:none">Next round</button>
- </div></div>
-
-<div class="scr tall" data-t="core">
- <div class="bg" data-img="photos/c32_inspect.jpg"></div><div class="veil"></div>
- <div class="stack">
-  <div class="badge">Round 2 · 90 Seconds · The Missing Permit</div>
-  <div class="think">Marcus: “The inspector says the permit isn’t in the system.” You submitted it yesterday.</div>
-  <div class="es" style="font-size:15px">Say what you’ve <b>already</b> done. Then zoom in with a time: <b>I sent it yesterday at 8.</b> Offer a fix. Be ready for: “Did you do the morning safety briefing?”</div>
-  <div class="timerRing" data-seconds="90">
-   <svg width="96" height="96" viewBox="0 0 96 96">
-    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(244,238,246,.15)" stroke-width="6"></circle>
-    <circle class="timerArc" cx="48" cy="48" r="44" fill="none" stroke="#FFBE00" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0" transform="rotate(-90 48 48)"></circle>
-   </svg>
-   <span class="timerNum">90</span>
-  </div>
-  <button class="btn go" onclick="timerStart(this)">Start 90 seconds</button>
-  <button class="btn go" data-next style="display:none">Next</button>
- </div></div>
-
-<div class="scr" data-t="boss">
- <div class="plain"></div>
- <div class="stack">
-  <div class="bossWrap" data-lives="3" data-items='["Give me a status with just. Start in 3 seconds.", "Give me a status with already, in the right place.", "Say it about your boss: he / she has already left.", "Fix it out loud: “I’ve already sent it yesterday.”", "I ask: “When did you send it?” Answer with did / the past.", "Marcus: “Can you check the gate?” Answer in one phrase."]'>
-   <div class="bossTop"><span class="bossName">⚔ Final Check</span><span class="bossLives"></span></div>
-   <div class="bossBar"><i></i></div>
-   <div class="bossCard"><div class="think" data-bprompt></div></div>
-   <div class="row"><button class="btn" onclick="bossHit(this,false)">Not yet</button><button class="btn go" onclick="bossHit(this,true)">Nailed it</button></div>
-   <button class="btn bossRetry" style="display:none" onclick="bossRetry(this)">Run it again</button>
-   <div class="bossMsg"></div>
-  </div>
-  <button class="btn go" data-next style="display:none">Continue</button>
- </div></div>
-
-<div class="scr tall" data-t="core">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Real Life · The Last Friday Before Christmas</div>
-  <img class="sceneImg" src="photos/c32_crew.jpg" alt="Two coworkers talking at a job site">
-  <div class="es">Tomas, a coworker, asks how the day is going. Answer in your own words.</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Need help? Show an example</button>
-  <div class="keyBox" style="text-align:left"><b>Tomas:</b> Hey, have you finished the Henderson job yet?<br><b>You:</b> Almost. To be completely honest, I’ve already done the hard part. I’ve just wrapped up the ducts.<br><b>Tomas:</b> Nice. Did you send the report to Marcus?<br><b>You:</b> Already on it. I wrote it yesterday, and I’ve just sent the photos.<br><b>Tomas:</b> You don’t say! We’re ahead of schedule, then.<br><b>You:</b> Long story short, yes. We’re going home early.</div>
-  <div class="think" style="font-size:18px">1. What has Diego just finished?<br>2. Is the job on track, behind or ahead? How do you know?</div>
-  <button class="toggleBtn" onclick="this.nextElementSibling.classList.toggle('show')">Check yourself</button>
-  <div class="keyBox" style="text-align:left">1. The ducts (and he has just sent the photos).<br>2. Ahead of schedule: Tomas says it and Diego agrees.</div>
-  <button class="btn go" data-next>Next</button>
- </div></div>
-
-<div class="scr" data-t="homework">
- <div class="plain"></div>
- <div class="stack">
-  <div class="badge">Homework · The Pre-Inspection Report</div>
-  <div class="homeItem">1. 🎙️ <b>90-second voice note in the app:</b> an inspector arrives in one hour. Say <b>3 things you’ve just done</b>, <b>3 things you’ve already done</b>, and end with “Already on it”. No Spanish. Juan corrects it there.</div>
-  <div class="homeItem">2. ⏱ Run the <b>3-Second Start</b> once. Write your best time and your worst time.</div>
-  <div class="es" style="font-size:15px">Why: Class 33 starts with your voice note.</div>
-  <div class="es" style="font-size:14px">ES: just = acabo de · already = ya · los dos van entre have y el participio: I’ve just finished, I’ve already sent. Con he/she: he’s, she’s. Con yesterday o una hora exacta, pasado simple.</div>
-  <button class="btn go" data-next>Done for today</button>
- </div></div>
-
-<div class="scr" data-t="close">
- <div class="plain"></div>
- <div class="stack">
-  <div class="big">You can say what you’ve just done, and what you’ve already done.</div>
-  <div class="es">Send your voice note. See you at Class 33.</div>
-  <div class="credits">Teacher's Station · The Milestone Method · Photos: Pexels</div>
- </div></div>
-
+<div class="classBlock" data-class="32" data-look="photo" data-mech="flash,timer,score,tiles,match,boss" style="display:none">
+<script type="application/json" class="plData">
+{"title": "Just & already", "can": "By the end, you can report what you’ve <b>just<\/b> finished and what you’ve <b>already<\/b> done on a job, and start your answer in <b>under 3 seconds<\/b>.", "open": {"img": "photos/c32p_open.jpg", "p": "42% 50%", "w": "7em"}, "stops": [{"name": "Warm-up", "img": "photos/c32p_early.jpg", "p": "70% 40%", "steps": [{"t": "q", "items": [{"img": "photos/c32p_early.jpg", "p": "70% 40%", "h": "Who do bosses trust more: a worker who finishes early, or one who finishes on time?", "choices": ["Finishes early", "Finishes on time"], "then": "What’s the real difference between them?"}, {"img": "photos/c32p_phone.jpg", "p": "70% 40%", "h": "Your foreman calls: “What’s the status?” What three things do you want him to hear first?"}, {"img": "photos/c32p_show.jpg", "p": "80% 40%", "h": "Is it better to say “I’ve already done it”, or to show it?", "sub": "When does saying it matter?"}]}, {"t": "timer", "img": "photos/c32p_story.jpg", "p": "55% 40%", "sec": 90, "h": "Quick story first. Zoom out, then zoom in.", "sub": "<b>Pick one:<\/b> your holidays, GTA, your first week in the US, or a day at work. Start with <b>I’ve…<\/b> and no date. Then tell one moment, with a time."}]}, {"name": "Fast ears", "img": "photos/c32p_ear.jpg", "p": "50% 40%", "steps": [{"t": "drill", "id": "ear32", "img": "photos/c32p_ear.jpg", "p": "50% 40%", "h": "Who did what? Say it, then tap: just or already?", "need": 3, "pass": "You caught it at full speed. Now copy this one: <b>I’ve just finished.<\/b> The J sounds like <b>job<\/b>.", "fail": "Not yet. Listen again for the word after ’ve or ’s.", "items": [{"o": ["just", "already"], "c": 0, "a": "I’ve just finished the east section.", "au": "audio/c32m_l1.mp3"}, {"o": ["just", "already"], "c": 1, "a": "She’s already left for the site.", "au": "audio/c32m_l2.mp3"}, {"o": ["just", "already"], "c": 1, "a": "We’ve already sent it, so don’t worry.", "au": "audio/c32m_l3.mp3"}, {"o": ["just", "already"], "c": 0, "a": "He’s just called. He’s on his way.", "au": "audio/c32m_l4.mp3"}]}, {"t": "q", "items": [{"img": "photos/c32p_fast.jpg", "p": "50% 40%", "h": "What have you already done this week?", "sub": "Start in 3 seconds: <b>Let me see…<\/b> · <b>OK, so…<\/b> · <b>To be completely honest…<\/b>"}, {"img": "photos/c32p_fast.jpg", "p": "50% 40%", "h": "What have you just finished?", "sub": "Start in 3 seconds: <b>Let me see…<\/b> · <b>OK, so…<\/b> · <b>To be completely honest…<\/b>"}, {"img": "photos/c32p_fast.jpg", "p": "50% 40%", "h": "Has your boss already called you today?", "sub": "Start in 3 seconds: <b>Let me see…<\/b> · <b>OK, so…<\/b> · <b>To be completely honest…<\/b>"}, {"img": "photos/c32p_fast.jpg", "p": "50% 40%", "h": "What did you finish yesterday?", "sub": "Start in 3 seconds: <b>Let me see…<\/b> · <b>OK, so…<\/b> · <b>To be completely honest…<\/b>"}]}]}, {"name": "The shape", "img": "photos/c32p_shape.jpg", "p": "30% 40%", "steps": [{"t": "grammar", "h": "just and already go in the middle", "slots": ["Who + have", "The word", "The action", "The rest"], "key": 1, "rows": [["I’ve", "just", "finished", "the east section."], ["We’ve", "already", "sent", "the report."], ["She’s", "already", "left", "for the site."]], "when": [["A few minutes ago", "I’ve <b>just<\/b> finished."], ["Done, and sooner than expected", "We’ve <b>already<\/b> sent it."], ["You want to stress it", "We’ve sent it <b>already<\/b>."], ["he, she or it", "He<b>’s<\/b> already left."]], "trap": {"bad": "I’ve already sent it yesterday.", "good": "I sent it yesterday.", "why": "Yesterday is a time you can point to, so zoom in."}}, {"t": "fix", "img": "photos/c32p_fix.jpg", "p": ["60% 40%"], "items": [{"w": "I do it already.", "s": ["I", "’ve", "already", "done", "it"], "x": ["do", "doing"], "k": "done", "tip": "It’s finished: have + done."}, {"w": "He have just finished.", "s": ["He", "’s", "just", "finished"], "x": ["have", "finish"], "k": "’s", "tip": "he, she, it: ’s or has."}, {"w": "Already I sent the report.", "s": ["I", "’ve", "already", "sent", "the report"], "x": ["send", "sending"], "k": "already", "tip": "already goes after I’ve."}, {"w": "I’ve already sent it yesterday.", "s": ["I", "sent", "it", "yesterday"], "x": ["’ve", "already", "send"], "k": "sent", "tip": "Yesterday is a time, so use the past."}]}]}, {"name": "Job status", "img": "photos/c32p_track.jpg", "p": "70% 50%", "steps": [{"t": "flash", "items": [{"img": "photos/c32p_ahead.jpg", "p": "60% 50%", "q": "This is an expression for finishing before the planned date.", "w": "ahead of schedule", "m": "Earlier than the plan says", "s": "We’re ahead of schedule on the second floor.", "a": "audio/c32m_ahead.mp3"}, {"img": "photos/c32p_track.jpg", "p": "70% 50%", "q": "This is an expression for work that is going exactly as planned.", "w": "on track", "m": "Following the plan, with no delays", "s": "The third floor is on track.", "a": "audio/c32m_track.mp3"}, {"img": "photos/c32p_wrap.jpg", "p": "60% 50%", "q": "This is an expression for finishing the last part of something.", "w": "wrap up", "m": "Finish the last part", "s": "I’ve just wrapped up the east section.", "a": "audio/c32m_wrap.mp3"}, {"img": "photos/c32p_sign.jpg", "p": "40% 40%", "q": "This is an expression for approving something officially, usually in writing.", "w": "sign off on", "m": "Give official approval", "s": "Marcus has already signed off on it.", "a": "audio/c32m_sign.mp3"}, {"img": "photos/c32p_submit.jpg", "p": "50% 50%", "q": "This is a word for sending a form or a report to the office.", "w": "submit", "m": "Send it officially", "s": "I’ve already submitted the permit.", "a": "audio/c32m_submit.mp3"}]}, {"t": "match", "h": "Three phrases for a quick answer", "items": [{"p": "Already on it.", "m": "Someone asks for something, and you’ve started it", "img": "photos/c32p_onit.jpg", "pos": "75% 30%", "ex": "“Can you check the permit?” “Already on it. Give me two minutes.”", "a": "audio/c32m_onit.mp3"}, {"p": "Long story short,…", "m": "You skip to the end of the story", "img": "photos/c32p_short.jpg", "pos": "50% 30%", "ex": "Long story short, we finished early.", "a": "audio/c32m_short.mp3"}, {"p": "You don’t say!", "m": "What you just heard surprises you", "img": "photos/c32p_dontsay.jpg", "pos": "55% 30%", "ex": "“We’re two days ahead.” “You don’t say!”", "a": "audio/c32m_dontsay.mp3"}]}]}, {"name": "Status call", "img": "photos/c32p_phone.jpg", "p": "70% 40%", "steps": [{"t": "timer", "img": "photos/c32p_phone.jpg", "p": "70% 40%", "sec": 60, "h": "Marcus calls: “The inspector is here in 30 minutes. What’s the status?”", "sub": "Camera off, only your voice. Start in 3 seconds.", "help": "<b>Two things<\/b> you’ve just done<br><b>Two things<\/b> you’ve already done<br><b>Already on it<\/b>, for one thing in progress"}, {"t": "timer", "img": "photos/c32p_inspector.jpg", "p": "50% 40%", "sec": 90, "h": "Marcus: “The inspector says the permit isn’t in the system.”", "sub": "You submitted it <b>yesterday at 8<\/b>. Say what you’ve already done, say when, and offer a fix. He’ll ask you one more question."}, {"t": "boss", "img": "photos/c32p_gate.jpg", "p": "60% 50%", "lives": 3, "win": "Five clean answers.", "items": [{"img": "photos/c32p_result.jpg", "p": "50% 40%", "h": "Give a status with <b>just<\/b>. Start in 3 seconds."}, {"img": "photos/c32p_shape.jpg", "p": "30% 40%", "h": "Give a status with <b>already<\/b>."}, {"img": "photos/c32p_early.jpg", "p": "70% 40%", "h": "Your boss isn’t at the site now. Tell a coworker why."}, {"img": "photos/c32p_submit.jpg", "p": "50% 50%", "h": "“When did you send the report?”"}, {"img": "photos/c32p_gate.jpg", "p": "60% 50%", "h": "Marcus: “Can you check the gate?” Answer with one phrase."}]}, {"t": "talk", "img": "photos/c32p_cowork.jpg", "p": "40% 40%", "lines": [{"say": "“Hey, have you finished the Henderson job yet?”", "do": "Almost. Say what you’ve <b>already done<\/b>, and what you’ve <b>just wrapped up<\/b>.", "btn": "I answered. He asks more"}, {"say": "“Nice. Did you send the report to Marcus?”", "do": "You wrote it <b>yesterday<\/b>. You sent the photos <b>a minute ago<\/b>. Tell him both.", "btn": "I answered. One more"}, {"say": "“Guess what? We finished the second floor two days early!”", "do": "React first. Then tell him: is your job ahead, on track or behind?", "ticks": ["You don’t say!", "Long story short,…", "To be completely honest…"]}], "ask": ["What have you just wrapped up on the Henderson job?", "Is the second floor ahead of schedule, on track or behind? How do you know?"]}, {"t": "result", "h": "Your status report", "items": ["<b>just<\/b> and <b>already<\/b> in the right place in <b>5 of 6<\/b> sentences", "<b>’s<\/b> or <b>has<\/b> for he, she and it, every time", "Zero <b>I’ve<\/b> + yesterday, and <b>2 switches<\/b> to the past", "<b>2 of the 3<\/b> phrases and one filler, without help"], "need": "<b>Pass:<\/b> all four. <b>Not yet:<\/b> we fix the one you missed at the start of your next class."}]}], "end": [{"t": "hw", "items": [{"i": "mic", "t": "Record a <b>90-second voice note<\/b> in the Milestone app: an inspector arrives in one hour. Say <b>3 things you’ve just done<\/b> and <b>3 things you’ve already done<\/b>. End with <b>Already on it<\/b>."}, {"i": "pen", "t": "Answer the four fast questions again. Time each start, and write down your <b>best and worst time<\/b>."}], "es": "just = acabo de · already = ya · van entre have y el participio · he/she: he’s, she’s · con yesterday o una hora: pasado simple"}, {"t": "close", "img": "photos/c32p_close.jpg", "p": "60% 40%", "h": "Job done. And you can say it.", "sub": "Class 33 starts with your voice note.", "credit": "Photos: Pexels"}]}
+</script>
 </div>
-
-
 
 </div><!-- /appRoot -->
 
@@ -2968,7 +2669,7 @@ document.querySelectorAll('.bg[data-img]').forEach(el=>{
   const src = el.getAttribute('data-img');
   el.style.backgroundImage = "url('" + src + "')";
 });
-loadScreens(31.5);
+loadScreens(32);
 
 // Keyboard page-turning: arrow keys press the same nav buttons as a tap (so class boundaries still hold)
 document.addEventListener('keydown', e=>{
